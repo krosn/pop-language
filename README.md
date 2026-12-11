@@ -117,6 +117,10 @@ Good lessons feel like they were written for the person, not for the topic. When
 
 Kevin's lessons 1 and 2 (`prepositional-where`, `u-menya-est`) and the Brian lessons are good models to copy.
 
+## Let an agent do it
+
+If you use Claude Code (or another agent that reads skills), the repo includes `.claude/skills/pop-language-fork/SKILL.md`. It walks an agent through forking this repo, creating a profile from your details, hosting the site, and scheduling an agent to add new lessons every week. Run `python3 scripts/validate.py` any time to check that profiles, lessons and audio all line up.
+
 ## Generate the audio
 
 Audio comes from the free [Piper](https://github.com/rhasspy/piper) text-to-speech voices. You need Python, `ffmpeg`, and:
