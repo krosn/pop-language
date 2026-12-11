@@ -120,6 +120,21 @@ function showLesson(ref, L){
   practice(ref, L);
 }
 
+/* After feedback appears the card grows: scroll just enough that the whole card (and always the Next button) is on screen. */
+function keepCardInView(){
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const card = document.querySelector("#practice .card"), btn = document.querySelector("#next");
+    if(!card || !btn) return;
+    const nav = document.querySelector(".nav"), top = (nav ? nav.getBoundingClientRect().bottom : 0) + 8, bottom = window.innerHeight - 12;
+    const c = card.getBoundingClientRect(), b = btn.getBoundingClientRect();
+    let dy = 0;
+    if(c.bottom > bottom) dy = c.bottom - bottom;          // bring the bottom of the card into view
+    if(c.top - dy < top) dy = Math.max(c.top - top, 0);      // but never push the top of the card off screen...
+    if(b.bottom - dy > bottom) dy = b.bottom - bottom;       // ...unless needed to keep the Next button visible
+    if(dy > 0) window.scrollBy({top: dy, behavior: "smooth"});
+  }));
+}
+
 function practice(ref, L){
   const Pn = $("#practice"); let queue = [], pos = 0, results = {}, total = 0, retries = {};
   const shuffle = a => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
@@ -157,6 +172,7 @@ function practice(ref, L){
         <div class="wordrow"><span class="ru big">${full}</span>${play(full, v)}</div><div class="muted">${q.en}</div><div style="margin-top:6px">${md(q.why)}</div></div>
         <div class="actions"><button class="btn" id="next" type="button">${last ? "See results" : "Next"}</button></div>`;
       $("#next").focus({preventScroll:true});
+      keepCardInView();
       $("#next").onclick = () => { pos++; renderQ(); Pn.scrollIntoView({behavior:"smooth", block:"start"}); };
       if(ok) speak(full, v, document.querySelector("#fb .play"));
     }
