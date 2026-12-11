@@ -1,4 +1,6 @@
-# Pop Language
+<p align="center"><img src="site/icons/icon-192.png" width="96" alt="Pop Language logo"></p>
+
+<h1 align="center">Pop Language</h1>
 
 Short, interactive language lessons built around your own pop-culture interests. Each lesson teaches **one small pattern** and takes about ten minutes. Pick a profile (who you are, what language, what you are into) and the examples follow: Soviet vacuum cleaners and the TARDIS for one learner, Marabou chocolate and ABBA for another.
 
@@ -8,12 +10,14 @@ There are no accounts, nothing on the page is editable, and progress is saved on
 
 ## What it is like to use
 
-<p>
-<img src="docs/screenshots/01-profile-and-lessons.png" width="220" alt="The profile picker and the profile card on the main page">
-<img src="docs/screenshots/02-learn-card.png" width="220" alt="A lesson's first card, with a play button next to each phrase">
-<img src="docs/screenshots/03-question.png" width="220" alt="A fill-in-the-blank question with a voice badge and an interest tag">
-<img src="docs/screenshots/04-feedback.png" width="220" alt="Feedback after a correct answer, with the sentence, a play button and a short explanation">
-</p>
+<table align="center">
+<tr>
+<td align="center" valign="top" width="25%"><img src="docs/screenshots/01-profile-and-lessons.png" alt="The profile picker and the profile card on the main page"><br><sub>Pick a profile</sub></td>
+<td align="center" valign="top" width="25%"><img src="docs/screenshots/02-learn-card.png" alt="A lesson's first card, with a play button next to each phrase"><br><sub>Learn one pattern</sub></td>
+<td align="center" valign="top" width="25%"><img src="docs/screenshots/03-question.png" alt="A fill-in-the-blank question with a voice badge and an interest tag"><br><sub>Answer a question</sub></td>
+<td align="center" valign="top" width="25%"><img src="docs/screenshots/04-feedback.png" alt="Feedback after a correct answer, with the sentence, a play button and a short explanation"><br><sub>Get feedback</sub></td>
+</tr>
+</table>
 
 1. **Choose a profile** from the dropdown at the top. Each profile has its own language, level, interests and lessons, and its own progress.
 2. **Open a lesson.** It starts with three or four short cards that teach one pattern, with a ▶ button beside every phrase so you can hear it. Then a table of about ten words and phrases, each with audio.

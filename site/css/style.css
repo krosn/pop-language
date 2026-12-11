@@ -45,6 +45,7 @@ input.ans:focus{outline:none;border-color:var(--accent)}
 .toggle{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.92rem;cursor:pointer;user-select:none}
 .note{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:.95rem;margin:12px 0}
 .nav{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin:0 calc(-1 * var(--sr)) 0 calc(-1 * var(--sl));padding:8px var(--sr) 8px var(--sl);padding-top:max(8px,env(safe-area-inset-top))}
+.navl{display:flex;align-items:center;gap:12px}.nav .logo{display:block;line-height:0}.nav .logo img{width:32px;height:32px;border-radius:8px;display:block}
 .nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:700;cursor:pointer}.nav a:hover{color:var(--accent)}
 .score{font-size:3rem;font-family:"PT Serif",serif;color:var(--accent);line-height:1}
 /* landing */
