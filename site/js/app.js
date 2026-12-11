@@ -57,8 +57,9 @@ async function lessonOf(ref){
   return LCACHE[ref];
 }
 async function loadAudio(ref){
-  const [lang, slug] = ref.split("/"), base = `content/lessons/${lang}/${slug}/`;
-  try { const m = await getJSON(base + "audio.json"); AUDIO = {}; for(const k in m) AUDIO[k] = base + m[k]; } catch(e){ AUDIO = {}; }
+  /* audio.json maps "voice|text" to a path inside content/audio/<lang>/<voice>/ (a store shared by all lessons) */
+  const [lang, slug] = ref.split("/");
+  try { const m = await getJSON(`content/lessons/${lang}/${slug}/audio.json`); AUDIO = {}; for(const k in m) AUDIO[k] = "content/" + m[k]; } catch(e){ AUDIO = {}; }
 }
 async function route(){
   stopAudio();

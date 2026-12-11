@@ -29,8 +29,8 @@ site/                         everything that gets deployed (serve this folder)
       <id>.json               one file per profile, points at lessons
     lessons/<lang>/<slug>/    one folder per lesson, shared by any profile
       lesson.json             the lesson text and questions
-      audio.json              maps "voice|sentence" to an mp3
-      audio/*.mp3
+      audio.json              maps "voice|sentence" to a clip in the shared audio store
+    audio/<lang>/<voice>/     the shared audio store: one mp3 per language, voice and sentence
 scripts/
   build_audio.py              generates the mp3s with Piper voices
   authoring/                  Python helpers used to write lessons (optional)
@@ -131,7 +131,7 @@ python3 -m venv .venv && .venv/bin/pip install piper-tts numpy
 .venv/bin/python scripts/build_audio.py sv/en-ett       # one lesson
 ```
 
-The script downloads the voice models it needs (from the sherpa-onnx GitHub releases) into `/tmp/pop-models`, assigns a voice to each question that has none, and writes `audio.json` and the mp3s. Clips that already exist are kept, so re-running is cheap. Commit the generated files.
+The script downloads the voice models it needs (from the sherpa-onnx GitHub releases) into `/tmp/pop-models`, assigns a voice to each question that has none, and writes each lesson's `audio.json`, and saves the mp3s in the shared store `site/content/audio/<lang>/<voice>/`. A clip is named by a hash of its language, voice and sentence, so a phrase used in several lessons or profiles is recorded once and reused, and a clip that already exists is never made again. Run with `--prune` to delete clips no lesson uses any more. Commit the generated files.
 
 ## Credits and notes
 

@@ -48,6 +48,6 @@ for lang in os.listdir(f"{ROOT}/lessons") if os.path.isdir(f"{ROOT}/lessons") el
             key = f"{v}|{unicodedata.normalize('NFC', st(t))}"
             if v is None: bad.append(f"{lang}/{slug}: a question has no voice yet (run scripts/build_audio.py)"); break
             f = amap.get(key)
-            if not f or not os.path.exists(f"{d}/{f}"): bad.append(f"{lang}/{slug}: missing audio for {key[:60]}")
+            if not f or not os.path.exists(f"{ROOT}/{f}"): bad.append(f"{lang}/{slug}: missing audio for {key[:60]}")
 print("OK" if not bad else "\n".join(bad[:40]) + f"\n{len(bad)} problem(s)")
 sys.exit(1 if bad else 0)

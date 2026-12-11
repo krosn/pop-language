@@ -4,13 +4,17 @@
 Usage (from the repo root):
   python scripts/build_audio.py                  # every lesson
   python scripts/build_audio.py ru/past-tense    # just one (lang/slug)
+  python scripts/build_audio.py --prune          # also delete clips no lesson uses any more
 
 Needs: a Python venv with `piper-tts` and `numpy`, plus ffmpeg on PATH.
 Voice models are downloaded from the sherpa-onnx GitHub releases into $POP_MODELS (default /tmp/pop-models).
 For each lesson it fills in a missing `voice` on every exercise (rotating the language's questionVoices),
-then writes content/lessons/<lang>/<slug>/audio.json and audio/<hash>.mp3.
+then writes content/lessons/<lang>/<slug>/audio.json.
+Clips live in ONE shared store per language and voice: content/audio/<lang>/<voice>/<hash>.mp3, where the hash is
+of (language, voice, normalized text). A phrase that appears in several lessons or profiles is recorded once and
+reused, and a clip that already exists is never synthesized again.
 Learn cards and the word table always use the language's defaultVoice."""
-import json, os, re, sys, hashlib, unicodedata, subprocess, tarfile, urllib.request, wave, warnings, zlib
+import json, os, re, sys, glob, hashlib, unicodedata, subprocess, tarfile, urllib.request, wave, warnings, zlib
 warnings.filterwarnings("ignore")
 import numpy as np
 from piper import PiperVoice
@@ -48,27 +52,33 @@ def build(ref):
         sent = q["say"] if q.get("say") else q["s"].replace("___", q["a"])
         need.append((q["voice"], st(sent)))
     json.dump(L, open(lp, "w"), ensure_ascii=False, indent=1); open(lp, "a").write("\n")
-    ap = f"{d}/audio.json"; amap = json.load(open(ap)) if os.path.exists(ap) else {}
-    os.makedirs(f"{d}/audio", exist_ok=True); made = 0
+    ap = f"{d}/audio.json"; amap = {}; made = 0
     for v, t in dict.fromkeys(need):
-        key = f"{v}|{t}"; path = amap.get(key) or f"audio/{hashlib.md5((lang + key).encode()).hexdigest()[:12]}.mp3"
-        if os.path.exists(f"{d}/{path}"): amap[key] = path; continue
+        key = f"{v}|{t}"; path = f"audio/{lang}/{v}/{hashlib.md5(f'{lang}|{key}'.encode()).hexdigest()[:12]}.mp3"
+        out = f"{ROOT}/{path}"
+        if os.path.exists(out): amap[key] = path; continue
+        os.makedirs(os.path.dirname(out), exist_ok=True)
         pv = voice(lang, v); sr = pv.config.sample_rate
         x = np.concatenate([c.audio_int16_array for c in pv.synthesize(t)])
         pad = np.zeros(int(sr * 0.12), dtype=np.int16); x = np.concatenate([pad, x, pad])
-        w = f"{d}/_tmp.wav"
+        w = f"{ROOT}/_tmp.wav"
         with wave.open(w, "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes(x.tobytes())
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", w, "-codec:a", "libmp3lame", "-b:a", "48k", f"{d}/{path}"], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", w, "-codec:a", "libmp3lame", "-b:a", "48k", out], check=True)
         os.remove(w); amap[key] = path; made += 1
-    keep = {f"{v}|{t}" for v, t in need}
-    amap = {k: p for k, p in amap.items() if k in keep}
     json.dump(amap, open(ap, "w"), ensure_ascii=False, indent=1); open(ap, "a").write("\n")
-    # drop clips no longer referenced
-    used = set(amap.values())
-    for fn in os.listdir(f"{d}/audio"):
-        if f"audio/{fn}" not in used: os.remove(f"{d}/audio/{fn}")
     print(f"{ref}: {len(amap)} clips ({made} new)")
 
+def prune():
+    """Delete clips in the shared store that no lesson's audio.json points to."""
+    used = set()
+    for ap in glob.glob(f"{ROOT}/lessons/*/*/audio.json"): used |= set(json.load(open(ap)).values())
+    gone = 0
+    for f in glob.glob(f"{ROOT}/audio/*/*/*.mp3"):
+        if os.path.relpath(f, ROOT).replace(os.sep, "/") not in used: os.remove(f); gone += 1
+    print(f"pruned {gone} unused clips")
+
 if __name__ == "__main__":
-    refs = sys.argv[1:] or sorted(f"{l}/{s}" for l in LANGS if os.path.isdir(f"{ROOT}/lessons/{l}") for s in os.listdir(f"{ROOT}/lessons/{l}") if os.path.exists(f"{ROOT}/lessons/{l}/{s}/lesson.json"))
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    refs = args or sorted(f"{l}/{s}" for l in LANGS if os.path.isdir(f"{ROOT}/lessons/{l}") for s in os.listdir(f"{ROOT}/lessons/{l}") if os.path.exists(f"{ROOT}/lessons/{l}/{s}/lesson.json"))
     for r in refs: build(r)
+    if "--prune" in sys.argv: prune()
