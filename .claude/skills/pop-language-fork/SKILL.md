@@ -5,7 +5,7 @@ description: Fork pop-language for a person, create their profile (interests, la
 
 # Set up your own pop-language and keep it growing
 
-This walks an agent through four jobs: fork the repo, create a profile from a person's details, host the site, and schedule weekly lesson generation. Read `README.md` first for the layout, the lesson format and the "Make the examples specific" guidance. Reuse it rather than inventing your own.
+This walks an agent through four jobs: fork the repo, create a profile from a person's details, host the site, and schedule weekly lesson generation. Read `README.md` first, then `CONTRIBUTING.md` for the repo layout, the lesson format, the audio build and the "Make the examples specific" standard. Reuse them rather than inventing your own.
 
 ## 0. Ask the person (only what you need)
 
@@ -14,11 +14,11 @@ Collect, in one short message if possible:
 - **Who and where:** their name, and a 2-letter-ish language code plus dialect (for example `ru` Moscow standard, `sv` Standard Swedish, `es` Mexican Spanish).
 - **Level:** where they are now (for example "Duolingo section 2, cases feel overwhelming").
 - **Use cases:** talking with family, ordering food, watching shows, travel, and so on.
-- **Interests:** shows, games, music, brands, hobbies. Specific names, not categories.
+- **Interests:** shows, games, music, brands, hobbies. Specific names, not categories. Before they answer, tell them plainly: the interests, level and use cases go on the profile card and into the repo, so anyone with access to the site or repo can read them. Ask them to be mindful and leave out anything sensitive (health, family details, location, finances, anything they would not want public).
 - **Pace and time zone** for the schedule (default: five lessons a week).
 - **Hosting:** Vercel, GitHub Pages or Netlify, and which account.
 
-Treat everything they say as private to their fork. Do not copy it anywhere outside their repo.
+Do not copy what they say anywhere outside their own fork.
 
 ## 1. Fork and clone
 
@@ -38,7 +38,7 @@ If the session cannot fork (no GitHub access), tell the person to connect GitHub
 
 ## 3. Write the first lessons
 
-Write five lessons for the new profile, following README "Write a lesson" and "Make the examples specific":
+Write five lessons for the new profile, following the "Write a lesson" and "Make the examples specific" sections of `CONTRIBUTING.md`:
 
 - One tiny pattern per lesson, matched to their level, using their interests. Real brands, models, songs, characters and foods from that culture, accurate names, and correct gender and spelling. Branch into similar bands, shows and games.
 - 3 or 4 learn cards, 8 to 10 word rows, 14 to 16 questions (pick, listen, type). Each question has `tag`, `en` and `why`. Missed questions return automatically, so no extra work.
@@ -73,7 +73,7 @@ Ask before spending money or changing DNS. Put the live URL near the top of the 
 
 Create a recurring scheduled task with whatever scheduling tool the environment has (for example a Claude Code scheduled task or routine, cron, or a CI schedule), weekly at a time the person chose, in their time zone. Each run needs a fresh, self-contained prompt, since it will not remember this conversation. Use this prompt, filling in the placeholders:
 
-> Add FIVE new one-pattern lessons to the pop-language fork `<owner>/pop-language` for the profile `<profile-id>`. First read `README.md` and `.claude/skills/pop-language-fork/SKILL.md` in the repo and follow them. Read `site/content/profiles/<profile-id>.json` for the person's interests, language, level and use cases, and list the existing lessons so you do not repeat a pattern. Pick five small new patterns, each one step beyond the last in difficulty, using specific, culturally fitting names (brands, models, songs, characters, foods) from their interests and similar things. Write each as `site/content/lessons/<lang>/<slug>/lesson.json`, add them to a new `weeks` entry labeled with the week's date, run `scripts/build_audio.py` for the new lessons (it reuses clips already in `site/content/audio/` and only makes new ones), run `scripts/validate.py` (must print OK), play one lesson in a browser if you can, then commit and push to `main`. Report the five lesson titles and the commit link. If something fails, fix it or say clearly what failed. Do not touch other profiles.
+> Add FIVE new one-pattern lessons to the pop-language fork `<owner>/pop-language` for the profile `<profile-id>`. First read `README.md`, `CONTRIBUTING.md` and `.claude/skills/pop-language-fork/SKILL.md` in the repo and follow them. Read `site/content/profiles/<profile-id>.json` for the person's interests, language, level and use cases, and list the existing lessons so you do not repeat a pattern. Pick five small new patterns, each one step beyond the last in difficulty, using specific, culturally fitting names (brands, models, songs, characters, foods) from their interests and similar things. Write each as `site/content/lessons/<lang>/<slug>/lesson.json`, add them to a new `weeks` entry labeled with the week's date, run `scripts/build_audio.py` for the new lessons (it reuses clips already in `site/content/audio/` and only makes new ones), run `scripts/validate.py` (must print OK), play one lesson in a browser if you can, then commit and push to `main`. Report the five lesson titles and the commit link. If something fails, fix it or say clearly what failed. Do not touch other profiles.
 
 Requirements for the scheduled run: it needs write access to the fork (push), Python with `piper-tts`, `numpy` and `ffmpeg`, and network access to github.com (for voice models and the push). Tell the person if any of that is missing, and which setting to change. Keep the run small: five lessons, no refactors.
 
@@ -85,7 +85,7 @@ Give the person: the live URL, the profile id, the list of lessons written, the 
 
 ## Rules of thumb
 
-- Specific beats generic, always. See the README for the standard.
+- Specific beats generic, always. See `CONTRIBUTING.md` for the standard.
 - Keep each lesson to one pattern and about 10 minutes.
 - Never commit secrets, tokens or `.env` files. Do not commit `.venv/`.
 - Do not edit another person's profile in a shared repo without being asked.
