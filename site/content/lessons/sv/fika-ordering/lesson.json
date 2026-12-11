@@ -1,18 +1,19 @@
 {
  "id": "fika-ordering",
  "language": "sv",
- "title": "Fika: Jag vill ha en kanelbulle",
+ "title": "Fika: Jag vill ha en semla",
  "pattern": "Ordering: Jag vill ha / Kan jag få",
- "blurb": "Order coffee and a pastry like a local, and understand the price.",
+ "blurb": "Order coffee and a semla or a kanelbulle like a local, and understand the price.",
  "tags": [
   "Fika",
   "Culture",
-  "Candy"
+  "Candy",
+  "Julmust"
  ],
  "hintLabel": "Hint",
  "learn": [
-  "<div class='card'><h2>Fika is a coffee break with something sweet</h2>\n<p>Fika is a Swedish habit, and a word that is both a noun and a verb. Here are two polite ways to order.</p>\n<ul class='tight'>\n<li>{{Jag vill ha en kanelbulle, tack.|p}} <span class='muted'>I would like a cinnamon bun, thanks.</span></li>\n<li>{{Kan jag få ett kaffe?|p}} <span class='muted'>Can I have a coffee?</span></li></ul>\n<div class='note'>{{vill ha}} literally means “want to have”. {{Kan jag få}} means “can I get”.</div></div>",
-  "<div class='card'><h2>Don't forget en or ett</h2>\n<p>The thing you order has its en or ett, as in the first lesson.</p>\n<ul class='tight'><li>{{en kopp te|p}} <span class='muted'>a cup of tea</span></li><li>{{ett glas vatten|p}} <span class='muted'>a glass of water</span></li>\n<li>{{en glass|p}} <span class='muted'>an ice cream (note: glass, with two s)</span></li></ul></div>",
+  "<div class='card'><h2>Fika is a coffee break with something sweet</h2>\n<p>Fika is a Swedish habit, and a word that is both a noun and a verb. Here are two polite ways to order.</p>\n<ul class='tight'>\n<li>{{Jag vill ha en kanelbulle, tack.|p}} <span class='muted'>I would like a cinnamon bun, thanks.</span></li>\n<li>{{Kan jag få en semla?|p}} <span class='muted'>Can I have a semla? (The cream bun for Fat Tuesday.)</span></li></ul>\n<div class='note'>{{vill ha}} literally means “want to have”. {{Kan jag få}} means “can I get”.</div></div>",
+  "<div class='card'><h2>Remember en or ett</h2>\n<p>The thing you order has its en or ett, as in the first lesson.</p>\n<ul class='tight'><li>{{en kopp kaffe|p}} <span class='muted'>a cup of coffee</span></li><li>{{ett glas julmust|p}} <span class='muted'>a glass of julmust (the Christmas soda)</span></li>\n<li>{{en glass|p}} <span class='muted'>an ice cream (note: glass, with two s)</span></li></ul></div>",
   "<div class='card'><h2>Thanks and price</h2>\n<ul class='tight'>\n<li>{{Tack!|p}} <span class='muted'>Thanks.</span> {{Varsågod.|p}} <span class='muted'>Here you go / you are welcome.</span></li>\n<li>{{Hur mycket kostar det?|p}} <span class='muted'>How much does it cost?</span></li>\n<li>{{Det kostar trettio kronor.|p}} <span class='muted'>It costs thirty crowns.</span> ({{tjugo}} is twenty.)</li></ul></div>"
  ],
  "wordsTitle": "Ordering at a fika",
@@ -28,14 +29,14 @@
    "a cinnamon bun"
   ],
   [
+   "en semla",
+   "Kan jag få en semla?",
+   "a cream bun"
+  ],
+  [
    "ett kaffe",
    "Kan jag få ett kaffe?",
    "a coffee"
-  ],
-  [
-   "en kopp te",
-   "Kan jag få en kopp te?",
-   "a cup of tea"
   ],
   [
    "en kladdkaka",
@@ -43,9 +44,9 @@
    "a sticky chocolate cake"
   ],
   [
-   "en glass",
-   "Jag vill ha en glass, tack.",
-   "an ice cream"
+   "en chokladboll",
+   "Jag vill ha en chokladboll, tack.",
+   "a chocolate ball"
   ],
   [
    "en prinsesstårta",
@@ -53,14 +54,14 @@
    "a princess cake"
   ],
   [
-   "en smörgås",
-   "Jag vill ha en smörgås, tack.",
-   "a sandwich"
+   "en pepparkaka",
+   "Jag vill ha en pepparkaka, tack.",
+   "a ginger snap"
   ],
   [
-   "ett glas vatten",
-   "Kan jag få ett glas vatten?",
-   "a glass of water"
+   "ett glas julmust",
+   "Kan jag få ett glas julmust?",
+   "a glass of julmust"
   ],
   [
    "en lussekatt",
@@ -92,8 +93,8 @@
   },
   {
    "k": "pick",
-   "tag": "🍵 Fika",
-   "s": "Kan jag ___ en kopp te?",
+   "tag": "🥐 Fat Tuesday",
+   "s": "Kan jag ___ en semla, tack?",
    "a": "få",
    "opts": [
     "få",
@@ -101,22 +102,22 @@
     "ta",
     "gå"
    ],
-   "en": "Can I have a cup of tea?",
+   "en": "Can I have a semla, please?",
    "why": "{{Kan jag få}} = can I get.",
    "base": "get",
    "voice": "lisa"
   },
   {
    "k": "pick",
-   "tag": "☕ Fika",
-   "s": "Jag vill ha ___ kaffe.",
+   "tag": "☕ Gevalia",
+   "s": "Jag vill ha ___ kaffe, helst Gevalia.",
    "a": "ett",
    "opts": [
     "en",
     "ett"
    ],
-   "en": "I would like a coffee.",
-   "why": "{{ett kaffe}}.",
+   "en": "I would like a coffee, preferably Gevalia.",
+   "why": "{{ett kaffe}}. ({{helst}} means preferably.)",
    "base": "a",
    "voice": "nst"
   },
@@ -136,21 +137,21 @@
   },
   {
    "k": "pick",
-   "tag": "💧 Basics",
-   "s": "Jag vill ha ___ glas vatten.",
+   "tag": "🎄 Julmust",
+   "s": "Jag vill ha ___ glas julmust.",
    "a": "ett",
    "opts": [
     "en",
     "ett"
    ],
-   "en": "I would like a glass of water.",
+   "en": "I would like a glass of julmust.",
    "why": "{{ett glas}}.",
    "base": "a",
    "voice": "nst"
   },
   {
    "k": "pick",
-   "tag": "🥯 Fika",
+   "tag": "🥯 Lucia",
    "s": "Kan jag få ___ lussekatt, tack?",
    "a": "en",
    "opts": [
@@ -214,15 +215,15 @@
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. What is being asked?",
-   "say": "Kan jag få ett kaffe?",
-   "a": "May I have a coffee?",
+   "say": "Kan jag få en semla?",
+   "a": "May I have a semla?",
    "opts": [
-    "May I have a coffee?",
+    "May I have a semla?",
     "Do you have a bun?",
     "Where is the cafe?",
     "How much is it?"
    ],
-   "en": "Can I have a coffee?",
+   "en": "Can I have a semla?",
    "why": "{{Kan jag få}} asks politely.",
    "voice": "lisa"
   },
@@ -244,7 +245,7 @@
   },
   {
    "k": "type",
-   "tag": "🥐 Fika",
+   "tag": "🍫 Fika",
    "s": "Jag vill ___ en kladdkaka.",
    "a": "ha",
    "en": "I would like a sticky chocolate cake.",
@@ -254,30 +255,30 @@
   },
   {
    "k": "type",
-   "tag": "🍦 Fika",
-   "s": "Kan jag ___ en glass?",
+   "tag": "🍫 Fika",
+   "s": "Kan jag ___ en chokladboll?",
    "a": "få",
-   "en": "Can I have an ice cream?",
+   "en": "Can I have a chocolate ball?",
    "why": "{{Kan jag få}}.",
    "base": "get",
    "voice": "nst"
   },
   {
    "k": "type",
-   "tag": "💧 Basics",
-   "s": "Jag vill ha ett ___ vatten.",
+   "tag": "🎄 Julmust",
+   "s": "Jag vill ha ett ___ julmust.",
    "a": "glas",
-   "en": "I would like a glass of water.",
+   "en": "I would like a glass of julmust.",
    "why": "{{glas}} (one s) is the glass you drink from. {{glass}} (two s) is ice cream.",
    "base": "glass (to drink from)",
    "voice": "lisa"
   },
   {
    "k": "type",
-   "tag": "🙏 Polite",
-   "s": "Jag vill ha en kanelbulle, ___.",
+   "tag": "🏰 Princess cake",
+   "s": "Jag vill ha en prinsesstårta, ___.",
    "a": "tack",
-   "en": "I would like a cinnamon bun, thanks.",
+   "en": "I would like a princess cake, thanks.",
    "why": "{{tack}} = thanks.",
    "base": "thanks",
    "voice": "nst"

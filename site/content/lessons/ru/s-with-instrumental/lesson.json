@@ -1,19 +1,20 @@
 {
  "id": "s-with-instrumental",
  "language": "ru",
- "title": "Чай с лимо'ном: with",
+ "title": "Борщ со смета'ной: with",
  "pattern": "Instrumental after с: -ом / -ой",
- "blurb": "Say what goes with what: чай с лимо'ном, ко'фе с молоко'м. Food and friends.",
+ "blurb": "Say what goes with what: борщ со смета'ной, пирожки' с карто'шкой, я с До'ктором. Food, friends and space.",
  "tags": [
-  "Food",
-  "Scooby-Doo",
-  "Friends"
+  "Russian food",
+  "Doctor Who",
+  "The Expanse",
+  "Scooby-Doo"
  ],
  "hintLabel": "Dictionary form",
  "learn": [
-  "<div class='card'><h2>“With” is с + a new ending</h2>\n<p>The word <b>с</b> means “with”, and the word after it takes the <i>instrumental</i> ending. You can call it “the with-form”.</p>\n<p class='big'>{{Чай с лимо'ном.|p}}</p><p class='muted'>Tea with lemon.</p></div>",
-  "<div class='card'><h2>The endings</h2>\n<table><tr><th>Dictionary</th><th></th><th>With-form</th></tr>\n<tr><td>{{лимо'н}}</td><td class='arrow'>→</td><td>{{лимо'н}}<span class='end'>ом</span> [[с лимо'ном]]</td></tr>\n<tr><td>{{молоко'}}</td><td class='arrow'>→</td><td>{{молок}}<span class='end'>о'м</span> [[с молоко'м]]</td></tr>\n<tr><td>{{ветчина'}}</td><td class='arrow'>→</td><td>{{ветчин}}<span class='end'>о'й</span> [[с ветчино'й]]</td></tr>\n<tr><td>{{ма'ма}}</td><td class='arrow'>→</td><td>{{ма'м}}<span class='end'>ой</span> [[с ма'мой]]</td></tr></table>\n<div class='note'>Masculine and neuter: <b>-ом</b>. Feminine: <b>-ой</b>. Note that the stress stays on the same syllable as it was in the dictionary form.</div></div>",
-  "<div class='card'><h2>Food and people</h2>\n<ul class='tight'>\n<li>{{Ску'би-Ду ест бутербро'д с колбасо'й.|p}} <span class='muted'>Scooby-Doo eats a sandwich with sausage.</span></li>\n<li>{{Я в ба'ре с дру'гом.|p}} <span class='muted'>I am at the bar with a friend.</span></li></ul>\n<div class='note'>The same pattern works for people: с мамой, с братом, с другом.</div></div>"
+  "<div class='card'><h2>“With” is с + a new ending</h2>\n<p>The word <b>с</b> means “with”, and the word after it takes the <i>instrumental</i> ending. You can call it “the with-form”.</p>\n<p class='big'>{{Борщ со смета'ной.|p}}</p><p class='muted'>Borscht with sour cream. (Before some consonant clusters, с becomes со.)</p></div>",
+  "<div class='card'><h2>The endings</h2>\n<table><tr><th>Dictionary</th><th></th><th>With-form</th></tr>\n<tr><td>{{лимо'н}}</td><td class='arrow'>→</td><td>{{лимо'н}}<span class='end'>ом</span> [[с лимо'ном]]</td></tr>\n<tr><td>{{ма'сло}}</td><td class='arrow'>→</td><td>{{ма'сл}}<span class='end'>ом</span> [[с ма'слом]]</td></tr>\n<tr><td>{{карто'шка}}</td><td class='arrow'>→</td><td>{{карто'ш}}<span class='end'>кой</span> [[с карто'шкой]]</td></tr>\n<tr><td>{{ма'ма}}</td><td class='arrow'>→</td><td>{{ма'м}}<span class='end'>ой</span> [[с ма'мой]]</td></tr></table>\n<div class='note'>Masculine and neuter: <b>-ом</b>. Feminine: <b>-ой</b>. The stress stays on the same syllable as in the dictionary form.</div></div>",
+  "<div class='card'><h2>Food and people</h2>\n<ul class='tight'>\n<li>{{Пирожки' с карто'шкой.|p}} <span class='muted'>Pirozhki with potato.</span></li>\n<li>{{Ску'би-Ду ест бутербро'д с колбасо'й.|p}} <span class='muted'>Scooby-Doo eats a sandwich with sausage.</span></li>\n<li>{{Я на «Росина'нте» с Хо'лденом.|p}} <span class='muted'>I am on the Rocinante with Holden.</span></li></ul>\n<div class='note'>The same pattern works for people: с мамой, с братом, с Доктором.</div></div>"
  ],
  "wordsTitle": "With what?",
  "wordsSub": "Tap ▶ for each one.",
@@ -28,39 +29,29 @@
    "with lemon"
   ],
   [
-   "са'хар",
-   "с са'харом",
-   "with sugar"
+   "мёд",
+   "с мёдом",
+   "with honey"
   ],
   [
-   "молоко'",
-   "с молоко'м",
-   "with milk"
+   "ма'сло",
+   "с ма'слом",
+   "with butter (Borodino bread!)"
   ],
   [
-   "сыр",
-   "с сы'ром",
-   "with cheese"
+   "лук",
+   "с лу'ком",
+   "with onion (herring)"
   ],
   [
-   "ветчина'",
-   "с ветчино'й",
-   "with ham"
+   "карто'шка",
+   "с карто'шкой",
+   "with potato (pirozhki)"
   ],
   [
-   "колбаса'",
-   "с колбасо'й",
-   "with sausage"
-  ],
-  [
-   "вода'",
-   "с водо'й",
-   "with water"
-  ],
-  [
-   "ма'ма",
-   "с ма'мой",
-   "with mom"
+   "смета'на",
+   "со смета'ной",
+   "with sour cream (borscht)"
   ],
   [
    "друг",
@@ -68,15 +59,25 @@
    "with a friend"
   ],
   [
-   "брат",
-   "с бра'том",
-   "with a brother"
+   "ма'ма",
+   "с ма'мой",
+   "with mom"
+  ],
+  [
+   "До'ктор",
+   "с До'ктором",
+   "with the Doctor"
+  ],
+  [
+   "Хо'лден",
+   "с Хо'лденом",
+   "with Holden"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "🍋 Food",
+   "tag": "🍋 Russian food",
    "s": "Чай с ___.",
    "a": "лимо'ном",
    "opts": [
@@ -92,51 +93,83 @@
   },
   {
    "k": "pick",
-   "tag": "☕ Food",
-   "s": "Ко'фе с ___.",
-   "a": "молоко'м",
+   "tag": "🍯 Russian food",
+   "s": "Чай с ___.",
+   "a": "мёдом",
    "opts": [
-    "молоко'",
-    "молоко'м",
-    "молоку'",
-    "молока'"
+    "мёд",
+    "мёдом",
+    "мёду",
+    "мёда"
    ],
-   "en": "Coffee with milk.",
-   "why": "Neuter {{-о}} becomes {{-ом}}: {{молоко'м}}.",
-   "base": "молоко'",
+   "en": "Tea with honey.",
+   "why": "{{мёд → мёдом}}.",
+   "base": "мёд",
    "voice": "ruslan"
   },
   {
    "k": "pick",
-   "tag": "🥪 Food",
-   "s": "Бутербро'д с ___.",
-   "a": "сы'ром",
+   "tag": "🍞 Russian food",
+   "s": "Бороди'нский хлеб с ___.",
+   "a": "ма'слом",
    "opts": [
-    "сыр",
-    "сы'ром",
-    "сы'ру",
-    "сы'ра"
+    "ма'сло",
+    "ма'слом",
+    "ма'слу",
+    "ма'сла"
    ],
-   "en": "A sandwich with cheese.",
-   "why": "{{сыр → сы'ром}}.",
-   "base": "сыр",
+   "en": "Borodino bread with butter.",
+   "why": "Neuter {{-о}} becomes {{-ом}}.",
+   "base": "ма'сло",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "🥪 Food",
-   "s": "Бутербро'д с ___.",
-   "a": "ветчино'й",
+   "tag": "🥟 Russian food",
+   "s": "Пирожки' с ___.",
+   "a": "карто'шкой",
    "opts": [
-    "ветчина'",
-    "ветчино'й",
-    "ветчину'",
-    "ветчины'"
+    "карто'шка",
+    "карто'шкой",
+    "карто'шку",
+    "карто'шки"
    ],
-   "en": "A sandwich with ham.",
-   "why": "Feminine {{-а}} becomes {{-ой}}: {{ветчино'й}}.",
-   "base": "ветчина'",
+   "en": "Pirozhki with potato.",
+   "why": "Feminine {{-а}} becomes {{-ой}}: {{карто'шкой}}.",
+   "base": "карто'шка",
    "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🍲 Russian food",
+   "s": "Борщ со ___.",
+   "a": "смета'ной",
+   "opts": [
+    "смета'на",
+    "смета'ной",
+    "смета'ну",
+    "смета'ны"
+   ],
+   "en": "Borscht with sour cream.",
+   "why": "{{смета'на → смета'ной}}.",
+   "base": "смета'на",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🐟 Russian food",
+   "s": "Селёдка с ___.",
+   "a": "лу'ком",
+   "opts": [
+    "лук",
+    "лу'ком",
+    "лу'ку",
+    "лу'ка"
+   ],
+   "en": "Herring with onion.",
+   "why": "{{лук → лу'ком}}.",
+   "base": "лук",
+   "voice": "ruslan"
   },
   {
    "k": "pick",
@@ -152,54 +185,22 @@
    "en": "Scooby-Doo eats a sandwich with sausage.",
    "why": "{{колбаса' → колбасо'й}}.",
    "base": "колбаса'",
-   "voice": "dmitri"
-  },
-  {
-   "k": "pick",
-   "tag": "🍵 Food",
-   "s": "Чай с ___.",
-   "a": "са'харом",
-   "opts": [
-    "са'хар",
-    "са'харом",
-    "са'хару",
-    "са'хара"
-   ],
-   "en": "Tea with sugar.",
-   "why": "{{са'хар → са'харом}}.",
-   "base": "са'хар",
-   "voice": "ruslan"
-  },
-  {
-   "k": "pick",
-   "tag": "👯 Friends",
-   "s": "Я в ба'ре с ___.",
-   "a": "дру'гом",
-   "opts": [
-    "друг",
-    "дру'гом",
-    "дру'гу",
-    "дру'га"
-   ],
-   "en": "I am at the bar with a friend.",
-   "why": "People work the same way: {{с дру'гом}}.",
-   "base": "друг",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "🎤 Niletto",
-   "s": "Я на конце'рте с ___.",
-   "a": "ма'мой",
+   "tag": "🚀 The Expanse",
+   "s": "Я на «Росина'нте» с ___.",
+   "a": "Хо'лденом",
    "opts": [
-    "ма'ма",
-    "ма'мой",
-    "ма'му",
-    "ма'мы"
+    "Хо'лден",
+    "Хо'лденом",
+    "Хо'лдену",
+    "Хо'лдена"
    ],
-   "en": "I am at the concert with mom.",
-   "why": "Feminine: {{-ой}}. And {{на конце'рте}} is lesson 1.",
-   "base": "ма'ма",
+   "en": "I am on the Rocinante with Holden.",
+   "why": "People work the same way: {{с Хо'лденом}}.",
+   "base": "Хо'лден",
    "voice": "denis"
   },
   {
@@ -210,7 +211,7 @@
    "a": "Lemon",
    "opts": [
     "Lemon",
-    "Milk",
+    "Honey",
     "Sugar",
     "Cheese"
    ],
@@ -221,43 +222,43 @@
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. What is with the coffee?",
-   "say": "Ко'фе с молоко'м.",
-   "a": "Milk",
+   "q": "Listen. What is with the herring?",
+   "say": "Селёдка с лу'ком.",
+   "a": "Onion",
    "opts": [
+    "Onion",
     "Milk",
-    "Lemon",
     "Sugar",
     "Sausage"
    ],
-   "en": "Coffee with milk.",
-   "why": "{{с молоко'м}}.",
+   "en": "Herring with onion.",
+   "why": "{{с лу'ком}}.",
    "voice": "ruslan"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. Who is with me?",
-   "say": "Я в Москве' с бра'том.",
-   "a": "My brother",
+   "q": "Listen. Who is with me in space?",
+   "say": "Я в ко'смосе с До'ктором.",
+   "a": "The Doctor",
    "opts": [
+    "The Doctor",
     "My brother",
     "My friend",
-    "My mother",
-    "My sister"
+    "My mother"
    ],
-   "en": "I am in Moscow with my brother.",
-   "why": "You heard {{с бра'том}}.",
+   "en": "I am in space with the Doctor.",
+   "why": "You heard {{с До'ктором}}.",
    "voice": "irina"
   },
   {
    "k": "type",
-   "tag": "🍵 Food",
-   "s": "Чай с ___.",
-   "a": "са'харом",
-   "en": "Tea with sugar.",
-   "why": "{{са'хар → са'харом}}.",
-   "base": "са'хар",
+   "tag": "🥟 Russian food",
+   "s": "Пирожки' с ___.",
+   "a": "капу'стой",
+   "en": "Pirozhki with cabbage.",
+   "why": "{{капу'ста → капу'стой}}.",
+   "base": "капу'ста",
    "voice": "denis"
   },
   {
@@ -272,12 +273,12 @@
   },
   {
    "k": "type",
-   "tag": "👬 Family",
-   "s": "Я с ___.",
-   "a": "бра'том",
-   "en": "I am with my brother.",
-   "why": "{{брат → бра'том}}.",
-   "base": "брат",
+   "tag": "🎤 Niletto",
+   "s": "Я на конце'рте Нилетто с ___.",
+   "a": "ма'мой",
+   "en": "I am at the Niletto concert with mom.",
+   "why": "Feminine: {{-ой}}.",
+   "base": "ма'ма",
    "voice": "ruslan"
   },
   {
@@ -292,12 +293,12 @@
   },
   {
    "k": "type",
-   "tag": "👨‍👩‍👧 Family",
-   "s": "Ма'ма с ___.",
-   "a": "па'пой",
-   "en": "Mom with dad.",
-   "why": "Feminine ending {{-ой}}: {{па'па → па'пой}}.",
-   "base": "па'па",
+   "tag": "🐶 Scooby-Doo",
+   "s": "Ску'би-Ду в Пари'же с ___.",
+   "a": "Ве'лмой",
+   "en": "Scooby-Doo is in Paris with Velma.",
+   "why": "{{Ве'лма → Ве'лмой}}.",
+   "base": "Ве'лма",
    "voice": "denis"
   }
  ]

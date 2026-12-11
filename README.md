@@ -102,6 +102,19 @@ Every question also needs `tag` (the interest label with an emoji), `en` (transl
 
 The scripts in `scripts/authoring/` show a handy way to write lessons in Python and dump them to JSON, but writing the JSON directly works fine.
 
+## Make the examples specific
+
+Good lessons feel like they were written for the person, not for the topic. When you author for a profile, do not keep repeating the literal interest word. Name specific, culturally fitting things instead:
+
+- **Brands and products**, not "a vacuum cleaner": the Soviet Raketa, Electrolux, Dyson.
+- **Models and titles**, not "an electric car" or "a song": Tesla Model 3, Polestar 2, Volvo EX30, "Papaoutai", "Lyubimka".
+- **Characters, places and foods** from the culture of the language: the Rocinante, the TARDIS, Drottningholm, kvass, semla, Ahlgrens bilar.
+- Spread them across the lesson, so each question hits a different corner of the profile's interests, and reuse a few across lessons so they become familiar.
+- Use the tag on each question (the emoji label) to name the specific interest it draws on.
+- Check names, genders and stress marks. A fake or misspelled brand is worse than a generic word.
+
+Kevin's lessons 1 and 2 (`prepositional-where`, `u-menya-est`) and the Brian lessons are good models to copy.
+
 ## Generate the audio
 
 Audio comes from the free [Piper](https://github.com/rhasspy/piper) text-to-speech voices. You need Python, `ffmpeg`, and:

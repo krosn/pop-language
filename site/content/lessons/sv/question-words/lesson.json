@@ -3,17 +3,18 @@
  "language": "sv",
  "title": "Vad? Var? Vem?: asking questions",
  "pattern": "Question word first, then the verb",
- "blurb": "Ask a friend things: Vad gillar du? Var bor du? Plus simple yes or no questions.",
+ "blurb": "Ask a friend things: Vad lyssnar du på? Vem är Doktorn? Plus simple yes or no questions.",
  "tags": [
   "Friends",
   "Doctor Who",
+  "ABBA",
   "Candy"
  ],
  "hintLabel": "Hint",
  "learn": [
-  "<div class='card'><h2>Question word first, verb second</h2>\n<p>Start with the question word. The verb comes right after it, then the person.</p>\n<p class='big'>{{Vad gillar du?|p}}</p><p class='muted'>What do you like?</p></div>",
-  "<div class='card'><h2>The question words</h2>\n<ul class='tight'>\n<li>{{vad}} what: {{Vad äter du?|p}}</li><li>{{var}} where: {{Var bor du?|p}}</li>\n<li>{{vem}} who: {{Vem är Doktorn?|p}}</li><li>{{när}} when: {{När äter vi fika?|p}}</li>\n<li>{{hur}} how: {{Hur mår du?|p}}</li><li>{{varför}} why: {{Varför gillar du lakrits?|p}}</li></ul></div>",
-  "<div class='card'><h2>Yes or no questions</h2>\n<p>With no question word, put the verb first.</p>\n<ul class='tight'>\n<li>{{Gillar du godis?|p}} <span class='muted'>Do you like candy?</span></li>\n<li>{{Har du en katt?|p}} <span class='muted'>Do you have a cat?</span></li>\n<li>{{Bor du i Sverige?|p}} <span class='muted'>Do you live in Sweden?</span></li></ul></div>"
+  "<div class='card'><h2>Question word first, verb second</h2>\n<p>Start with the question word. The verb comes right after it, then the person.</p>\n<p class='big'>{{Vad lyssnar du på?|p}}</p><p class='muted'>What do you listen to?</p></div>",
+  "<div class='card'><h2>The question words</h2>\n<ul class='tight'>\n<li>{{vad}} what: {{Vad äter du?|p}}</li><li>{{var}} where: {{Var bor du?|p}}</li>\n<li>{{vem}} who: {{Vem är Doktorn?|p}}</li><li>{{när}} when: {{När äter vi semla?|p}}</li>\n<li>{{hur}} how: {{Hur mår du?|p}}</li><li>{{varför}} why: {{Varför gillar du salmiak?|p}}</li></ul></div>",
+  "<div class='card'><h2>Yes or no questions</h2>\n<p>With no question word, put the verb first.</p>\n<ul class='tight'>\n<li>{{Gillar du ABBA?|p}} <span class='muted'>Do you like ABBA?</span></li>\n<li>{{Har du en Volvo?|p}} <span class='muted'>Do you have a Volvo?</span></li>\n<li>{{Bor du i Stockholm?|p}} <span class='muted'>Do you live in Stockholm?</span></li></ul></div>"
  ],
  "wordsTitle": "Six words and some questions",
  "wordsSub": "Tap ▶ for each one.",
@@ -24,8 +25,8 @@
  "words": [
   [
    "vad",
-   "Vad gillar du?",
-   "What do you like?"
+   "Vad lyssnar du på?",
+   "What do you listen to?"
   ],
   [
    "var",
@@ -34,13 +35,13 @@
   ],
   [
    "vem",
-   "Vem är det?",
-   "Who is it?"
+   "Vem är Doktorn?",
+   "Who is the Doctor?"
   ],
   [
    "när",
-   "När äter vi?",
-   "When do we eat?"
+   "När äter vi semla?",
+   "When do we eat semla?"
   ],
   [
    "hur",
@@ -49,8 +50,8 @@
   ],
   [
    "varför",
-   "Varför gillar du lakrits?",
-   "Why do you like licorice?"
+   "Varför gillar du salmiak?",
+   "Why do you like salmiak?"
   ],
   [
    "din vän",
@@ -59,25 +60,25 @@
   ],
   [
    "gillar du",
-   "Gillar du godis?",
-   "Do you like candy?"
+   "Gillar du ABBA?",
+   "Do you like ABBA?"
   ],
   [
    "har du",
-   "Har du en katt?",
-   "Do you have a cat?"
+   "Har du en Volvo?",
+   "Do you have a Volvo?"
   ],
   [
    "bor du",
-   "Bor du i Sverige?",
-   "Do you live in Sweden?"
+   "Bor du i Stockholm?",
+   "Do you live in Stockholm?"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "🍬 Candy",
-   "s": "___ gillar du?",
+   "tag": "🎶 ABBA",
+   "s": "___ lyssnar du på?",
    "a": "Vad",
    "opts": [
     "Vad",
@@ -85,14 +86,14 @@
     "Vem",
     "När"
    ],
-   "en": "What do you like?",
+   "en": "What do you listen to?",
    "why": "{{Vad}} = what.",
    "base": "What",
    "voice": "nst"
   },
   {
    "k": "pick",
-   "tag": "🏠 Basics",
+   "tag": "🏙️ Stockholm",
    "s": "___ bor du?",
    "a": "Var",
    "opts": [
@@ -140,8 +141,8 @@
   },
   {
    "k": "pick",
-   "tag": "☕ Fika",
-   "s": "___ äter vi fika?",
+   "tag": "🥐 Fat Tuesday",
+   "s": "___ äter vi semla?",
    "a": "När",
    "opts": [
     "När",
@@ -149,15 +150,15 @@
     "Var",
     "Hur"
    ],
-   "en": "When do we have fika?",
+   "en": "When do we eat semla?",
    "why": "{{När}} = when.",
    "base": "When",
    "voice": "nst"
   },
   {
    "k": "pick",
-   "tag": "🍬 Candy",
-   "s": "___ gillar du lakrits?",
+   "tag": "🍬 Salmiak",
+   "s": "___ gillar du salmiak?",
    "a": "Varför",
    "opts": [
     "Varför",
@@ -165,7 +166,7 @@
     "Vem",
     "Var"
    ],
-   "en": "Why do you like licorice?",
+   "en": "Why do you like salmiak?",
    "why": "{{Varför}} = why.",
    "base": "Why",
    "voice": "lisa"
@@ -187,15 +188,15 @@
   },
   {
    "k": "pick",
-   "tag": "🍬 Candy",
-   "s": "___ du godis?",
+   "tag": "🎶 ABBA",
+   "s": "___ du ABBA?",
    "a": "Gillar",
    "opts": [
     "Gillar",
     "Gilla",
     "Gillas"
    ],
-   "en": "Do you like candy?",
+   "en": "Do you like ABBA?",
    "why": "With no question word the verb goes first.",
    "base": "Do you like",
    "voice": "lisa"
@@ -236,7 +237,7 @@
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. Which question word did you hear?",
-   "say": "Varför gillar du lakrits?",
+   "say": "Varför gillar du salmiak?",
    "a": "Varför",
    "opts": [
     "Varför",
@@ -244,7 +245,7 @@
     "Vem",
     "Var"
    ],
-   "en": "Why do you like licorice?",
+   "en": "Why do you like salmiak?",
    "why": "{{Varför}} = why.",
    "voice": "nst"
   },
@@ -260,7 +261,7 @@
   },
   {
    "k": "type",
-   "tag": "🏠 Basics",
+   "tag": "🏙️ Stockholm",
    "s": "___ bor du?",
    "a": "Var",
    "en": "Where do you live?",
@@ -280,10 +281,10 @@
   },
   {
    "k": "type",
-   "tag": "🐱 Basics",
-   "s": "___ du en katt?",
+   "tag": "⚡ Volvo",
+   "s": "___ du en Volvo?",
    "a": "Har",
-   "en": "Do you have a cat?",
+   "en": "Do you have a Volvo?",
    "why": "Verb first for yes or no questions.",
    "base": "Do you have",
    "voice": "nst"
@@ -291,9 +292,9 @@
   {
    "k": "type",
    "tag": "🇸🇪 Culture",
-   "s": "___ du i Sverige?",
+   "s": "___ du i Stockholm?",
    "a": "Bor",
-   "en": "Do you live in Sweden?",
+   "en": "Do you live in Stockholm?",
    "why": "{{Bor du}}.",
    "base": "Do you live",
    "voice": "lisa"

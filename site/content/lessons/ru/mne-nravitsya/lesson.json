@@ -3,18 +3,19 @@
  "language": "ru",
  "title": "Мне нра'вится: I like it",
  "pattern": "Liking: мне нра'вится / нра'вятся",
- "blurb": "Say what you like, with one chunk: Мне нра'вится борщ. Perfect for food, music and shows.",
+ "blurb": "Say what you like with one chunk: Мне нра'вится «Любимка». Soviet design, Niletto, Stromae, the TARDIS and more.",
  "tags": [
-  "Food",
-  "Klava Koka",
+  "Soviet design",
+  "Niletto",
+  "Stromae",
   "Doctor Who",
-  "Vacuum cleaners"
+  "Tesla"
  ],
  "hintLabel": "Hint",
  "learn": [
-  "<div class='card'><h2>“To like” works backwards</h2>\n<p>Russian does not say <i>I like borscht</i>. It says “<b>borscht is pleasing to me</b>”. Treat {{мне нра'вится|p}} as one chunk meaning “I like”.</p>\n<p class='big'>{{Мне нра'вится борщ.|p}}</p>\n<p class='muted'>I like borscht. (Word for word: to-me is-pleasing borscht.)</p>\n<div class='note'>The thing you like stays in its dictionary form. Only the little word for the person changes.</div></div>",
-  "<div class='card'><h2>The person word</h2>\n<ul class='tight'>\n<li>{{Мне нра'вится пылесо'с.|p}} <span class='muted'>I like the vacuum cleaner.</span></li>\n<li>{{Тебе' нра'вится э'та пе'сня.|p}} <span class='muted'>You like this song.</span></li>\n<li>{{Ему' нра'вится Кла'ва Ко'ка.|p}} <span class='muted'>He likes Klava Koka.</span></li>\n<li>{{Ей нра'вится «До'ктор Кто».|p}} <span class='muted'>She likes Doctor Who.</span></li>\n<li>{{Нам нра'вится э'то ме'сто.|p}} <span class='muted'>We like this place.</span></li>\n<li>{{Им нра'вится бо'рщ.|p}} <span class='muted'>They like borscht.</span></li></ul></div>",
-  "<div class='card'><h2>One thing or many</h2>\n<p>If the thing you like is plural, the verb changes from {{нра'вится}} to {{нра'вятся}}. To say you do not like it, put {{не}} in front.</p>\n<ul class='tight'>\n<li>{{Мне нра'вятся электромоби'ли.|p}} <span class='muted'>I like electric cars.</span></li>\n<li>{{Мне не нра'вится э'тот фильм.|p}} <span class='muted'>I do not like this film.</span></li></ul></div>"
+  "<div class='card'><h2>“To like” works backwards</h2>\n<p>Russian does not say <i>I like borscht</i>. It says “<b>borscht is pleasing to me</b>”. Treat {{мне нра'вится|p}} as one chunk meaning “I like”.</p>\n<p class='big'>{{Мне нра'вится «Любимка».|p}}</p>\n<p class='muted'>I like “Lyubimka” (the Niletto hit). Word for word: to-me is-pleasing “Lyubimka”.</p>\n<div class='note'>The thing you like stays in its dictionary form. Only the little word for the person changes.</div></div>",
+  "<div class='card'><h2>The person word</h2>\n<ul class='tight'>\n<li>{{Мне нра'вится пылесо'с «Раке'та».|p}} <span class='muted'>I like the Raketa vacuum cleaner (a Soviet classic).</span></li>\n<li>{{Тебе' нра'вится «Папаута'й».|p}} <span class='muted'>You like “Papaoutai” (Stromae).</span></li>\n<li>{{Ему' нра'вится «Покинула чат».|p}} <span class='muted'>He likes “Pokinula chat” (Klava Koka).</span></li>\n<li>{{Ей нра'вится Та'рдис.|p}} <span class='muted'>She likes the TARDIS.</span></li>\n<li>{{Нам нра'вится Эйфелева ба'шня.|p}} <span class='muted'>We like the Eiffel Tower.</span></li>\n<li>{{Им нра'вится шокола'д «Алёнка».|p}} <span class='muted'>They like Alyonka chocolate.</span></li></ul></div>",
+  "<div class='card'><h2>One thing or many</h2>\n<p>If the thing you like is plural, or you name two things, the verb changes from {{нра'вится}} to {{нра'вятся}}. To say you do not like it, put {{не}} in front.</p>\n<ul class='tight'>\n<li>{{Мне нра'вятся Те'сла и Ни'ссан Лист.|p}} <span class='muted'>I like the Tesla and the Nissan Leaf.</span></li>\n<li>{{Мне не нра'вится ква'с.|p}} <span class='muted'>I do not like kvass.</span></li></ul></div>"
  ],
  "wordsTitle": "The person words",
  "wordsSub": "Tap ▶ to hear each one. Memorize them as pairs.",
@@ -54,31 +55,31 @@
    "they like"
   ],
   [
-   "пылесо'с",
-   "мне нра'вится пылесо'с",
-   "I like the vacuum cleaner"
+   "«Раке'та»",
+   "мне нра'вится «Раке'та»",
+   "I like the Raketa vacuum cleaner"
   ],
   [
-   "пирожки'",
-   "им нра'вятся пирожки'",
-   "they like pirozhki"
+   "«Любимка»",
+   "ему' нра'вится «Любимка»",
+   "he likes Lyubimka (Niletto)"
   ],
   [
-   "электромоби'ли",
-   "мне нра'вятся электромоби'ли",
-   "I like electric cars"
+   "Та'рдис",
+   "ей нра'вится Та'рдис",
+   "she likes the TARDIS"
   ],
   [
-   "фильм",
-   "мне не нра'вится фильм",
-   "I do not like the film"
+   "пельме'ни",
+   "им нра'вятся пельме'ни",
+   "they like pelmeni"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "🍲 Food",
-   "s": "___ нра'вится борщ.",
+   "tag": "🍫 Russian sweets",
+   "s": "___ нра'вится шокола'д «Алёнка».",
    "a": "Мне",
    "opts": [
     "Мне",
@@ -86,15 +87,15 @@
     "Меня'",
     "Мой"
    ],
-   "en": "I like borscht.",
+   "en": "I like Alyonka chocolate.",
    "why": "{{Мне}} means “to me”. Do not use {{я}} here.",
    "base": "to me",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "🎤 Klava Koka",
-   "s": "___ нра'вится Кла'ва Ко'ка.",
+   "tag": "🎤 Niletto",
+   "s": "___ нра'вится «Любимка».",
    "a": "Ему'",
    "opts": [
     "Ему'",
@@ -102,7 +103,7 @@
     "Его'",
     "Им"
    ],
-   "en": "He likes Klava Koka.",
+   "en": "He likes “Lyubimka”.",
    "why": "{{Ему'}} means “to him”.",
    "base": "to him",
    "voice": "denis"
@@ -110,7 +111,7 @@
   {
    "k": "pick",
    "tag": "🎤 Stromae",
-   "s": "___ нра'вится э'та пе'сня.",
+   "s": "___ нра'вится «Папаута'й».",
    "a": "Тебе'",
    "opts": [
     "Тебе'",
@@ -118,66 +119,66 @@
     "Тебя'",
     "Твой"
    ],
-   "en": "You like this song.",
+   "en": "You like “Papaoutai”.",
    "why": "{{Тебе'}} means “to you”.",
    "base": "to you",
    "voice": "dmitri"
   },
   {
    "k": "pick",
-   "tag": "🔌 Vacuum cleaners",
-   "s": "Мне нра'вится ___.",
-   "a": "пылесо'с",
+   "tag": "🔌 Soviet vacuum cleaners",
+   "s": "Мне нра'вится пылесо'с ___.",
+   "a": "«Раке'та»",
    "opts": [
-    "пылесо'с",
-    "пылесо'са",
-    "пылесо'сы",
-    "пылесо'су"
+    "«Раке'та»",
+    "«Раке'ту»",
+    "«Раке'ты»",
+    "«Раке'те»"
    ],
-   "en": "I like the vacuum cleaner.",
-   "why": "The thing you like stays in its dictionary form: {{пылесо'с}}.",
-   "base": "vacuum cleaner",
+   "en": "I like the Raketa vacuum cleaner.",
+   "why": "The thing you like stays in its dictionary form: {{«Раке'та»}}.",
+   "base": "Raketa",
    "voice": "ruslan"
   },
   {
    "k": "pick",
-   "tag": "🔌 Vacuum cleaners",
-   "s": "Мне ___ пылесо'сы.",
+   "tag": "🍎 Apple",
+   "s": "Ему' ___ макбу'ки.",
    "a": "нра'вятся",
    "opts": [
     "нра'вится",
     "нра'вятся"
    ],
-   "en": "I like vacuum cleaners.",
-   "why": "Plural thing, so {{нра'вятся}}.",
+   "en": "He likes MacBooks.",
+   "why": "{{макбу'ки}} is plural, so {{нра'вятся}}.",
    "base": "like (many)",
    "voice": "irina"
   },
   {
    "k": "pick",
    "tag": "⚡ Electric cars",
-   "s": "Нам ___ электромоби'ли.",
+   "s": "Нам ___ Те'сла и Ни'ссан Лист.",
    "a": "нра'вятся",
    "opts": [
     "нра'вится",
     "нра'вятся"
    ],
-   "en": "We like electric cars.",
-   "why": "{{электромоби'ли}} is plural, so {{нра'вятся}}.",
+   "en": "We like the Tesla and the Nissan Leaf.",
+   "why": "Two things, so {{нра'вятся}}.",
    "base": "like (many)",
    "voice": "denis"
   },
   {
    "k": "pick",
    "tag": "🌌 Doctor Who",
-   "s": "Ей ___ «До'ктор Кто».",
+   "s": "Ей ___ Та'рдис.",
    "a": "нра'вится",
    "opts": [
     "нра'вится",
     "нра'вятся"
    ],
-   "en": "She likes Doctor Who.",
-   "why": "One show, so {{нра'вится}}.",
+   "en": "She likes the TARDIS.",
+   "why": "One thing, so {{нра'вится}}.",
    "base": "like (one thing)",
    "voice": "dmitri"
   },
@@ -201,7 +202,7 @@
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. What does the speaker like?",
-   "say": "Мне нра'вится сериа'л.",
+   "say": "Мне нра'вится сериа'л «Черно'быль».",
    "a": "A series",
    "opts": [
     "A series",
@@ -209,15 +210,15 @@
     "A song",
     "A car"
    ],
-   "en": "I like the series.",
+   "en": "I like the series “Chernobyl”.",
    "why": "You heard {{сериа'л}}, a TV series.",
    "voice": "irina"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. Who likes cars?",
-   "say": "Ему' нра'вятся маши'ны.",
+   "q": "Listen. Who likes the Tesla and the Moskvich?",
+   "say": "Ему' нра'вятся «Те'сла» и «Моски'вич».",
    "a": "He does",
    "opts": [
     "He does",
@@ -225,8 +226,8 @@
     "She does",
     "We do"
    ],
-   "en": "He likes cars.",
-   "why": "{{Ему'}} is “to him”, and {{нра'вятся}} goes with plural {{маши'ны}}.",
+   "en": "He likes the Tesla and the Moskvich.",
+   "why": "{{Ему'}} is “to him”, and {{нра'вятся}} goes with two things.",
    "voice": "denis"
   },
   {
@@ -245,50 +246,50 @@
   },
   {
    "k": "type",
-   "tag": "🍲 Food",
-   "s": "Мне ___ борщ.",
+   "tag": "🐟 Russian food",
+   "s": "Мне ___ селёдка под шу'бой.",
    "a": "нра'вится",
-   "en": "I like borscht.",
-   "why": "{{нра'вится}} for one thing.",
+   "en": "I like herring under a fur coat.",
+   "why": "{{нра'вится}} for one thing. (It is a layered salad, and a New Year classic.)",
    "base": "like (one thing)",
    "voice": "ruslan"
   },
   {
    "k": "type",
-   "tag": "🎤 Niletto",
-   "s": "___ нра'вится му'зыка.",
+   "tag": "🎤 Klava Koka",
+   "s": "___ нра'вится Кла'ва Ко'ка.",
    "a": "Ей",
-   "en": "She likes music.",
+   "en": "She likes Klava Koka.",
    "why": "{{Ей}} means “to her”.",
    "base": "to her",
    "voice": "irina"
   },
   {
    "k": "type",
-   "tag": "🥟 Food",
-   "s": "Им ___ пирожки'.",
+   "tag": "🥟 Russian food",
+   "s": "Им ___ пельме'ни.",
    "a": "нра'вятся",
-   "en": "They like pirozhki.",
-   "why": "Plural, so {{нра'вятся}}.",
+   "en": "They like pelmeni.",
+   "why": "{{пельме'ни}} is plural, so {{нра'вятся}}.",
    "base": "like (many)",
    "voice": "denis"
   },
   {
    "k": "type",
-   "tag": "🎬 Chernobyl",
-   "s": "Мне не ___ э'тот фильм.",
+   "tag": "🥤 Soviet drinks",
+   "s": "Мне не ___ ква'с.",
    "a": "нра'вится",
-   "en": "I do not like this film.",
+   "en": "I do not like kvass.",
    "why": "{{не}} goes in front of the verb.",
    "base": "like (one thing)",
    "voice": "dmitri"
   },
   {
    "k": "type",
-   "tag": "☕ Food",
-   "s": "___ нра'вится ко'фе?",
+   "tag": "🗼 French culture",
+   "s": "___ нра'вится Эйфелева ба'шня?",
    "a": "Тебе'",
-   "en": "Do you like coffee?",
+   "en": "Do you like the Eiffel Tower?",
    "why": "{{Тебе'}} means “to you”.",
    "base": "to you",
    "voice": "ruslan"

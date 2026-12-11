@@ -1,19 +1,20 @@
 {
  "id": "mozhno-ordering",
  "language": "ru",
- "title": "Мо'жно во'ду, пожа'луйста?",
+ "title": "Мо'жно ква'с, пожа'луйста?",
  "pattern": "Ordering: Мо'жно + thing, пожа'луйста",
- "blurb": "Order in a cafe or shop, with a polite chunk and the -а → -у rule.",
+ "blurb": "Order like a Muscovite: kvass, shawarma, a vatrushka. A polite chunk plus the -а → -у rule.",
  "tags": [
-  "Food",
-  "Scooby-Doo",
-  "Shopping"
+  "Russian food",
+  "Soviet drinks",
+  "French culture",
+  "Scooby-Doo"
  ],
  "hintLabel": "Dictionary form",
  "learn": [
-  "<div class='card'><h2>One chunk for asking</h2>\n<p>{{Мо'жно}} means “is it allowed” or “may I”. Put the thing you want right after it, and finish with {{пожа'луйста}}.</p>\n<p class='big'>{{Мо'жно чай, пожа'луйста?|p}}</p><p class='muted'>May I have tea, please?</p></div>",
-  "<div class='card'><h2>The thing you order</h2>\n<p>This is the “thing you want” form (the accusative case, which is where the -а → -у change comes from). <b>Masculine and neuter words do not change.</b> Feminine words ending in -а change to <b>-у</b>.</p>\n<ul class='tight'>\n<li>{{чай}} → {{Мо'жно чай?|p}}</li>\n<li>{{ко'фе}} → {{Мо'жно ко'фе?|p}}</li>\n<li>{{вода'}} → {{Мо'жно во'ду?|p}}</li>\n<li>{{пи'цца}} → {{Мо'жно пи'ццу?|p}}</li></ul></div>",
-  "<div class='card'><h2>Paying</h2>\n<ul class='tight'>\n<li>{{Счёт, пожа'луйста.|p}} <span class='muted'>The bill, please.</span></li>\n<li>{{Спаси'бо!|p}} <span class='muted'>Thank you!</span></li></ul>\n<div class='note'>You can also order two things: {{Мо'жно пи'ццу и ко'лу, пожа'луйста?|p}}</div></div>"
+  "<div class='card'><h2>One chunk for asking</h2>\n<p>{{Мо'жно}} means “is it allowed” or “may I”. Put the thing you want right after it, and finish with {{пожа'луйста}}.</p>\n<p class='big'>{{Мо'жно ква'с, пожа'луйста?|p}}</p><p class='muted'>May I have kvass, please?</p></div>",
+  "<div class='card'><h2>The thing you order</h2>\n<p>This is the “thing you want” form (the accusative case, which is where the -а → -у change comes from). <b>Masculine and neuter words do not change.</b> Feminine words ending in -а change to <b>-у</b>.</p>\n<ul class='tight'>\n<li>{{ква'с}} → {{Мо'жно ква'с?|p}}</li>\n<li>{{круасса'н}} → {{Мо'жно круасса'н?|p}}</li>\n<li>{{ва'трушка}} → {{Мо'жно ва'трушку?|p}}</li>\n<li>{{шаурма'}} → {{Мо'жно шаурму'?|p}}</li></ul></div>",
+  "<div class='card'><h2>Paying</h2>\n<ul class='tight'>\n<li>{{Счёт, пожа'луйста.|p}} <span class='muted'>The bill, please.</span></li>\n<li>{{Спаси'бо!|p}} <span class='muted'>Thank you!</span></li></ul>\n<div class='note'>You can also order two things: {{Мо'жно ква'с и ва'трушку, пожа'луйста?|p}}</div></div>"
  ],
  "wordsTitle": "What to order",
  "wordsSub": "Tap ▶ for each one.",
@@ -23,9 +24,24 @@
  ],
  "words": [
   [
-   "чай",
-   "Мо'жно чай, пожа'луйста?",
-   "May I have tea, please?"
+   "ква'с",
+   "Мо'жно ква'с, пожа'луйста?",
+   "May I have kvass, please?"
+  ],
+  [
+   "«Байка'л»",
+   "Мо'жно «Байка'л», пожа'луйста?",
+   "Baikal (Soviet soda)"
+  ],
+  [
+   "пломби'р",
+   "Мо'жно пломби'р, пожа'луйста?",
+   "ice cream (Soviet classic)"
+  ],
+  [
+   "круасса'н",
+   "Мо'жно круасса'н, пожа'луйста?",
+   "croissant"
   ],
   [
    "ко'фе",
@@ -33,130 +49,115 @@
    "coffee"
   ],
   [
-   "борщ",
-   "Мо'жно борщ, пожа'луйста?",
-   "borscht"
-  ],
-  [
    "вода'",
    "Мо'жно во'ду, пожа'луйста?",
    "water"
   ],
   [
-   "пи'цца",
-   "Мо'жно пи'ццу, пожа'луйста?",
-   "pizza"
+   "шаурма'",
+   "Мо'жно шаурму', пожа'луйста?",
+   "shawarma (Moscow street food)"
+  ],
+  [
+   "ва'трушка",
+   "Мо'жно ва'трушку, пожа'луйста?",
+   "vatrushka (cheese pastry)"
+  ],
+  [
+   "селёдка",
+   "Мо'жно селёдку, пожа'луйста?",
+   "herring"
   ],
   [
    "ко'ла",
    "Мо'жно ко'лу, пожа'луйста?",
    "cola"
-  ],
-  [
-   "ка'ша",
-   "Мо'жно ка'шу, пожа'луйста?",
-   "porridge"
-  ],
-  [
-   "ку'рица",
-   "Мо'жно ку'рицу, пожа'луйста?",
-   "chicken"
-  ],
-  [
-   "ры'ба",
-   "Мо'жно ры'бу, пожа'луйста?",
-   "fish"
-  ],
-  [
-   "карто'шка",
-   "Мо'жно карто'шку, пожа'луйста?",
-   "potato"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "💧 Basics",
+   "tag": "🥧 Russian food",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "во'ду",
+   "a": "ва'трушку",
    "opts": [
-    "вода'",
-    "во'ду",
-    "воды'",
-    "воде'"
+    "ва'трушка",
+    "ва'трушку",
+    "ва'трушки",
+    "ва'трушке"
    ],
-   "en": "May I have water, please?",
+   "en": "May I have a vatrushka, please?",
    "why": "Feminine {{-а}} becomes {{-у}}.",
-   "base": "вода'",
+   "base": "ва'трушка",
    "voice": "ruslan"
   },
   {
    "k": "pick",
-   "tag": "🍕 Food",
+   "tag": "🌯 Moscow street food",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "пи'ццу",
+   "a": "шаурму'",
    "opts": [
-    "пи'цца",
-    "пи'ццу",
-    "пи'ццы",
-    "пи'цце"
+    "шаурма'",
+    "шаурму'",
+    "шаурмы'",
+    "шаурме'"
    ],
-   "en": "May I have pizza, please?",
-   "why": "{{пи'цца → пи'ццу}}.",
-   "base": "пи'цца",
+   "en": "May I have shawarma, please?",
+   "why": "{{шаурма' → шаурму'}}.",
+   "base": "шаурма'",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "🍵 Food",
+   "tag": "🥤 Soviet drinks",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "чай",
+   "a": "ква'с",
    "opts": [
-    "чай",
-    "ча'я",
-    "ча'ю",
-    "ча'ем"
+    "ква'с",
+    "ква'са",
+    "ква'су",
+    "ква'сом"
    ],
-   "en": "May I have tea, please?",
+   "en": "May I have kvass, please?",
    "why": "Masculine things do not change here.",
-   "base": "чай",
+   "base": "ква'с",
    "voice": "denis"
   },
   {
    "k": "pick",
-   "tag": "☕ Food",
+   "tag": "🥤 Soviet drinks",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "ко'фе",
+   "a": "«Байка'л»",
    "opts": [
-    "ко'фе",
-    "ко'фу",
-    "ко'фи"
+    "«Байка'л»",
+    "«Байка'ла»",
+    "«Байка'лу»"
    ],
-   "en": "May I have coffee, please?",
-   "why": "{{ко'фе}} never changes.",
-   "base": "ко'фе",
+   "en": "May I have a Baikal, please?",
+   "why": "Masculine, so it stays the same.",
+   "base": "«Байка'л»",
    "voice": "dmitri"
   },
   {
    "k": "pick",
-   "tag": "🥣 Food",
+   "tag": "🐟 Russian food",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "ка'шу",
+   "a": "селёдку",
    "opts": [
-    "ка'ша",
-    "ка'шу",
-    "ка'ши",
-    "ка'ше"
+    "селёдка",
+    "селёдку",
+    "селёдки",
+    "селёдке"
    ],
-   "en": "May I have porridge, please?",
-   "why": "{{ка'ша → ка'шу}}.",
-   "base": "ка'ша",
+   "en": "May I have herring, please?",
+   "why": "{{селёдка → селёдку}}.",
+   "base": "селёдка",
    "voice": "ruslan"
   },
   {
    "k": "pick",
-   "tag": "🙏 Polite",
-   "s": "___ мне ко'фе, пожа'луйста?",
+   "tag": "🍦 Soviet sweets",
+   "s": "___ мне пломби'р, пожа'луйста?",
    "a": "Мо'жно",
    "opts": [
     "Мо'жно",
@@ -164,31 +165,15 @@
     "Нет",
     "Мо'жешь"
    ],
-   "en": "May I have coffee, please?",
+   "en": "May I have an ice cream, please?",
    "why": "{{Мо'жно}} = may I. {{нельзя'}} means not allowed.",
    "base": "May I",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "🐶 Scooby-Doo",
-   "s": "Мо'жно ___, пожа'луйста?",
-   "a": "ку'рицу",
-   "opts": [
-    "ку'рица",
-    "ку'рицу",
-    "ку'рицы",
-    "ку'рице"
-   ],
-   "en": "May I have chicken, please?",
-   "why": "{{ку'рица → ку'рицу}}.",
-   "base": "ку'рица",
-   "voice": "denis"
-  },
-  {
-   "k": "pick",
-   "tag": "🥤 Food",
-   "s": "Мо'жно ___, пожа'луйста?",
+   "tag": "🐶 Shaggy",
+   "s": "Шэ'гги: «Мо'жно ___, пожа'луйста?»",
    "a": "ко'лу",
    "opts": [
     "ко'ла",
@@ -196,41 +181,57 @@
     "ко'лы",
     "ко'ле"
    ],
-   "en": "May I have cola, please?",
+   "en": "Shaggy: “May I have cola, please?”",
    "why": "{{ко'ла → ко'лу}}.",
    "base": "ко'ла",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥐 French culture",
+   "s": "Мо'жно ___, пожа'луйста?",
+   "a": "круасса'н",
+   "opts": [
+    "круасса'н",
+    "круасса'ну",
+    "круасса'на",
+    "круасса'ном"
+   ],
+   "en": "May I have a croissant, please?",
+   "why": "Masculine and inanimate, so no change.",
+   "base": "круасса'н",
    "voice": "dmitri"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. What is ordered?",
-   "say": "Мо'жно во'ду, пожа'луйста?",
-   "a": "Water",
+   "say": "Мо'жно ква'с, пожа'луйста?",
+   "a": "Kvass",
    "opts": [
-    "Water",
+    "Kvass",
     "Tea",
     "Pizza",
     "Soup"
    ],
-   "en": "May I have water, please?",
-   "why": "You heard {{во'ду}}.",
+   "en": "May I have kvass, please?",
+   "why": "You heard {{ква'с}}.",
    "voice": "ruslan"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. What is ordered?",
-   "say": "Мо'жно пи'ццу и ко'лу, пожа'луйста?",
-   "a": "Pizza and cola",
+   "say": "Мо'жно шаурму' и «Байка'л», пожа'луйста?",
+   "a": "Shawarma and Baikal",
    "opts": [
-    "Pizza and cola",
+    "Shawarma and Baikal",
     "Soup and tea",
     "Porridge and water",
     "Coffee and bread"
    ],
-   "en": "May I have pizza and cola, please?",
-   "why": "{{пи'ццу}} and {{ко'лу}}.",
+   "en": "May I have shawarma and a Baikal, please?",
+   "why": "{{шаурму'}} and {{«Байка'л»}}.",
    "voice": "irina"
   },
   {
@@ -251,7 +252,7 @@
   },
   {
    "k": "type",
-   "tag": "🥣 Food",
+   "tag": "🥣 Russian food",
    "s": "Мо'жно ___, пожа'луйста?",
    "a": "ка'шу",
    "en": "May I have porridge, please?",
@@ -261,7 +262,7 @@
   },
   {
    "k": "type",
-   "tag": "🥔 Food",
+   "tag": "🥔 Russian food",
    "s": "Мо'жно ___, пожа'луйста?",
    "a": "карто'шку",
    "en": "May I have a potato, please?",
@@ -271,17 +272,17 @@
   },
   {
    "k": "type",
-   "tag": "🐟 Food",
+   "tag": "💧 Basics",
    "s": "Мо'жно ___, пожа'луйста?",
-   "a": "ры'бу",
-   "en": "May I have fish, please?",
-   "why": "{{ры'ба → ры'бу}}.",
-   "base": "ры'ба",
+   "a": "во'ду",
+   "en": "May I have water, please?",
+   "why": "{{вода' → во'ду}}.",
+   "base": "вода'",
    "voice": "irina"
   },
   {
    "k": "type",
-   "tag": "🥄 Food",
+   "tag": "🥄 Russian food",
    "s": "Мо'жно ___, пожа'луйста?",
    "a": "ло'жку",
    "en": "May I have a spoon, please?",
@@ -292,9 +293,9 @@
   {
    "k": "type",
    "tag": "🙏 Polite",
-   "s": "___ мне во'ду, пожа'луйста?",
+   "s": "___ мне ква'с, пожа'луйста?",
    "a": "Мо'жно",
-   "en": "May I have water, please?",
+   "en": "May I have kvass, please?",
    "why": "{{Мо'жно}} starts a polite request.",
    "base": "May I",
    "voice": "dmitri"

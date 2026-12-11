@@ -3,17 +3,18 @@
  "language": "ru",
  "title": "Нет, нет, нет: there is no…",
  "pattern": "Genitive after нет: -а / -ы",
- "blurb": "Say what is missing: У меня' нет пылесо'са. The word after нет changes its ending.",
+ "blurb": "Say what is missing: У меня' нет «Те'триса». The word after нет changes its ending.",
  "tags": [
-  "Vacuum cleaners",
-  "Food",
-  "Electric cars"
+  "Soviet tech",
+  "Electric cars",
+  "Scooby-Doo",
+  "The Expanse"
  ],
  "hintLabel": "Dictionary form",
  "learn": [
-  "<div class='card'><h2>Нет means “there is no”</h2>\n<p>After {{нет}} the thing you are missing takes a new ending. Linguists call this the genitive case. You can call it “the missing form”.</p>\n<p class='big'>{{У меня' нет пылесо'са.|p}}</p>\n<p class='muted'>I do not have a vacuum cleaner. (Compare {{У меня' есть пылесо'с.}} I have a vacuum cleaner.)</p></div>",
-  "<div class='card'><h2>Masculine words: add -а</h2>\n<table><tr><th>Dictionary</th><th></th><th>After нет</th></tr>\n<tr><td>{{сыр}}</td><td class='arrow'>→</td><td>{{сы'р}}<span class='end'>а</span> [[нет сы'ра]]</td></tr>\n<tr><td>{{хлеб}}</td><td class='arrow'>→</td><td>{{хле'б}}<span class='end'>а</span> [[нет хле'ба]]</td></tr>\n<tr><td>{{чай}}</td><td class='arrow'>→</td><td>{{ча}}<span class='end'>я</span> [[нет ча'я]]</td></tr>\n<tr><td>{{электромоби'ль}}</td><td class='arrow'>→</td><td>{{электромоби'л}}<span class='end'>я</span> [[нет электромоби'ля]]</td></tr></table>\n<div class='note'>Words ending in -й or -ь swap that ending for <b>-я</b>.</div></div>",
-  "<div class='card'><h2>Feminine words: -а becomes -ы</h2>\n<table><tr><th>Dictionary</th><th></th><th>After нет</th></tr>\n<tr><td>{{вода'}}</td><td class='arrow'>→</td><td>{{вод}}<span class='end'>ы'</span> [[нет воды']]</td></tr>\n<tr><td>{{сестра'}}</td><td class='arrow'>→</td><td>{{сестр}}<span class='end'>ы'</span> [[нет сестры']]</td></tr>\n<tr><td>{{му'зыка}}</td><td class='arrow'>→</td><td>{{му'зык}}<span class='end'>и</span> [[нет му'зыки]]</td></tr></table>\n<div class='note'>After к, г, х, ж, ч, ш, щ the ending is <b>-и</b> instead of -ы. Watch the stress marks, they sometimes jump.</div></div>"
+  "<div class='card'><h2>Нет means “there is no”</h2>\n<p>After {{нет}} the thing you are missing takes a new ending. Linguists call this the genitive case. You can call it “the missing form”.</p>\n<p class='big'>{{У меня' нет пылесо'са «Раке'та».|p}}</p>\n<p class='muted'>I do not have a Raketa vacuum cleaner. (Compare {{У меня' есть пылесо'с.}} I have a vacuum cleaner.)</p></div>",
+  "<div class='card'><h2>Masculine words: add -а</h2>\n<table><tr><th>Dictionary</th><th></th><th>After нет</th></tr>\n<tr><td>{{компью'тер}}</td><td class='arrow'>→</td><td>{{компью'тер}}<span class='end'>а</span> [[нет компью'тера]]</td></tr>\n<tr><td>{{«Те'трис»}}</td><td class='arrow'>→</td><td>{{«Те'трис}}<span class='end'>а</span>{{»}} [[нет «Те'триса»]]</td></tr>\n<tr><td>{{ква'с}}</td><td class='arrow'>→</td><td>{{ква'с}}<span class='end'>а</span> [[нет ква'са]]</td></tr>\n<tr><td>{{электромоби'ль}}</td><td class='arrow'>→</td><td>{{электромоби'л}}<span class='end'>я</span> [[нет электромоби'ля]]</td></tr></table>\n<div class='note'>Words ending in -й or -ь swap that ending for <b>-я</b>. (Tetris is a Soviet invention, by the way.)</div></div>",
+  "<div class='card'><h2>Feminine words: -а becomes -ы</h2>\n<table><tr><th>Dictionary</th><th></th><th>After нет</th></tr>\n<tr><td>{{вода'}}</td><td class='arrow'>→</td><td>{{вод}}<span class='end'>ы'</span> [[нет воды']]</td></tr>\n<tr><td>{{«Раке'та»}}</td><td class='arrow'>→</td><td>{{«Раке'т}}<span class='end'>ы</span>{{»}} [[нет «Раке'ты»]]</td></tr>\n<tr><td>{{селёдка}}</td><td class='arrow'>→</td><td>{{селёдк}}<span class='end'>и</span> [[нет селёдки]]</td></tr>\n<tr><td>{{ба'шня}}</td><td class='arrow'>→</td><td>{{ба'шн}}<span class='end'>и</span> [[нет ба'шни]]</td></tr></table>\n<div class='note'>After к, г, х, ж, ч, ш, щ the ending is <b>-и</b> instead of -ы, and -я becomes <b>-и</b> too. Watch the stress marks.</div></div>"
  ],
  "wordsTitle": "Things that might be missing",
  "wordsSub": "Tap ▶ for each one. Hear the new ending.",
@@ -28,24 +29,14 @@
    "no vacuum cleaner"
   ],
   [
-   "борщ",
-   "нет борща'",
-   "no borscht"
+   "компью'тер",
+   "нет компью'тера",
+   "no computer"
   ],
   [
-   "хлеб",
-   "нет хле'ба",
-   "no bread"
-  ],
-  [
-   "сыр",
-   "нет сы'ра",
-   "no cheese"
-  ],
-  [
-   "чай",
-   "нет ча'я",
-   "no tea"
+   "«Те'трис»",
+   "нет «Те'триса»",
+   "no Tetris"
   ],
   [
    "электромоби'ль",
@@ -53,31 +44,41 @@
    "no electric car"
   ],
   [
+   "ква'с",
+   "нет ква'са",
+   "no kvass"
+  ],
+  [
+   "борщ",
+   "нет борща'",
+   "no borscht"
+  ],
+  [
+   "«Раке'та»",
+   "нет «Раке'ты»",
+   "no Raketa"
+  ],
+  [
+   "селёдка",
+   "нет селёдки",
+   "no herring"
+  ],
+  [
+   "ба'шня",
+   "нет ба'шни",
+   "no tower"
+  ],
+  [
    "вода'",
    "нет воды'",
    "no water"
-  ],
-  [
-   "сестра'",
-   "нет сестры'",
-   "no sister"
-  ],
-  [
-   "му'зыка",
-   "нет му'зыки",
-   "no music"
-  ],
-  [
-   "ко'шка",
-   "нет ко'шки",
-   "no cat"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "🔌 Vacuum cleaners",
-   "s": "У меня' нет ___.",
+   "tag": "🔌 Soviet vacuum cleaners",
+   "s": "У меня' нет ___ «Раке'та».",
    "a": "пылесо'са",
    "opts": [
     "пылесо'с",
@@ -85,63 +86,95 @@
     "пылесо'се",
     "пылесо'су"
    ],
-   "en": "I do not have a vacuum cleaner.",
+   "en": "I do not have a Raketa vacuum cleaner.",
    "why": "Masculine consonant: add {{-а}}.",
    "base": "пылесо'с",
    "voice": "denis"
   },
   {
    "k": "pick",
-   "tag": "🧀 Food",
-   "s": "В холоди'льнике нет ___.",
-   "a": "сы'ра",
+   "tag": "⚡ Electric cars",
+   "s": "В гараже' нет ___ «Те'сла».",
+   "a": "электромоби'ля",
    "opts": [
-    "сыр",
-    "сы'ра",
-    "сы'ре",
-    "сы'ру"
+    "электромоби'ль",
+    "электромоби'ля",
+    "электромоби'ле",
+    "электромоби'лю"
    ],
-   "en": "There is no cheese in the fridge.",
-   "why": "{{сыр → сы'ра}} after {{нет}}.",
-   "base": "сыр",
+   "en": "There is no Tesla electric car in the garage.",
+   "why": "{{-ь}} becomes {{-я}}. And {{в гараже'}} is lesson 1.",
+   "base": "электромоби'ль",
    "voice": "dmitri"
   },
   {
    "k": "pick",
-   "tag": "🍞 Food",
-   "s": "Здесь нет ___.",
-   "a": "хле'ба",
+   "tag": "🍎 Apple",
+   "s": "У нас нет ___ «Макинтош».",
+   "a": "компью'тера",
    "opts": [
-    "хлеб",
-    "хле'ба",
-    "хле'бе",
-    "хле'бу"
+    "компью'тер",
+    "компью'тера",
+    "компью'тере",
+    "компью'теру"
    ],
-   "en": "There is no bread here.",
-   "why": "{{хлеб → хле'ба}}.",
-   "base": "хлеб",
+   "en": "We do not have a Macintosh computer.",
+   "why": "{{компью'тер → компью'тера}}.",
+   "base": "компью'тер",
    "voice": "ruslan"
   },
   {
    "k": "pick",
-   "tag": "🍲 Food",
-   "s": "У нас нет ___.",
-   "a": "борща'",
+   "tag": "🕹️ Soviet tech",
+   "s": "На диске нет ___.",
+   "a": "«Те'триса»",
    "opts": [
-    "борщ",
-    "борща'",
-    "борще'",
-    "борщу'"
+    "«Те'трис»",
+    "«Те'триса»",
+    "«Те'трисе»",
+    "«Те'трису»"
    ],
-   "en": "We have no borscht.",
-   "why": "{{борщ → борща'}}, and the stress moves to the end.",
-   "base": "борщ",
+   "en": "There is no Tetris on the disc.",
+   "why": "{{«Те'трис» → «Те'триса»}}.",
+   "base": "«Те'трис»",
    "voice": "irina"
   },
   {
    "k": "pick",
-   "tag": "💧 Basics",
-   "s": "В до'ме нет ___.",
+   "tag": "🐟 Russian food",
+   "s": "На столе' нет ___.",
+   "a": "селёдки",
+   "opts": [
+    "селёдка",
+    "селёдки",
+    "селёдке",
+    "селёдку"
+   ],
+   "en": "There is no herring on the table.",
+   "why": "{{-ка}} becomes {{-ки}}.",
+   "base": "селёдка",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🐶 Scooby-Doo",
+   "s": "У Шэ'гги нет ___.",
+   "a": "маши'ны",
+   "opts": [
+    "маши'на",
+    "маши'ны",
+    "маши'не",
+    "маши'ну"
+   ],
+   "en": "Shaggy has no car.",
+   "why": "Feminine {{-а}} becomes {{-ы}}: {{маши'на → маши'ны}}.",
+   "base": "маши'на",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 The Expanse",
+   "s": "На «Росина'нте» нет ___.",
    "a": "воды'",
    "opts": [
     "вода'",
@@ -149,41 +182,9 @@
     "воде'",
     "во'ду"
    ],
-   "en": "There is no water in the house.",
-   "why": "Feminine {{-а}} becomes {{-ы}}: {{вода' → воды'}}.",
+   "en": "There is no water on the Rocinante.",
+   "why": "{{вода' → воды'}}. And {{на «Росина'нте»}} is lesson 1 again.",
    "base": "вода'",
-   "voice": "denis"
-  },
-  {
-   "k": "pick",
-   "tag": "👭 Family",
-   "s": "У него' нет ___.",
-   "a": "сестры'",
-   "opts": [
-    "сестра'",
-    "сестры'",
-    "сестре'",
-    "сестру'"
-   ],
-   "en": "He has no sister.",
-   "why": "{{сестра' → сестры'}}.",
-   "base": "сестра'",
-   "voice": "dmitri"
-  },
-  {
-   "k": "pick",
-   "tag": "📺 King of the Hill",
-   "s": "У Ха'нка нет ___.",
-   "a": "ко'шки",
-   "opts": [
-    "ко'шка",
-    "ко'шки",
-    "ко'шке",
-    "ко'шку"
-   ],
-   "en": "Hank has no cat.",
-   "why": "{{ко'шка → ко'шки}}.",
-   "base": "ко'шка",
    "voice": "ruslan"
   },
   {
@@ -206,68 +207,68 @@
    "k": "listen",
    "tag": "👂 Listening",
    "q": "Listen. What is missing?",
-   "say": "У меня' нет пылесо'са.",
-   "a": "A vacuum cleaner",
+   "say": "У меня' нет электромоби'ля.",
+   "a": "An electric car",
    "opts": [
-    "A vacuum cleaner",
+    "An electric car",
     "A cat",
     "Bread",
-    "A car"
+    "A computer"
    ],
-   "en": "I do not have a vacuum cleaner.",
-   "why": "You heard {{пылесо'са}}.",
+   "en": "I do not have an electric car.",
+   "why": "You heard {{электромоби'ля}}.",
    "voice": "denis"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. Where is there no bread?",
-   "say": "В магази'не нет хле'ба.",
-   "a": "In the store",
+   "q": "Listen. Where is there no water?",
+   "say": "На «Росина'нте» нет воды'.",
+   "a": "On the Rocinante",
    "opts": [
-    "In the store",
-    "At work",
-    "In Moscow",
-    "In the castle"
+    "On the Rocinante",
+    "In Paris",
+    "On the TARDIS",
+    "At the store"
    ],
-   "en": "There is no bread in the store.",
-   "why": "{{в магази'не}} is the place, {{нет хле'ба}} is what is missing.",
+   "en": "There is no water on the Rocinante.",
+   "why": "{{на «Росина'нте»}} is the place, {{нет воды'}} is what is missing.",
    "voice": "dmitri"
   },
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. Is there cheese?",
-   "say": "Нет, у нас нет сы'ра.",
-   "a": "No, there is no cheese",
+   "q": "Listen. Is there a computer?",
+   "say": "Нет, у нас нет компью'тера.",
+   "a": "No, there is no computer",
    "opts": [
-    "No, there is no cheese",
-    "Yes, there is cheese",
-    "We want cheese",
-    "The cheese is good"
+    "No, there is no computer",
+    "Yes, there is a computer",
+    "We want a computer",
+    "The computer is good"
    ],
-   "en": "No, we have no cheese.",
-   "why": "You heard {{нет сы'ра}}.",
+   "en": "No, we have no computer.",
+   "why": "You heard {{нет компью'тера}}.",
    "voice": "ruslan"
   },
   {
    "k": "type",
-   "tag": "🎤 Klava Koka",
-   "s": "У меня' нет ___.",
+   "tag": "🎤 Niletto",
+   "s": "У меня' нет ___ Нилетто.",
    "a": "му'зыки",
-   "en": "I have no music.",
+   "en": "I have no Niletto music.",
    "why": "{{му'зыка → му'зыки}}, ending in -и after к.",
    "base": "му'зыка",
    "voice": "irina"
   },
   {
    "k": "type",
-   "tag": "🍵 Food",
+   "tag": "🥤 Soviet drinks",
    "s": "У нас нет ___.",
-   "a": "ча'я",
-   "en": "We have no tea.",
-   "why": "{{чай → ча'я}}.",
-   "base": "чай",
+   "a": "ква'са",
+   "en": "We have no kvass.",
+   "why": "{{ква'с → ква'са}}.",
+   "base": "ква'с",
    "voice": "denis"
   },
   {
@@ -282,20 +283,20 @@
   },
   {
    "k": "type",
-   "tag": "🧀 Food",
+   "tag": "🍲 Russian food",
    "s": "На столе' нет ___.",
-   "a": "сы'ра",
-   "en": "There is no cheese on the table.",
-   "why": "{{сыр → сы'ра}}.",
-   "base": "сыр",
+   "a": "борща'",
+   "en": "There is no borscht on the table.",
+   "why": "{{борщ → борща'}}, and the stress moves to the end.",
+   "base": "борщ",
    "voice": "ruslan"
   },
   {
    "k": "type",
    "tag": "⚡ Electric cars",
-   "s": "Здесь нет ___.",
+   "s": "Здесь нет ___ «Моски'вич».",
    "a": "электромоби'ля",
-   "en": "There is no electric car here.",
+   "en": "There is no Moskvich electric car here.",
    "why": "Ending -ь becomes {{-я}}.",
    "base": "электромоби'ль",
    "voice": "irina"

@@ -7,13 +7,14 @@
  "tags": [
   "Candy",
   "Culture",
+  "ABBA",
   "Doctor Who"
  ],
  "hintLabel": "Hint",
  "learn": [
   "<div class='card'><h2>The verb is always second</h2>\n<p>Swedes traditionally eat candy on Saturday (lördagsgodis). Watch where the verb goes when a time starts the sentence.</p>\n<p class='big'>{{På lördag äter vi godis.|p}}</p><p class='muted'>On Saturday we eat candy.</p>\n<div class='note'>The verb stays in second place. So it is not “På lördag vi äter”. The little word {{vi}} moves behind the verb.</div></div>",
-  "<div class='card'><h2>Time words</h2>\n<ul class='tight'>\n<li>{{I morgon tittar jag på Doctor Who.|p}} <span class='muted'>Tomorrow I watch Doctor Who.</span></li>\n<li>{{Ikväll äter vi fika.|p}} <span class='muted'>Tonight we have fika.</span></li>\n<li>{{På fredag köper hon en elbil.|p}} <span class='muted'>On Friday she buys an electric car.</span></li></ul></div>",
-  "<div class='card'><h2>Saying not</h2>\n<p>{{inte}} comes right after the verb.</p>\n<ul class='tight'>\n<li>{{Jag äter inte godis.|p}} <span class='muted'>I do not eat candy.</span></li>\n<li>{{Han tittar inte på Scooby-Doo.|p}} <span class='muted'>He does not watch Scooby-Doo.</span></li></ul></div>"
+  "<div class='card'><h2>Time words</h2>\n<ul class='tight'>\n<li>{{I morgon tittar jag på Doctor Who.|p}} <span class='muted'>Tomorrow I watch Doctor Who.</span></li>\n<li>{{Ikväll lyssnar vi på ABBA.|p}} <span class='muted'>Tonight we listen to ABBA.</span></li>\n<li>{{På fredag köper hon en Volvo.|p}} <span class='muted'>On Friday she buys a Volvo.</span></li></ul></div>",
+  "<div class='card'><h2>Saying not</h2>\n<p>{{inte}} comes right after the verb.</p>\n<ul class='tight'>\n<li>{{Jag äter inte salmiak.|p}} <span class='muted'>I do not eat salmiak.</span></li>\n<li>{{Han tittar inte på Scooby-Doo.|p}} <span class='muted'>He does not watch Scooby-Doo.</span></li></ul></div>"
  ],
  "wordsTitle": "Days and little words",
  "wordsSub": "Tap ▶ for each one.",
@@ -54,12 +55,12 @@
   ],
   [
    "ikväll",
-   "Ikväll äter vi fika.",
+   "Ikväll lyssnar vi på ABBA.",
    "tonight"
   ],
   [
    "inte",
-   "Jag äter inte godis.",
+   "Jag äter inte salmiak.",
    "not"
   ],
   [
@@ -69,14 +70,14 @@
   ],
   [
    "ibland",
-   "Jag äter ibland lakrits.",
+   "Jag äter ibland salmiak.",
    "sometimes"
   ]
  ],
  "ex": [
   {
    "k": "pick",
-   "tag": "🍬 Candy",
+   "tag": "🍬 Lördagsgodis",
    "s": "On Saturday we eat candy.",
    "a": "På lördag äter vi godis.",
    "opts": [
@@ -108,50 +109,50 @@
   },
   {
    "k": "pick",
-   "tag": "🎶 Music",
-   "s": "Tonight we listen to music.",
-   "a": "Ikväll lyssnar vi på musik.",
+   "tag": "🎶 ABBA",
+   "s": "Tonight we listen to ABBA.",
+   "a": "Ikväll lyssnar vi på ABBA.",
    "opts": [
-    "Ikväll lyssnar vi på musik.",
-    "Ikväll vi lyssnar på musik.",
-    "Lyssnar ikväll vi på musik."
+    "Ikväll lyssnar vi på ABBA.",
+    "Ikväll vi lyssnar på ABBA.",
+    "Lyssnar ikväll vi på ABBA."
    ],
-   "en": "Tonight we listen to music.",
+   "en": "Tonight we listen to ABBA.",
    "why": "{{lyssnar}} is in second place.",
    "base": "Pick the correct Swedish sentence",
-   "say": "Ikväll lyssnar vi på musik.",
+   "say": "Ikväll lyssnar vi på ABBA.",
    "voice": "nst"
   },
   {
    "k": "pick",
-   "tag": "⚡ Electric cars",
-   "s": "On Friday she buys an electric car.",
-   "a": "På fredag köper hon en elbil.",
+   "tag": "⚡ Volvo",
+   "s": "On Friday she buys a Volvo.",
+   "a": "På fredag köper hon en Volvo.",
    "opts": [
-    "På fredag köper hon en elbil.",
-    "På fredag hon köper en elbil.",
-    "Köper på fredag hon en elbil."
+    "På fredag köper hon en Volvo.",
+    "På fredag hon köper en Volvo.",
+    "Köper på fredag hon en Volvo."
    ],
-   "en": "On Friday she buys an electric car.",
+   "en": "On Friday she buys a Volvo.",
    "why": "Verb second again.",
    "base": "Pick the correct Swedish sentence",
-   "say": "På fredag köper hon en elbil.",
+   "say": "På fredag köper hon en Volvo.",
    "voice": "lisa"
   },
   {
    "k": "pick",
-   "tag": "🍬 Candy",
-   "s": "I do not eat candy.",
-   "a": "Jag äter inte godis.",
+   "tag": "🍬 Salmiak",
+   "s": "I do not eat salmiak.",
+   "a": "Jag äter inte salmiak.",
    "opts": [
-    "Jag äter inte godis.",
-    "Jag inte äter godis.",
-    "Inte jag äter godis."
+    "Jag äter inte salmiak.",
+    "Jag inte äter salmiak.",
+    "Inte jag äter salmiak."
    ],
-   "en": "I do not eat candy.",
+   "en": "I do not eat salmiak.",
    "why": "{{inte}} goes right after the verb.",
    "base": "Pick the correct Swedish sentence",
-   "say": "Jag äter inte godis.",
+   "say": "Jag äter inte salmiak.",
    "voice": "nst"
   },
   {
@@ -172,22 +173,22 @@
   },
   {
    "k": "pick",
-   "tag": "🍬 Candy",
-   "s": "I dag äter jag ___ godis.",
+   "tag": "🍬 Ahlgrens bilar",
+   "s": "I dag äter jag ___ Ahlgrens bilar.",
    "a": "inte",
    "opts": [
     "inte",
     "nej",
     "ingen"
    ],
-   "en": "Today I do not eat candy.",
+   "en": "Today I do not eat Ahlgrens bilar.",
    "why": "{{inte}} comes after the verb.",
    "base": "not",
    "voice": "nst"
   },
   {
    "k": "pick",
-   "tag": "🍬 Candy",
+   "tag": "🍬 Lördagsgodis",
    "s": "På ___ äter vi godis.",
    "a": "lördag",
    "opts": [
@@ -220,8 +221,8 @@
   {
    "k": "listen",
    "tag": "👂 Listening",
-   "q": "Listen. Do I eat licorice?",
-   "say": "Jag äter inte lakrits.",
+   "q": "Listen. Do I eat salmiak?",
+   "say": "Jag äter inte salmiak.",
    "a": "No, I do not eat it",
    "opts": [
     "No, I do not eat it",
@@ -229,7 +230,7 @@
     "Only on Saturday",
     "I want to eat it"
    ],
-   "en": "I do not eat licorice.",
+   "en": "I do not eat salmiak.",
    "why": "{{äter inte}}.",
    "voice": "lisa"
   },
@@ -251,7 +252,7 @@
   },
   {
    "k": "type",
-   "tag": "🍬 Candy",
+   "tag": "🍬 Lördagsgodis",
    "s": "På ___ äter vi godis.",
    "a": "lördag",
    "en": "On Saturday we eat candy.",
@@ -261,20 +262,20 @@
   },
   {
    "k": "type",
-   "tag": "🍬 Candy",
-   "s": "Jag äter ___ lakrits.",
+   "tag": "🍬 Salmiak",
+   "s": "Jag äter ___ salmiak.",
    "a": "inte",
-   "en": "I do not eat licorice.",
+   "en": "I do not eat salmiak.",
    "why": "{{inte}} after the verb.",
    "base": "not",
    "voice": "nst"
   },
   {
    "k": "type",
-   "tag": "📺 Basics",
-   "s": "I ___ tittar jag på tv.",
+   "tag": "🌌 Doctor Who",
+   "s": "I ___ tittar jag på Doctor Who.",
    "a": "morgon",
-   "en": "Tomorrow I watch TV.",
+   "en": "Tomorrow I watch Doctor Who.",
    "why": "{{i morgon}} = tomorrow.",
    "base": "tomorrow (i ___)",
    "voice": "lisa"
@@ -291,10 +292,10 @@
   },
   {
    "k": "type",
-   "tag": "⚡ Electric cars",
-   "s": "Han köper ___ en elbil.",
+   "tag": "⚡ Polestar",
+   "s": "Han köper ___ en Polestar.",
    "a": "inte",
-   "en": "He does not buy an electric car.",
+   "en": "He does not buy a Polestar.",
    "why": "{{köper inte}}.",
    "base": "not",
    "voice": "lisa"
