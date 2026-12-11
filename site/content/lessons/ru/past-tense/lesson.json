@@ -1,0 +1,274 @@
+{
+ "id": "past-tense",
+ "language": "ru",
+ "title": "Я смотре'л, я смотре'ла: did",
+ "pattern": "Past tense: -л / -ла / -ли",
+ "blurb": "Say what you did yesterday. Drop -ть, add -л, -ла or -ли.",
+ "tags": [
+  "Taskmaster",
+  "Fallout",
+  "Synthwave",
+  "Family"
+ ],
+ "hintLabel": "Hint",
+ "learn": [
+  "<div class='card'><h2>Past tense in one move</h2>\n<p>Take the dictionary form, drop <b>-ть</b>, and add <b>-л</b>. That is the past tense.</p>\n<p class='big'>{{Вчера' я чита'л кни'гу.|p}}</p>\n<p class='muted'>Yesterday I read a book. {{вчера'}} means yesterday. Dictionary form: {{чита'ть}}.</p></div>",
+  "<div class='card'><h2>The ending shows who</h2>\n<table><tr><th>Who</th><th>Ending</th><th>Example</th></tr>\n<tr><td>a man (я, ты, он)</td><td class='end'>-л</td><td>{{он смотре'л|p}}</td></tr>\n<tr><td>a woman (я, ты, она')</td><td class='end'>-ла</td><td>{{она' смотре'ла|p}}</td></tr>\n<tr><td>we, you all, they</td><td class='end'>-ли</td><td>{{они' смотре'ли|p}}</td></tr></table>\n<div class='note'>Notice that я does not change the verb by itself. A man says {{я смотре'л}}, a woman says {{я смотре'ла}}.</div></div>",
+  "<div class='card'><h2>Same pattern, more verbs</h2>\n<ul class='tight'><li>{{Вчера' мы слу'шали му'зыку.|p}} <span class='muted'>Yesterday we listened to music.</span></li>\n<li>{{Вчера' она' игра'ла.|p}} <span class='muted'>Yesterday she played.</span></li>\n<li>{{Вчера' они' говори'ли по-ру'сски.|p}} <span class='muted'>Yesterday they spoke Russian.</span></li></ul></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the verb, then the past form.",
+ "wordCols": [
+  "Verb",
+  "Past"
+ ],
+ "words": [
+  [
+   "чита'ть",
+   "он чита'л",
+   "read"
+  ],
+  [
+   "смотре'ть",
+   "она' смотре'ла",
+   "watch · Taskmaster"
+  ],
+  [
+   "слу'шать",
+   "мы слу'шали",
+   "listen to · synthwave"
+  ],
+  [
+   "игра'ть",
+   "он игра'л",
+   "play"
+  ],
+  [
+   "де'лать",
+   "она' де'лала",
+   "do, make"
+  ],
+  [
+   "говори'ть",
+   "они' говори'ли",
+   "speak"
+  ],
+  [
+   "вчера'",
+   "вчера' я игра'л",
+   "yesterday"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Вчера' я ___ переда'чу.",
+   "base": "смотре'ть · я (a man)",
+   "a": "смотре'л",
+   "opts": [
+    "смотре'л",
+    "смотре'ла",
+    "смотре'ли",
+    "смотре'ть"
+   ],
+   "en": "Yesterday I watched the show.",
+   "why": "A man adds <b>-л</b>: {{смотре'л}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Вчера' она' ___ му'зыку.",
+   "base": "слу'шать · она'",
+   "a": "слу'шала",
+   "opts": [
+    "слу'шала",
+    "слу'шал",
+    "слу'шали",
+    "слу'шать"
+   ],
+   "en": "Yesterday she listened to music.",
+   "why": "A woman adds <b>-ла</b>: {{слу'шала}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Вчера' мы ___ в игру'.",
+   "base": "игра'ть · мы",
+   "a": "игра'ли",
+   "opts": [
+    "игра'ли",
+    "игра'л",
+    "игра'ла",
+    "игра'ть"
+   ],
+   "en": "Yesterday we played the game.",
+   "why": "We takes <b>-ли</b>: {{игра'ли}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Курье'р ___ по-ру'сски.",
+   "base": "говори'ть · он",
+   "a": "говори'л",
+   "opts": [
+    "говори'л",
+    "говори'ла",
+    "говори'ли",
+    "говори'ть"
+   ],
+   "en": "The Courier spoke Russian.",
+   "why": "A man: {{говори'л}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "👵 Family",
+   "s": "Ба'бушка ___ по-ру'сски.",
+   "base": "говори'ть · она'",
+   "a": "говори'ла",
+   "opts": [
+    "говори'ла",
+    "говори'л",
+    "говори'ли",
+    "говори'ть"
+   ],
+   "en": "Grandma spoke Russian.",
+   "why": "Grandma is a she: {{говори'ла}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Они' ___ пе'сни.",
+   "base": "слу'шать · они'",
+   "a": "слу'шали",
+   "opts": [
+    "слу'шали",
+    "слу'шал",
+    "слу'шала",
+    "слу'шать"
+   ],
+   "en": "They listened to songs.",
+   "why": "They takes <b>-ли</b>: {{слу'шали}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Reading",
+   "s": "Вчера' я ___ кни'гу.",
+   "base": "чита'ть · я (a woman)",
+   "a": "чита'ла",
+   "opts": [
+    "чита'ла",
+    "чита'л",
+    "чита'ли",
+    "чита'ть"
+   ],
+   "en": "Yesterday I read a book. (said by a woman)",
+   "why": "A woman says {{чита'ла}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🛢️ King of the Hill",
+   "s": "Ха'нк ___ кни'гу.",
+   "base": "чита'ть · он",
+   "a": "чита'л",
+   "opts": [
+    "чита'л",
+    "чита'ла",
+    "чита'ли",
+    "чита'ть"
+   ],
+   "en": "Hank read the book.",
+   "why": "Hank is a man: {{чита'л}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who watched the series?",
+   "say": "Вчера' она' смотре'ла сериа'л.",
+   "a": "она'",
+   "opts": [
+    "она'",
+    "он",
+    "мы",
+    "они'"
+   ],
+   "en": "Yesterday she watched the series.",
+   "why": "You heard {{смотре'ла}}, with -ла, so a woman.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who listened to music?",
+   "say": "Вчера' мы слу'шали му'зыку.",
+   "a": "мы",
+   "opts": [
+    "мы",
+    "он",
+    "она'",
+    "я"
+   ],
+   "en": "Yesterday we listened to music.",
+   "why": "You heard {{слу'шали}}, with -ли, so we.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania Nocturne",
+   "s": "Вчера' я ___ сериа'л.",
+   "base": "смотре'ть · я (a woman)",
+   "a": "смотре'ла",
+   "en": "Yesterday I watched the series. (said by a woman)",
+   "why": "{{смотре'ла}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "Вчера' он ___ му'зыку.",
+   "base": "слу'шать · он",
+   "a": "слу'шал",
+   "en": "Yesterday he listened to music.",
+   "why": "{{слу'шал}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Вчера' они' ___ по-ру'сски.",
+   "base": "говори'ть · они'",
+   "a": "говори'ли",
+   "en": "Yesterday they spoke Russian.",
+   "why": "{{говори'ли}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Вчера' она' ___.",
+   "base": "игра'ть · она'",
+   "a": "игра'ла",
+   "en": "Yesterday she played.",
+   "why": "{{игра'ла}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "📚 Reading",
+   "s": "Вчера' мы ___ кни'гу.",
+   "base": "чита'ть · мы",
+   "a": "чита'ли",
+   "en": "Yesterday we read a book.",
+   "why": "{{чита'ли}}.",
+   "voice": "dmitri"
+  }
+ ]
+}

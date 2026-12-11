@@ -1,0 +1,271 @@
+{
+ "id": "adjectives",
+ "language": "ru",
+ "title": "Ста'рый за'мок, но'вая игра': describing",
+ "pattern": "Adjectives match the noun: -ый / -ая / -ое",
+ "blurb": "Describe things: old castle, new game, red planet. The ending follows the noun.",
+ "tags": [
+  "Castlevania",
+  "Metroid",
+  "Pop punk",
+  "Disney"
+ ],
+ "hintLabel": "Meaning",
+ "learn": [
+  "<div class='card'><h2>Describing words copy the noun</h2>\n<p>An adjective changes its ending to match the gender of the noun, just like мой, моя', моё.</p>\n<ul class='tight'><li>{{ста'рый за'мок|p}} <span class='muted'>an old castle (masculine, -ый)</span></li>\n<li>{{но'вая игра'|p}} <span class='muted'>a new game (feminine, -ая)</span></li>\n<li>{{но'вое ме'сто|p}} <span class='muted'>a new place (neuter, -ое)</span></li></ul></div>",
+  "<div class='card'><h2>Four adjectives, three endings</h2>\n<table><tr><th>Meaning</th><th>Masculine</th><th>Feminine</th><th>Neuter</th></tr>\n<tr><td>old</td><td>{{ста'рый}} [[ста'рый]]</td><td>{{ста'рая}} [[ста'рая]]</td><td>{{ста'рое}} [[ста'рое]]</td></tr>\n<tr><td>new</td><td>{{но'вый}} [[но'вый]]</td><td>{{но'вая}} [[но'вая]]</td><td>{{но'вое}} [[но'вое]]</td></tr>\n<tr><td>red</td><td>{{кра'сный}} [[кра'сный]]</td><td>{{кра'сная}} [[кра'сная]]</td><td>{{кра'сное}} [[кра'сное]]</td></tr>\n<tr><td>interesting</td><td>{{интере'сный}} [[интере'сный]]</td><td>{{интере'сная}} [[интере'сная]]</td><td>{{интере'сное}} [[интере'сное]]</td></tr></table></div>",
+  "<div class='card'><h2>Put it together with lesson 6</h2>\n<ul class='tight'><li>{{Э'то мой ста'рый за'мок.|p}} <span class='muted'>This is my old castle.</span></li>\n<li>{{Э'то моя' но'вая игра'.|p}} <span class='muted'>This is my new game.</span></li></ul>\n<div class='note'>Find the noun ending first, pick the gender, and the adjective and мой/моя'/моё all follow.</div></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the noun, then with an adjective.",
+ "wordCols": [
+  "Noun",
+  "With an adjective"
+ ],
+ "words": [
+  [
+   "за'мок",
+   "ста'рый за'мок",
+   "old castle · Castlevania"
+  ],
+  [
+   "игра'",
+   "но'вая игра'",
+   "new game"
+  ],
+  [
+   "пла'нета",
+   "кра'сная пла'нета",
+   "red planet · Metroid"
+  ],
+  [
+   "сериа'л",
+   "интере'сный сериа'л",
+   "interesting series"
+  ],
+  [
+   "мо'ре",
+   "кра'сное мо'ре",
+   "Red Sea"
+  ],
+  [
+   "ба'шня",
+   "ста'рая ба'шня",
+   "old tower"
+  ],
+  [
+   "гита'ра",
+   "но'вая гита'ра",
+   "new guitar · pop punk"
+  ],
+  [
+   "ме'сто",
+   "но'вое ме'сто",
+   "new place"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ за'мок.",
+   "base": "old",
+   "a": "ста'рый",
+   "opts": [
+    "ста'рый",
+    "ста'рая",
+    "ста'рое"
+   ],
+   "en": "This is an old castle.",
+   "why": "{{за'мок}} is masculine: {{ста'рый}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Games",
+   "s": "Э'то ___ игра'.",
+   "base": "new",
+   "a": "но'вая",
+   "opts": [
+    "но'вый",
+    "но'вая",
+    "но'вое"
+   ],
+   "en": "This is a new game.",
+   "why": "{{игра'}} is feminine: {{но'вая}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "Э'то ___ пла'нета.",
+   "base": "red",
+   "a": "кра'сная",
+   "opts": [
+    "кра'сный",
+    "кра'сная",
+    "кра'сное"
+   ],
+   "en": "This is a red planet.",
+   "why": "{{пла'нета}} is feminine: {{кра'сная}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Castlevania Nocturne",
+   "s": "Э'то ___ сериа'л.",
+   "base": "interesting",
+   "a": "интере'сный",
+   "opts": [
+    "интере'сный",
+    "интере'сная",
+    "интере'сное"
+   ],
+   "en": "This is an interesting series.",
+   "why": "{{сериа'л}} is masculine: {{интере'сный}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧜 Disney",
+   "s": "Э'то ___ мо'ре.",
+   "base": "red",
+   "a": "кра'сное",
+   "opts": [
+    "кра'сный",
+    "кра'сная",
+    "кра'сное"
+   ],
+   "en": "This is the Red Sea.",
+   "why": "{{мо'ре}} is neuter: {{кра'сное}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ ба'шня.",
+   "base": "old",
+   "a": "ста'рая",
+   "opts": [
+    "ста'рый",
+    "ста'рая",
+    "ста'рое"
+   ],
+   "en": "This is an old tower.",
+   "why": "{{ба'шня}} ends in -я, so feminine: {{ста'рая}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🏙️ Basics",
+   "s": "Э'то ___ ме'сто.",
+   "base": "new",
+   "a": "но'вое",
+   "opts": [
+    "но'вый",
+    "но'вая",
+    "но'вое"
+   ],
+   "en": "This is a new place.",
+   "why": "{{ме'сто}} is neuter: {{но'вое}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Э'то ___ гита'ра.",
+   "base": "new",
+   "a": "но'вая",
+   "opts": [
+    "но'вый",
+    "но'вая",
+    "но'вое"
+   ],
+   "en": "This is a new guitar.",
+   "why": "{{гита'ра}} is feminine: {{но'вая}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is it?",
+   "say": "Э'то но'вая гита'ра.",
+   "a": "но'вая гита'ра",
+   "opts": [
+    "но'вая гита'ра",
+    "ста'рый за'мок",
+    "кра'сная пла'нета",
+    "интере'сный сериа'л"
+   ],
+   "en": "This is a new guitar.",
+   "why": "You heard {{но'вая гита'ра}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is it?",
+   "say": "Э'то ста'рая ба'шня.",
+   "a": "ста'рая ба'шня",
+   "opts": [
+    "ста'рая ба'шня",
+    "но'вое ме'сто",
+    "кра'сное мо'ре",
+    "ста'рый за'мок"
+   ],
+   "en": "This is an old tower.",
+   "why": "You heard {{ста'рая ба'шня}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🏰 Castlevania",
+   "s": "Э'то ___ за'мок.",
+   "base": "new",
+   "a": "но'вый",
+   "en": "This is a new castle.",
+   "why": "Masculine: {{но'вый}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Э'то ___ игра'.",
+   "base": "interesting",
+   "a": "интере'сная",
+   "en": "This is an interesting game.",
+   "why": "Feminine: {{интере'сная}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🏙️ Basics",
+   "s": "Э'то ___ ме'сто.",
+   "base": "interesting",
+   "a": "интере'сное",
+   "en": "This is an interesting place.",
+   "why": "Neuter: {{интере'сное}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🪐 Metroid",
+   "s": "Э'то ___ пла'нета.",
+   "base": "old",
+   "a": "ста'рая",
+   "en": "This is an old planet.",
+   "why": "Feminine: {{ста'рая}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ ба'шня.",
+   "base": "red",
+   "a": "кра'сная",
+   "en": "This is a red tower.",
+   "why": "Feminine: {{кра'сная}}.",
+   "voice": "ruslan"
+  }
+ ]
+}

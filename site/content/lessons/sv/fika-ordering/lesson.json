@@ -1,0 +1,296 @@
+{
+ "id": "fika-ordering",
+ "language": "sv",
+ "title": "Fika: Jag vill ha en kanelbulle",
+ "pattern": "Ordering: Jag vill ha / Kan jag få",
+ "blurb": "Order coffee and a pastry like a local, and understand the price.",
+ "tags": [
+  "Fika",
+  "Culture",
+  "Candy"
+ ],
+ "hintLabel": "Hint",
+ "learn": [
+  "<div class='card'><h2>Fika is a coffee break with something sweet</h2>\n<p>Fika is a Swedish habit, and a word that is both a noun and a verb. Here are two polite ways to order.</p>\n<ul class='tight'>\n<li>{{Jag vill ha en kanelbulle, tack.|p}} <span class='muted'>I would like a cinnamon bun, thanks.</span></li>\n<li>{{Kan jag få ett kaffe?|p}} <span class='muted'>Can I have a coffee?</span></li></ul>\n<div class='note'>{{vill ha}} literally means “want to have”. {{Kan jag få}} means “can I get”.</div></div>",
+  "<div class='card'><h2>Don't forget en or ett</h2>\n<p>The thing you order has its en or ett, as in the first lesson.</p>\n<ul class='tight'><li>{{en kopp te|p}} <span class='muted'>a cup of tea</span></li><li>{{ett glas vatten|p}} <span class='muted'>a glass of water</span></li>\n<li>{{en glass|p}} <span class='muted'>an ice cream (note: glass, with two s)</span></li></ul></div>",
+  "<div class='card'><h2>Thanks and price</h2>\n<ul class='tight'>\n<li>{{Tack!|p}} <span class='muted'>Thanks.</span> {{Varsågod.|p}} <span class='muted'>Here you go / you are welcome.</span></li>\n<li>{{Hur mycket kostar det?|p}} <span class='muted'>How much does it cost?</span></li>\n<li>{{Det kostar trettio kronor.|p}} <span class='muted'>It costs thirty crowns.</span> ({{tjugo}} is twenty.)</li></ul></div>"
+ ],
+ "wordsTitle": "Ordering at a fika",
+ "wordsSub": "Tap ▶ for each one.",
+ "wordCols": [
+  "Item",
+  "Order it"
+ ],
+ "words": [
+  [
+   "en kanelbulle",
+   "Jag vill ha en kanelbulle, tack.",
+   "a cinnamon bun"
+  ],
+  [
+   "ett kaffe",
+   "Kan jag få ett kaffe?",
+   "a coffee"
+  ],
+  [
+   "en kopp te",
+   "Kan jag få en kopp te?",
+   "a cup of tea"
+  ],
+  [
+   "en kladdkaka",
+   "Jag vill ha en kladdkaka, tack.",
+   "a sticky chocolate cake"
+  ],
+  [
+   "en glass",
+   "Jag vill ha en glass, tack.",
+   "an ice cream"
+  ],
+  [
+   "en prinsesstårta",
+   "Kan jag få en prinsesstårta?",
+   "a princess cake"
+  ],
+  [
+   "en smörgås",
+   "Jag vill ha en smörgås, tack.",
+   "a sandwich"
+  ],
+  [
+   "ett glas vatten",
+   "Kan jag få ett glas vatten?",
+   "a glass of water"
+  ],
+  [
+   "en lussekatt",
+   "Kan jag få en lussekatt, tack?",
+   "a saffron bun"
+  ],
+  [
+   "lösgodis",
+   "Jag vill ha lösgodis, tack.",
+   "pick-and-mix candy"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🥐 Fika",
+   "s": "Jag ___ ha en kanelbulle, tack.",
+   "a": "vill",
+   "opts": [
+    "vill",
+    "kan",
+    "har",
+    "är"
+   ],
+   "en": "I would like a cinnamon bun, thanks.",
+   "why": "{{vill ha}} = want to have.",
+   "base": "want",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍵 Fika",
+   "s": "Kan jag ___ en kopp te?",
+   "a": "få",
+   "opts": [
+    "få",
+    "ha",
+    "ta",
+    "gå"
+   ],
+   "en": "Can I have a cup of tea?",
+   "why": "{{Kan jag få}} = can I get.",
+   "base": "get",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "☕ Fika",
+   "s": "Jag vill ha ___ kaffe.",
+   "a": "ett",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "I would like a coffee.",
+   "why": "{{ett kaffe}}.",
+   "base": "a",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍫 Fika",
+   "s": "Kan jag få ___ kladdkaka?",
+   "a": "en",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "Can I have a sticky chocolate cake?",
+   "why": "{{en kladdkaka}}.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "💧 Basics",
+   "s": "Jag vill ha ___ glas vatten.",
+   "a": "ett",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "I would like a glass of water.",
+   "why": "{{ett glas}}.",
+   "base": "a",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🥯 Fika",
+   "s": "Kan jag få ___ lussekatt, tack?",
+   "a": "en",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "Can I have a saffron bun, please?",
+   "why": "{{en lussekatt}}.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🙏 Polite",
+   "s": "Tack! — ___.",
+   "a": "Varsågod",
+   "opts": [
+    "Varsågod",
+    "Hej",
+    "Nej",
+    "Ursäkta"
+   ],
+   "en": "Thanks! — Here you go.",
+   "why": "{{Varsågod}} is the reply to tack.",
+   "base": "Here you go",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "💰 Shopping",
+   "s": "___ mycket kostar det?",
+   "a": "Hur",
+   "opts": [
+    "Hur",
+    "Vad",
+    "Var",
+    "Vem"
+   ],
+   "en": "How much does it cost?",
+   "why": "{{Hur mycket}} = how much.",
+   "base": "How",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What do I want?",
+   "say": "Jag vill ha en kanelbulle, tack.",
+   "a": "A cinnamon bun",
+   "opts": [
+    "A cinnamon bun",
+    "A coffee",
+    "Ice cream",
+    "Candy"
+   ],
+   "en": "I would like a cinnamon bun, thanks.",
+   "why": "{{en kanelbulle}}.",
+   "voice": "nst"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is being asked?",
+   "say": "Kan jag få ett kaffe?",
+   "a": "May I have a coffee?",
+   "opts": [
+    "May I have a coffee?",
+    "Do you have a bun?",
+    "Where is the cafe?",
+    "How much is it?"
+   ],
+   "en": "Can I have a coffee?",
+   "why": "{{Kan jag få}} asks politely.",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. How much is it?",
+   "say": "Det kostar trettio kronor.",
+   "a": "Thirty crowns",
+   "opts": [
+    "Thirty crowns",
+    "Twenty crowns",
+    "Ten crowns",
+    "Forty crowns"
+   ],
+   "en": "It costs thirty crowns.",
+   "why": "{{trettio}} is thirty.",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🥐 Fika",
+   "s": "Jag vill ___ en kladdkaka.",
+   "a": "ha",
+   "en": "I would like a sticky chocolate cake.",
+   "why": "{{vill ha}}.",
+   "base": "have",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🍦 Fika",
+   "s": "Kan jag ___ en glass?",
+   "a": "få",
+   "en": "Can I have an ice cream?",
+   "why": "{{Kan jag få}}.",
+   "base": "get",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "💧 Basics",
+   "s": "Jag vill ha ett ___ vatten.",
+   "a": "glas",
+   "en": "I would like a glass of water.",
+   "why": "{{glas}} (one s) is the glass you drink from. {{glass}} (two s) is ice cream.",
+   "base": "glass (to drink from)",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🙏 Polite",
+   "s": "Jag vill ha en kanelbulle, ___.",
+   "a": "tack",
+   "en": "I would like a cinnamon bun, thanks.",
+   "why": "{{tack}} = thanks.",
+   "base": "thanks",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "💰 Shopping",
+   "s": "Det ___ tjugo kronor.",
+   "a": "kostar",
+   "en": "It costs twenty crowns.",
+   "why": "{{kostar}} = costs.",
+   "base": "costs",
+   "voice": "lisa"
+  }
+ ]
+}

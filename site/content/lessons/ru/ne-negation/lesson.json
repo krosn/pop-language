@@ -1,0 +1,266 @@
+{
+ "id": "ne-negation",
+ "language": "ru",
+ "title": "Я не хочу': saying no",
+ "pattern": "не goes right before the word",
+ "blurb": "Say what you do not want, love or can do. Put не before the verb.",
+ "tags": [
+  "Groceries",
+  "Castlevania",
+  "Fallout",
+  "Synthwave"
+ ],
+ "hintLabel": "Task",
+ "learn": [
+  "<div class='card'><h2>Not: не</h2>\n<p>To say <i>not</i>, put {{не}} right before the word you are negating. Nothing else changes.</p>\n<p class='big'>{{Я не хочу' пить во'ду.|p}}</p>\n<p class='muted'>I do not want to drink water.</p></div>",
+  "<div class='card'><h2>Yes and no, and more examples</h2>\n<table><tr><th>Positive</th><th>Negative</th></tr>\n<tr><td>{{Я хочу'.}}</td><td>{{Я не хочу'.|p}}</td></tr>\n<tr><td>{{Я люблю' ры'бу.}}</td><td>{{Я не люблю' ры'бу.|p}}</td></tr>\n<tr><td>{{Я могу'.}}</td><td>{{Я не могу'.|p}}</td></tr>\n<tr><td>{{Я смотрю' сериа'л.}}</td><td>{{Я не смотрю' сериа'л.|p}}</td></tr></table>\n<p>{{Да}} is yes. {{Нет}} is no. {{Да|p}} {{Нет|p}}</p></div>",
+  "<div class='card'><h2>не before a noun</h2>\n<p>The same word works before a noun to say “this is not a …”.</p>\n<ul class='tight'><li>{{Э'то не ко'шка.|p}} <span class='muted'>This is not a cat.</span></li>\n<li>{{Э'то не за'мок.|p}} <span class='muted'>This is not a castle.</span></li></ul>\n<div class='note'>{{не}} and {{нет}} look alike but do different jobs. {{нет}} is the answer “no”. {{не}} goes inside the sentence.</div></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the positive, then the negative.",
+ "wordCols": [
+  "Positive",
+  "Negative"
+ ],
+ "words": [
+  [
+   "хочу'",
+   "не хочу'",
+   "I want · I do not want"
+  ],
+  [
+   "люблю'",
+   "не люблю'",
+   "I love · I do not love"
+  ],
+  [
+   "могу'",
+   "не могу'",
+   "I can · I cannot"
+  ],
+  [
+   "смотрю'",
+   "не смотрю'",
+   "I watch · I do not watch"
+  ],
+  [
+   "слу'шаю",
+   "не слу'шаю",
+   "I listen · I do not listen"
+  ],
+  [
+   "да",
+   "нет",
+   "yes · no"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🥤 Groceries",
+   "s": "Я не хочу' пить во'ду.",
+   "base": "Pick the English meaning",
+   "a": "I do not want to drink water.",
+   "opts": [
+    "I want to drink water.",
+    "I do not want to drink water.",
+    "I cannot drink water.",
+    "I do not love water."
+   ],
+   "en": "I do not want to drink water.",
+   "why": "{{не хочу'}} means I do not want.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🐟 Groceries",
+   "s": "Я не люблю' ры'бу.",
+   "base": "Pick the English meaning",
+   "a": "I do not like fish.",
+   "opts": [
+    "I like fish.",
+    "I do not like fish.",
+    "I do not want fish.",
+    "I see fish."
+   ],
+   "en": "I do not like fish.",
+   "why": "{{не люблю'}} means I do not love or like.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "👵 Family",
+   "s": "Я не могу' говори'ть по-ру'сски.",
+   "base": "Pick the English meaning",
+   "a": "I cannot speak Russian.",
+   "opts": [
+    "I can speak Russian.",
+    "I cannot speak Russian.",
+    "I want to speak Russian.",
+    "I love Russian."
+   ],
+   "en": "I cannot speak Russian.",
+   "why": "{{не могу'}} means I cannot.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🐈 Basics",
+   "s": "Э'то не ко'шка.",
+   "base": "Pick the English meaning",
+   "a": "This is not a cat.",
+   "opts": [
+    "This is a cat.",
+    "This is not a cat.",
+    "This is not a game.",
+    "I have a cat."
+   ],
+   "en": "This is not a cat.",
+   "why": "{{не}} before the noun: not a cat.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania Nocturne",
+   "s": "Я не смотрю' сериа'л.",
+   "base": "Pick the English meaning",
+   "a": "I am not watching the series.",
+   "opts": [
+    "I am watching the series.",
+    "I am not watching the series.",
+    "I do not want the series.",
+    "I am not listening to the series."
+   ],
+   "en": "I am not watching the series.",
+   "why": "{{не смотрю'}}: I do not watch.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я ___ слу'шаю му'зыку.",
+   "base": "I do not listen",
+   "a": "не",
+   "opts": [
+    "не",
+    "нет",
+    "да"
+   ],
+   "en": "I do not listen to music.",
+   "why": "{{не}} goes right before the verb. {{нет}} is the answer no.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ за'мок.",
+   "base": "This is not",
+   "a": "не",
+   "opts": [
+    "не",
+    "нет",
+    "да"
+   ],
+   "en": "This is not a castle.",
+   "why": "{{не}} before the noun.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥤 Groceries",
+   "s": "Я ___ хочу' пить.",
+   "base": "I do not want",
+   "a": "не",
+   "opts": [
+    "не",
+    "нет",
+    "да"
+   ],
+   "en": "I do not want to drink.",
+   "why": "{{не хочу'}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Do I want water?",
+   "say": "Я не хочу' пить во'ду.",
+   "a": "No, I do not want water.",
+   "opts": [
+    "Yes, I want water.",
+    "No, I do not want water.",
+    "I can drink water.",
+    "I love water."
+   ],
+   "en": "I do not want to drink water.",
+   "why": "You heard {{не хочу'}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Is it a castle?",
+   "say": "Э'то не за'мок.",
+   "a": "No, it is not a castle.",
+   "opts": [
+    "Yes, it is a castle.",
+    "No, it is not a castle.",
+    "I want a castle.",
+    "I have a castle."
+   ],
+   "en": "This is not a castle.",
+   "why": "You heard {{не за'мок}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "☢️ Fallout",
+   "s": "___, я не хочу'.",
+   "base": "no",
+   "a": "Нет",
+   "en": "No, I do not want to.",
+   "why": "{{Нет}} is the answer no.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🐈 Basics",
+   "s": "___, у меня' есть ко'шка.",
+   "base": "yes",
+   "a": "Да",
+   "en": "Yes, I have a cat.",
+   "why": "{{Да}} is yes. Callback to lesson 2.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania Nocturne",
+   "s": "Я ___ хочу' смотре'ть сериа'л.",
+   "base": "not",
+   "a": "не",
+   "en": "I do not want to watch the series.",
+   "why": "{{не}} before the verb.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "📚 Reading",
+   "s": "Я ___ могу' чита'ть.",
+   "base": "not",
+   "a": "не",
+   "en": "I cannot read.",
+   "why": "{{не могу'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🐈 Basics",
+   "s": "Э'то ___ ко'шка.",
+   "base": "not",
+   "a": "не",
+   "en": "This is not a cat.",
+   "why": "{{не}} before the noun.",
+   "voice": "denis"
+  }
+ ]
+}

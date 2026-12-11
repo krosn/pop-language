@@ -1,0 +1,377 @@
+{
+ "id": "prepositional-where",
+ "language": "ru",
+ "title": "Where? В Москве́ и на конце́рте",
+ "pattern": "Prepositional case: в/на + -е",
+ "blurb": "Say where things are: в за́мке, на рабо́те, в Москве́.",
+ "tags": [
+  "Castlevania",
+  "Paramore",
+  "King of the Hill",
+  "Metroid"
+ ],
+ "hintLabel": "Dictionary form",
+ "learn": [
+  "<div class=\"card\">\n  <h2>The question is “where?”</h2>\n  <p>When you say <i>where</i> something is, the place word changes its ending to <b>-е</b> and follows <b>в</b> or <b>на</b>.\n  Linguists call this the <i>prepositional case</i>. You can just call it “the where-form”.</p>\n  <p class=\"big\">Дра́кула живёт {{в за́мке}}. [[Дра́кула живёт в за́мке.]]</p>\n  <p class=\"muted\">Dracula lives <b>in the castle</b>. The dictionary form is {{за́мок}}, the where-form is {{за́мке}}.</p>\n</div>",
+  "<div class=\"card\">\n  <h2>В or на?</h2>\n  <div class=\"rule\">\n    <div><h3>в [[в]]</h3>\n      <b>inside</b> something enclosed\n      <ul class=\"tight\">\n        <li>{{в за́мке}} <span class=\"muted\">castle</span></li>\n        <li>{{в магази́не}} <span class=\"muted\">store</span></li>\n        <li>{{в маши́не}} <span class=\"muted\">car</span></li>\n        <li>{{в игре́}} <span class=\"muted\">game</span></li>\n      </ul></div>\n    <div><h3>на [[на]]</h3>\n      <b>on</b> surfaces, <b>at</b> events and activities, plus some set words\n      <ul class=\"tight\">\n        <li>{{на конце́рте}} <span class=\"muted\">concert</span></li>\n        <li>{{на рабо́те}} <span class=\"muted\">work</span></li>\n        <li>{{на ры́нке}} <span class=\"muted\">market</span></li>\n        <li>{{на пла́нете}} <span class=\"muted\">planet</span></li>\n      </ul></div>\n  </div>\n  <div class=\"note\">Some places just take на and you learn them one at a time. Do not worry about getting them all now. Duolingo will keep reinforcing them.</div>\n</div>",
+  "<div class=\"card\">\n  <h2>How the ending changes</h2>\n  <table>\n    <tr><th>Word ends in</th><th>Dictionary</th><th></th><th>Where-form</th></tr>\n    <tr><td>a consonant</td><td>{{конце́рт}}</td><td class=\"arrow\">→</td><td>{{конце́рт}}<span class=\"end\">е</span> [[на конце́рте]]</td></tr>\n    <tr><td>-а</td><td>{{Москва́}}</td><td class=\"arrow\">→</td><td>{{Москв}}<span class=\"end\">е́</span> [[в Москве́]]</td></tr>\n    <tr><td>-я</td><td>{{пусты́ня}}</td><td class=\"arrow\">→</td><td>{{пусты́н}}<span class=\"end\">е</span> [[в пусты́не]]</td></tr>\n    <tr><td>-ь</td><td>{{кора́бль}}</td><td class=\"arrow\">→</td><td>{{корабл}}<span class=\"end\">е́</span> [[на корабле́]]</td></tr>\n    <tr><td>-ия</td><td>{{Росси́я}}</td><td class=\"arrow\">→</td><td>{{Росси́}}<span class=\"end\">и</span> [[в Росси́и]]</td></tr>\n  </table>\n  <div class=\"note\"><b>Two small things to notice.</b> In {{за́мок → в за́мке}} the little о drops out. And in {{Москва́ → в Москве́}} the stress moves to the end, so trust the stress marks.</div>\n</div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to a word to hear it, then the phrase.",
+ "wordCols": [
+  "Word",
+  "In / at"
+ ],
+ "words": [
+  [
+   "за'мок",
+   "в за'мке",
+   "castle · Castlevania"
+  ],
+  [
+   "конце'рт",
+   "на конце'рте",
+   "concert · pop punk"
+  ],
+  [
+   "Москва'",
+   "в Москве'",
+   "Moscow · relatives"
+  ],
+  [
+   "Росси'я",
+   "в Росси'и",
+   "Russia"
+  ],
+  [
+   "магази'н",
+   "в магази'не",
+   "store · groceries"
+  ],
+  [
+   "рабо'та",
+   "на рабо'те",
+   "work · King of the Hill"
+  ],
+  [
+   "игра'",
+   "в игре'",
+   "game · Outer Worlds"
+  ],
+  [
+   "кора'бль",
+   "на корабле'",
+   "ship · Outer Worlds"
+  ],
+  [
+   "пла'нета",
+   "на пла'нете",
+   "planet · Metroid"
+  ],
+  [
+   "ры'нок",
+   "на ры'нке",
+   "market"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Мы ___ конце'рте.",
+   "a": "на",
+   "opts": [
+    "в",
+    "на"
+   ],
+   "en": "We are at the concert. (Paramore!)",
+   "why": "Events and activities take <b>на</b>: {{на конце́рте}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Дра'кула живёт ___ за'мке.",
+   "a": "в",
+   "opts": [
+    "в",
+    "на"
+   ],
+   "en": "Dracula lives in the castle.",
+   "why": "A castle is something you are <i>inside</i>, so <b>в</b>.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Ха'нк ___ рабо'те.",
+   "a": "на",
+   "opts": [
+    "в",
+    "на"
+   ],
+   "en": "Hank is at work.",
+   "why": "{{на рабо́те}} is a set phrase. Just memorize it.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Metroid",
+   "s": "Са'мус ___ пла'нете.",
+   "a": "на",
+   "opts": [
+    "в",
+    "на"
+   ],
+   "en": "Samus is on the planet.",
+   "why": "Planets are surfaces: {{на пла́нете}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Алука'рд живёт в ___.",
+   "base": "за'мок",
+   "a": "за'мке",
+   "opts": [
+    "за'мок",
+    "за'мке",
+    "за'мка",
+    "за'мку"
+   ],
+   "en": "Alucard lives in the castle.",
+   "why": "Consonant + <b>е</b>, and the о drops out: {{за́мок → за́мке}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Ха'нк живёт в ___.",
+   "base": "Те'ксас",
+   "a": "Те'ксасе",
+   "opts": [
+    "Те'ксас",
+    "Те'ксасе",
+    "Те'ксаса",
+    "Те'ксасу"
+   ],
+   "en": "Hank lives in Texas.",
+   "why": "Ends in a consonant, so add <b>е</b>.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Синтве'йв игра'ет в ___.",
+   "base": "маши'на",
+   "a": "маши'не",
+   "opts": [
+    "маши'на",
+    "маши'не",
+    "маши'ну",
+    "маши'ны"
+   ],
+   "en": "Synthwave is playing in the car.",
+   "why": "-а becomes <b>-е</b>: {{маши́на → маши́не}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Аладдин в ___.",
+   "base": "пусты'ня",
+   "a": "пусты'не",
+   "opts": [
+    "пусты'ня",
+    "пусты'не",
+    "пусты'ню",
+    "пусты'ни"
+   ],
+   "en": "Aladdin is in the desert.",
+   "why": "-я becomes <b>-е</b>: {{пусты́ня → пусты́не}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 The Outer Worlds",
+   "s": "Мы на ___.",
+   "base": "кора'бль",
+   "a": "корабле'",
+   "opts": [
+    "корабле'",
+    "кора'бль",
+    "корабля'",
+    "кора'блю"
+   ],
+   "en": "We are on the ship.",
+   "why": "-ь becomes <b>-е</b>, and the stress jumps to the end: {{корабле́}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where is Hank?",
+   "say": "Ха'нк в магази'не.",
+   "a": "в магази'не",
+   "opts": [
+    "в магази'не",
+    "на рабо'те",
+    "в за'мке",
+    "на конце'рте"
+   ],
+   "en": "Hank is in the store.",
+   "why": "You heard {{в магази́не}}, the ending <b>-е</b> after в.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where is the family?",
+   "say": "Мы в Москве'.",
+   "a": "в Москве'",
+   "opts": [
+    "в Росси'и",
+    "в Москве'",
+    "на ры'нке",
+    "в игре'"
+   ],
+   "en": "We are in Moscow.",
+   "why": "{{Москве́}} is Moscow. Compare it with {{Росси́и}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🗡️ Zelda",
+   "s": "Ли'нк в ___.",
+   "base": "Хайру'л",
+   "a": "Хайру'ле",
+   "opts": [
+    "Хайру'л",
+    "Хайру'ле",
+    "Хайру'ла",
+    "Хайру'лу"
+   ],
+   "en": "Link is in Hyrule.",
+   "why": "Consonant + <b>е</b>: {{Хайру́ле}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 The Simpsons",
+   "s": "Го'мер в ___.",
+   "base": "бар",
+   "a": "ба'ре",
+   "opts": [
+    "бар",
+    "ба'ре",
+    "ба'ра",
+    "ба'ру"
+   ],
+   "en": "Homer is at the bar.",
+   "why": "Consonant + <b>е</b>: {{в ба́ре}}. Homer would approve.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🍄 Mario",
+   "s": "Ма'рио в ___.",
+   "base": "труба'",
+   "a": "трубе'",
+   "opts": [
+    "труба'",
+    "трубе'",
+    "тру'бу",
+    "тру'бы"
+   ],
+   "en": "Mario is in the pipe.",
+   "why": "-а becomes <b>-е</b>, and the stress moves to the end: {{трубе́}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where is Simba?",
+   "say": "Си'мба в сава'нне.",
+   "a": "в сава'нне",
+   "opts": [
+    "в сава'нне",
+    "на ры'нке",
+    "в шко'ле",
+    "на корабле'"
+   ],
+   "en": "Simba is in the savanna.",
+   "why": "You heard {{в сава́нне}}. Ends in <b>-е</b> after в.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "⭐ Star Wars",
+   "s": "Лю'к на ___.",
+   "base": "Татуи'н",
+   "a": "Татуи'не",
+   "en": "Luke is on Tatooine.",
+   "why": "Planets take <b>на</b>, and the consonant gets <b>е</b>: {{на Татуи́не}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🦁 Disney",
+   "s": "Лев живёт в ___.",
+   "base": "сава'нна",
+   "a": "сава'нне",
+   "en": "The lion lives in the savanna.",
+   "why": "-а becomes <b>-е</b>: {{сава́нна → сава́нне}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "☢️ Fallout",
+   "s": "Курье'р в ___.",
+   "base": "Нью-Ве'гас",
+   "a": "Нью-Ве'гасе",
+   "en": "The Courier is in New Vegas.",
+   "why": "Consonant + <b>е</b>: {{Нью-Ве́гасе}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🏠 Taskmaster",
+   "s": "Уча'стники в ___.",
+   "base": "дом",
+   "a": "до'ме",
+   "en": "The contestants are in the house.",
+   "why": "Consonant + <b>е</b>: {{до́ме}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "👵 Family",
+   "s": "Ба'бушка в ___.",
+   "base": "Москва'",
+   "a": "Москве'",
+   "en": "Grandma is in Moscow.",
+   "why": "-а becomes <b>-е</b>, with the stress at the end: {{Москве́}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🇷🇺 Family",
+   "s": "Дя'дя живёт в ___.",
+   "base": "Росси'я",
+   "a": "Росси'и",
+   "en": "Uncle lives in Russia.",
+   "why": "Words in <b>-ия</b> end in <b>-ии</b>: {{Росси́и}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🏰 Disney",
+   "s": "Золу'шка в ___.",
+   "base": "ска'зка",
+   "a": "ска'зке",
+   "en": "Cinderella is in a fairy tale.",
+   "why": "-а becomes <b>-е</b>: {{ска́зка → ска́зке}}.",
+   "voice": "irina"
+  }
+ ]
+}

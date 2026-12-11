@@ -1,0 +1,259 @@
+{
+ "id": "question-words",
+ "language": "ru",
+ "title": "Где? Кто? Что?: asking",
+ "pattern": "Question words go first",
+ "blurb": "Ask where, who, what, when and how. Put the question word first and keep the rest.",
+ "tags": [
+  "Castlevania",
+  "Metroid",
+  "Pop punk",
+  "Family"
+ ],
+ "hintLabel": "Meaning",
+ "learn": [
+  "<div class='card'><h2>Question word first</h2>\n<p>To ask a question, put a question word at the start. The rest of the sentence stays as you would say it.</p>\n<ul class='tight'><li>{{Где биле'ты?|p}} <span class='muted'>Where are the tickets?</span></li>\n<li>{{Кто э'то?|p}} <span class='muted'>Who is this?</span></li>\n<li>{{Что э'то?|p}} <span class='muted'>What is this?</span></li></ul></div>",
+  "<div class='card'><h2>Five question words</h2>\n<table><tr><th>Word</th><th>Meaning</th><th>Example</th></tr>\n<tr><td>{{где|p}}</td><td>where</td><td>{{Где Са'мус?|p}}</td></tr>\n<tr><td>{{кто|p}}</td><td>who</td><td>{{Кто э'то?|p}}</td></tr>\n<tr><td>{{что|p}}</td><td>what</td><td>{{Что э'то?|p}}</td></tr>\n<tr><td>{{когда'|p}}</td><td>when</td><td>{{Когда' конце'рт?|p}}</td></tr>\n<tr><td>{{как|p}}</td><td>how</td><td>{{Как дела'?|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Кто or что?</h2>\n<p>Use {{кто}} for people <b>and animals</b>, and {{что}} for things.</p>\n<ul class='tight'><li>{{Кто э'то? Э'то ба'бушка.|p}}</li><li>{{Кто э'то? Э'то ко'шка.|p}} <span class='muted'>a cat counts as a who</span></li>\n<li>{{Что э'то? Э'то за'мок.|p}}</li></ul></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the word, then a question.",
+ "wordCols": [
+  "Question word",
+  "In a question"
+ ],
+ "words": [
+  [
+   "где",
+   "Где биле'ты?",
+   "where"
+  ],
+  [
+   "кто",
+   "Кто э'то?",
+   "who"
+  ],
+  [
+   "что",
+   "Что э'то?",
+   "what"
+  ],
+  [
+   "когда'",
+   "Когда' конце'рт?",
+   "when"
+  ],
+  [
+   "как",
+   "Как дела'?",
+   "how"
+  ],
+  [
+   "сего'дня",
+   "конце'рт сего'дня",
+   "today"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___ э'то? Э'то Дра'кула.",
+   "base": "who",
+   "a": "Кто",
+   "opts": [
+    "Кто",
+    "Что",
+    "Где",
+    "Когда'"
+   ],
+   "en": "Who is this? This is Dracula.",
+   "why": "Dracula is a person: {{кто}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___ э'то? Э'то за'мок.",
+   "base": "what",
+   "a": "Что",
+   "opts": [
+    "Кто",
+    "Что",
+    "Где",
+    "Как"
+   ],
+   "en": "What is this? This is a castle.",
+   "why": "A castle is a thing: {{что}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "___ биле'ты? У меня'.",
+   "base": "where",
+   "a": "Где",
+   "opts": [
+    "Где",
+    "Кто",
+    "Что",
+    "Когда'"
+   ],
+   "en": "Where are the tickets? I have them.",
+   "why": "{{где}} asks where.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "___ конце'рт? Сего'дня.",
+   "base": "when",
+   "a": "Когда'",
+   "opts": [
+    "Когда'",
+    "Где",
+    "Кто",
+    "Как"
+   ],
+   "en": "When is the concert? Today.",
+   "why": "{{когда'}} asks when.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "💬 Chat",
+   "s": "___ дела'? Хорошо'.",
+   "base": "how",
+   "a": "Как",
+   "opts": [
+    "Как",
+    "Где",
+    "Что",
+    "Кто"
+   ],
+   "en": "How are you? Good.",
+   "why": "{{Как дела'?}} is the everyday way to ask how things are.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "___ Са'мус? На пла'нете.",
+   "base": "where",
+   "a": "Где",
+   "opts": [
+    "Где",
+    "Кто",
+    "Что",
+    "Когда'"
+   ],
+   "en": "Where is Samus? On the planet.",
+   "why": "The answer is a place, so {{где}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🐈 Basics",
+   "s": "___ э'то? Э'то ко'шка.",
+   "base": "who or what?",
+   "a": "Кто",
+   "opts": [
+    "Кто",
+    "Что",
+    "Где",
+    "Когда'"
+   ],
+   "en": "Who is this? This is a cat.",
+   "why": "Animals count as {{кто}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "___ э'то? Э'то молоко'.",
+   "base": "who or what?",
+   "a": "Что",
+   "opts": [
+    "Кто",
+    "Что",
+    "Где",
+    "Как"
+   ],
+   "en": "What is this? This is milk.",
+   "why": "Milk is a thing: {{что}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is being asked?",
+   "say": "Где ба'бушка?",
+   "a": "Where is grandma?",
+   "opts": [
+    "Where is grandma?",
+    "Who is grandma?",
+    "When is grandma?",
+    "How is grandma?"
+   ],
+   "en": "Where is grandma?",
+   "why": "You heard {{где}}, where.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is being asked?",
+   "say": "Когда' конце'рт?",
+   "a": "When is the concert?",
+   "opts": [
+    "When is the concert?",
+    "Where is the concert?",
+    "What is the concert?",
+    "Who is the concert?"
+   ],
+   "en": "When is the concert?",
+   "why": "You heard {{когда'}}, when.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🛢️ King of the Hill",
+   "s": "___ э'то? Э'то Ха'нк.",
+   "base": "who",
+   "a": "Кто",
+   "en": "Who is this? This is Hank.",
+   "why": "{{Кто}} for a person.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🪐 Metroid",
+   "s": "___ э'то? Э'то пла'нета.",
+   "base": "what",
+   "a": "Что",
+   "en": "What is this? This is a planet.",
+   "why": "{{Что}} for a thing.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "___ ты? В Москве'.",
+   "base": "where",
+   "a": "Где",
+   "en": "Where are you? In Moscow.",
+   "why": "{{Где}} asks for a place. Remember в Москве' from lesson 1.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "💬 Chat",
+   "s": "___ дела'? Хорошо'.",
+   "base": "how",
+   "a": "Как",
+   "en": "How are you? Good.",
+   "why": "{{Как дела'?}}",
+   "voice": "ruslan"
+  }
+ ]
+}

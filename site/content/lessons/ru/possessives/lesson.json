@@ -1,0 +1,276 @@
+{
+ "id": "possessives",
+ "language": "ru",
+ "title": "Мой брат, моя' сестра': my",
+ "pattern": "Possessives: мой / моя' / моё",
+ "blurb": "Say my brother, my sister, my milk. The word for my follows the noun.",
+ "tags": [
+  "Castlevania",
+  "Pop punk",
+  "Family",
+  "Disney"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>“My” has three forms</h2>\n<p>The word for <i>my</i> matches the noun that follows. Masculine nouns take {{мой}}, feminine take {{моя'}}, neuter take {{моё}}.</p>\n<ul class='tight'><li>{{Э'то мой брат.|p}} <span class='muted'>This is my brother.</span></li>\n<li>{{Э'то моя' сестра'.|p}} <span class='muted'>This is my sister.</span></li>\n<li>{{Э'то моё молоко'.|p}} <span class='muted'>This is my milk.</span></li></ul></div>",
+  "<div class='card'><h2>Read the gender off the ending</h2>\n<table><tr><th>Noun ends in</th><th>Gender</th><th>My</th></tr>\n<tr><td>a consonant</td><td>masculine</td><td>{{мой за'мок|p}}</td></tr>\n<tr><td>-а or -я</td><td>feminine</td><td>{{моя' игра'|p}}</td></tr>\n<tr><td>-о or -е</td><td>neuter</td><td>{{моё мо'ре|p}}</td></tr></table></div>",
+  "<div class='card'><h2>A family exception</h2>\n<p>Some words for men end in -а, but they are still masculine. The best known is {{па'па}}, dad.</p>\n<p class='big'>{{Э'то мой па'па.|p}}</p>\n<p class='muted'>This is my dad. Use мой, because dad is a man.</p></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the word, then with my.",
+ "wordCols": [
+  "Word",
+  "With my"
+ ],
+ "words": [
+  [
+   "брат",
+   "мой брат",
+   "brother"
+  ],
+  [
+   "сестра'",
+   "моя' сестра'",
+   "sister"
+  ],
+  [
+   "друг",
+   "мой друг",
+   "friend"
+  ],
+  [
+   "ба'бушка",
+   "моя' ба'бушка",
+   "grandma"
+  ],
+  [
+   "за'мок",
+   "мой за'мок",
+   "castle · Castlevania"
+  ],
+  [
+   "игра'",
+   "моя' игра'",
+   "game"
+  ],
+  [
+   "молоко'",
+   "моё молоко'",
+   "milk"
+  ],
+  [
+   "мо'ре",
+   "моё мо'ре",
+   "sea · Disney"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то ___ брат.",
+   "base": "брат",
+   "a": "мой",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my brother.",
+   "why": "A masculine word takes {{мой}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то ___ сестра'.",
+   "base": "сестра'",
+   "a": "моя'",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my sister.",
+   "why": "A feminine word (-а) takes {{моя'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ за'мок.",
+   "base": "за'мок",
+   "a": "мой",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my castle.",
+   "why": "{{за'мок}} ends in a consonant, so {{мой}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Э'то ___ игра'.",
+   "base": "игра'",
+   "a": "моя'",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my game.",
+   "why": "{{игра'}} ends in -а, so {{моя'}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Э'то ___ гита'ра.",
+   "base": "гита'ра",
+   "a": "моя'",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my guitar.",
+   "why": "-а means feminine: {{моя'}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Э'то ___ молоко'.",
+   "base": "молоко'",
+   "a": "моё",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my milk.",
+   "why": "-о means neuter: {{моё}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "👵 Family",
+   "s": "Э'то ___ ба'бушка.",
+   "base": "ба'бушка",
+   "a": "моя'",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my grandma.",
+   "why": "{{ба'бушка}} is feminine: {{моя'}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то ___ па'па.",
+   "base": "па'па",
+   "a": "мой",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my dad.",
+   "why": "Exception: {{па'па}} ends in -а but is a man, so {{мой}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧜 Disney",
+   "s": "Э'то ___ мо'ре.",
+   "base": "мо'ре",
+   "a": "моё",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "This is my sea.",
+   "why": "-е means neuter: {{моё}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who is it?",
+   "say": "Э'то моя' сестра'.",
+   "a": "моя' сестра'",
+   "opts": [
+    "мой брат",
+    "моя' сестра'",
+    "моя' ба'бушка",
+    "мой па'па"
+   ],
+   "en": "This is my sister.",
+   "why": "You heard {{моя' сестра'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is it?",
+   "say": "Э'то мой друг.",
+   "a": "мой друг",
+   "opts": [
+    "мой друг",
+    "моя' ко'шка",
+    "моё молоко'",
+    "мой за'мок"
+   ],
+   "en": "This is my friend.",
+   "why": "You heard {{мой друг}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Э'то ___ друг.",
+   "base": "друг",
+   "a": "мой",
+   "en": "This is my friend.",
+   "why": "{{мой}} for a masculine word.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🐈 Basics",
+   "s": "Э'то ___ ко'шка.",
+   "base": "ко'шка",
+   "a": "моя'",
+   "en": "This is my cat.",
+   "why": "{{моя'}} for a feminine word.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🪐 Metroid",
+   "s": "Э'то ___ пла'нета.",
+   "base": "пла'нета",
+   "a": "моя'",
+   "en": "This is my planet.",
+   "why": "{{моя'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🏙️ Basics",
+   "s": "Э'то ___ ме'сто.",
+   "base": "ме'сто",
+   "a": "моё",
+   "en": "This is my place.",
+   "why": "{{моё}} for a neuter word.",
+   "voice": "denis"
+  }
+ ]
+}

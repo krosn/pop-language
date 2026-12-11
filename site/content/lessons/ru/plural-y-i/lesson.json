@@ -1,0 +1,280 @@
+{
+ "id": "plural-y-i",
+ "language": "ru",
+ "title": "Ко'шки и биле'ты: many of them",
+ "pattern": "Plural: add -ы or -и",
+ "blurb": "Turn one into many: биле'т → биле'ты, ко'шка → ко'шки. One spelling rule covers the -и.",
+ "tags": [
+  "Castlevania",
+  "Metroid",
+  "Pop punk",
+  "Moscow"
+ ],
+ "hintLabel": "One",
+ "learn": [
+  "<div class='card'><h2>From one to many</h2>\n<p>Most Russian words make a plural by adding <b>-ы</b> or <b>-и</b> to the end. Nothing else changes.</p>\n<p class='big'>{{У нас есть биле'ты.|p}}</p>\n<p class='muted'>We have tickets. One ticket is {{биле'т}}.</p></div>",
+  "<div class='card'><h2>How the ending changes</h2>\n<table><tr><th>One ends in</th><th>One</th><th></th><th>Many</th></tr>\n<tr><td>a consonant</td><td>{{биле'т}}</td><td class='arrow'>→</td><td>{{биле'т}}<span class='end'>ы</span> [[биле'ты]]</td></tr>\n<tr><td>-а</td><td>{{маши'на}}</td><td class='arrow'>→</td><td>{{маши'н}}<span class='end'>ы</span> [[маши'ны]]</td></tr>\n<tr><td>-я</td><td>{{ба'шня}}</td><td class='arrow'>→</td><td>{{ба'шн}}<span class='end'>и</span> [[ба'шни]]</td></tr>\n<tr><td>-ия</td><td>{{ста'нция}}</td><td class='arrow'>→</td><td>{{ста'нци}}<span class='end'>и</span> [[ста'нции]]</td></tr></table></div>",
+  "<div class='card'><h2>One spelling rule: и after к г х ж ч ш щ</h2>\n<p>Russian does not write <b>ы</b> after those letters. It writes <b>и</b> instead. So you just apply the same idea with a different last letter.</p>\n<ul class='tight'><li>{{ко'шка → ко'шки|p}} <span class='muted'>cats</span></li>\n<li>{{кни'га → кни'ги|p}} <span class='muted'>books</span></li>\n<li>{{зада'ча → зада'чи|p}} <span class='muted'>tasks</span></li></ul>\n<div class='note'>A few words move their stress in the plural. When that happens, the stress mark tells you.</div></div>",
+  "<div class='card'><h2>Plurals in sentences</h2>\n<p>Plurals fit right into patterns you know.</p>\n<ul class='tight'><li>{{В Москве' есть магази'ны.|p}} <span class='muted'>There are stores in Moscow.</span></li>\n<li>{{У меня' есть кни'ги.|p}} <span class='muted'>I have books.</span></li></ul></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the one, then the many.",
+ "wordCols": [
+  "One",
+  "Many"
+ ],
+ "words": [
+  [
+   "ко'шка",
+   "ко'шки",
+   "cat"
+  ],
+  [
+   "биле'т",
+   "биле'ты",
+   "ticket · concert"
+  ],
+  [
+   "маши'на",
+   "маши'ны",
+   "car · synthwave"
+  ],
+  [
+   "кни'га",
+   "кни'ги",
+   "book"
+  ],
+  [
+   "ба'шня",
+   "ба'шни",
+   "tower · Castlevania"
+  ],
+  [
+   "зада'ча",
+   "зада'чи",
+   "task · Taskmaster"
+  ],
+  [
+   "ста'нция",
+   "ста'нции",
+   "station · Moscow metro"
+  ],
+  [
+   "принце'сса",
+   "принце'ссы",
+   "princess · Disney"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "У нас есть ___.",
+   "base": "биле'т",
+   "a": "биле'ты",
+   "opts": [
+    "биле'ты",
+    "биле'та",
+    "биле'ту",
+    "биле'те"
+   ],
+   "en": "We have tickets.",
+   "why": "Consonant + <b>ы</b>: {{биле'т → биле'ты}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🐈 Basics",
+   "s": "У неё есть ___.",
+   "base": "ко'шка",
+   "a": "ко'шки",
+   "opts": [
+    "ко'шки",
+    "ко'шку",
+    "ко'шке",
+    "ко'шка"
+   ],
+   "en": "She has cats.",
+   "why": "-а becomes <b>-и</b> after к: {{ко'шка → ко'шки}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "В игре' есть ___.",
+   "base": "пла'нета",
+   "a": "пла'неты",
+   "opts": [
+    "пла'неты",
+    "пла'нету",
+    "пла'нете",
+    "пла'нета"
+   ],
+   "en": "There are planets in the game.",
+   "why": "-а becomes <b>-ы</b>: {{пла'нета → пла'неты}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🛒 Moscow",
+   "s": "В Москве' есть ___.",
+   "base": "магази'н",
+   "a": "магази'ны",
+   "opts": [
+    "магази'ны",
+    "магази'на",
+    "магази'ну",
+    "магази'не"
+   ],
+   "en": "There are stores in Moscow.",
+   "why": "Consonant + <b>ы</b>: {{магази'ны}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "❄️ Disney",
+   "s": "В ска'зке есть ___.",
+   "base": "принце'сса",
+   "a": "принце'ссы",
+   "opts": [
+    "принце'ссы",
+    "принце'ссу",
+    "принце'ссе",
+    "принце'сса"
+   ],
+   "en": "There are princesses in the fairy tale.",
+   "why": "-а becomes <b>-ы</b>: {{принце'сса → принце'ссы}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🍗 Groceries",
+   "s": "На фе'рме есть ___.",
+   "base": "ку'рица",
+   "a": "ку'рицы",
+   "opts": [
+    "ку'рицы",
+    "ку'рицу",
+    "ку'рице",
+    "ку'рица"
+   ],
+   "en": "There are chickens on the farm.",
+   "why": "-а becomes <b>-ы</b>: {{ку'рицы}}. Notice на фе'рме from lesson 1.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "У них есть ___.",
+   "base": "зада'ча",
+   "a": "зада'чи",
+   "opts": [
+    "зада'чи",
+    "зада'чу",
+    "зада'че",
+    "зада'ча"
+   ],
+   "en": "They have tasks.",
+   "why": "After <b>ч</b> we write <b>и</b>: {{зада'чи}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я слу'шаю ___.",
+   "base": "пе'сня",
+   "a": "пе'сни",
+   "opts": [
+    "пе'сни",
+    "пе'сню",
+    "пе'сне",
+    "пе'сня"
+   ],
+   "en": "I listen to songs.",
+   "why": "-я becomes <b>-и</b>: {{пе'сня → пе'сни}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What do they have?",
+   "say": "У них есть ко'шки.",
+   "a": "ко'шки",
+   "opts": [
+    "ко'шки",
+    "ко'шка",
+    "ко'шку",
+    "ко'шке"
+   ],
+   "en": "They have cats.",
+   "why": "You heard {{ко'шки}}, many cats.",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is in Moscow?",
+   "say": "В Москве' есть магази'ны.",
+   "a": "магази'ны",
+   "opts": [
+    "магази'ны",
+    "магази'н",
+    "магази'на",
+    "магази'не"
+   ],
+   "en": "There are stores in Moscow.",
+   "why": "You heard {{магази'ны}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "У меня' есть ___.",
+   "base": "гита'ра",
+   "a": "гита'ры",
+   "en": "I have guitars.",
+   "why": "-а becomes <b>-ы</b>: {{гита'ры}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "В за'мке есть ___.",
+   "base": "ба'шня",
+   "a": "ба'шни",
+   "en": "There are towers in the castle.",
+   "why": "-я becomes <b>-и</b>: {{ба'шни}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🛒 Groceries",
+   "s": "В магази'не есть ___.",
+   "base": "конфе'та",
+   "a": "конфе'ты",
+   "en": "There is candy in the store. (many candies)",
+   "why": "-а becomes <b>-ы</b>: {{конфе'ты}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👵 Family",
+   "s": "У них есть ___.",
+   "base": "ба'бушка",
+   "a": "ба'бушки",
+   "en": "They have grandmas.",
+   "why": "After к we write <b>и</b>: {{ба'бушки}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🚇 Moscow",
+   "s": "В Москве' есть ___.",
+   "base": "ста'нция",
+   "a": "ста'нции",
+   "en": "There are stations in Moscow.",
+   "why": "-ия becomes <b>-ии</b>: {{ста'нции}}.",
+   "voice": "ruslan"
+  }
+ ]
+}

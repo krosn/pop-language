@@ -1,0 +1,259 @@
+{
+ "id": "khochu-lyublyu-mogu",
+ "language": "ru",
+ "title": "Я хочу' слу'шать: I want to…",
+ "pattern": "хочу' / люблю' / могу' + verb",
+ "blurb": "Say what you want, love or can do. The second verb stays in its dictionary form.",
+ "tags": [
+  "Synthwave",
+  "Castlevania",
+  "Groceries",
+  "Family"
+ ],
+ "hintLabel": "Meaning",
+ "learn": [
+  "<div class='card'><h2>Want, love, can: then a verb</h2>\n<p>After {{хочу'}} (I want), {{люблю'}} (I love) or {{могу'}} (I can), the next verb stays in its dictionary form. That form usually ends in <b>-ть</b>.</p>\n<p class='big'>{{Я хочу' слу'шать му'зыку.|p}}</p>\n<p class='muted'>I want to listen to music.</p></div>",
+  "<div class='card'><h2>Three starters</h2>\n<table><tr><th>Starter</th><th>Meaning</th><th>Example</th></tr>\n<tr><td>{{хочу'|p}}</td><td>I want</td><td>{{Я хочу' смотре'ть сериа'л.|p}}</td></tr>\n<tr><td>{{люблю'|p}}</td><td>I love, I like</td><td>{{Я люблю' чита'ть кни'ги.|p}}</td></tr>\n<tr><td>{{могу'|p}}</td><td>I can</td><td>{{Я могу' говори'ть по-ру'сски.|p}}</td></tr></table></div>",
+  "<div class='card'><h2>The verbs you can plug in</h2>\n<ul class='tight'><li>{{слу'шать|p}} <span class='muted'>to listen to</span></li><li>{{смотре'ть|p}} <span class='muted'>to watch</span></li>\n<li>{{игра'ть|p}} <span class='muted'>to play</span></li><li>{{чита'ть|p}} <span class='muted'>to read</span></li>\n<li>{{говори'ть|p}} <span class='muted'>to speak</span></li><li>{{пить|p}} <span class='muted'>to drink</span></li>\n<li>{{купи'ть|p}} <span class='muted'>to buy</span></li></ul></div>",
+  "<div class='card'><h2>Mix it with lesson 3</h2>\n<p>The thing you do it to still takes the ending you learned: -а becomes -у.</p>\n<ul class='tight'><li>{{Я хочу' слу'шать му'зыку.|p}}</li><li>{{Я хочу' пить во'ду.|p}}</li><li>{{Я люблю' чита'ть кни'ги.|p}}</li></ul></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to the verb, then a full phrase.",
+ "wordCols": [
+  "Verb",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "слу'шать",
+   "хочу' слу'шать му'зыку",
+   "listen to · synthwave"
+  ],
+  [
+   "смотре'ть",
+   "хочу' смотре'ть сериа'л",
+   "watch · Castlevania Nocturne"
+  ],
+  [
+   "игра'ть",
+   "люблю' игра'ть",
+   "play · games"
+  ],
+  [
+   "чита'ть",
+   "люблю' чита'ть кни'ги",
+   "read"
+  ],
+  [
+   "говори'ть",
+   "могу' говори'ть по-ру'сски",
+   "speak · family"
+  ],
+  [
+   "пить",
+   "хочу' пить во'ду",
+   "drink"
+  ],
+  [
+   "купи'ть",
+   "хочу' купи'ть молоко'",
+   "buy · groceries"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я хочу' ___ му'зыку.",
+   "base": "listen to",
+   "a": "слу'шать",
+   "opts": [
+    "слу'шать",
+    "слу'шаю",
+    "слу'шает",
+    "слу'шаем"
+   ],
+   "en": "I want to listen to music.",
+   "why": "After хочу' the verb stays as {{слу'шать}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Games",
+   "s": "Я люблю' ___.",
+   "base": "play",
+   "a": "игра'ть",
+   "opts": [
+    "игра'ть",
+    "игра'ю",
+    "игра'ет",
+    "игра'ем"
+   ],
+   "en": "I love to play.",
+   "why": "After люблю' we use {{игра'ть}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania Nocturne",
+   "s": "Я хочу' ___ сериа'л.",
+   "base": "watch",
+   "a": "смотре'ть",
+   "opts": [
+    "смотре'ть",
+    "смотрю'",
+    "смо'трит",
+    "смо'трим"
+   ],
+   "en": "I want to watch the series.",
+   "why": "The dictionary form is {{смотре'ть}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "👵 Family",
+   "s": "Я могу' ___ по-ру'сски.",
+   "base": "speak",
+   "a": "говори'ть",
+   "opts": [
+    "говори'ть",
+    "говорю'",
+    "говори'т",
+    "говори'м"
+   ],
+   "en": "I can speak Russian.",
+   "why": "After могу' use {{говори'ть}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Я хочу' ___ молоко'.",
+   "base": "buy",
+   "a": "купи'ть",
+   "opts": [
+    "купи'ть",
+    "куплю'",
+    "ку'пит",
+    "ку'пим"
+   ],
+   "en": "I want to buy milk.",
+   "why": "The dictionary form is {{купи'ть}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Reading",
+   "s": "Я люблю' ___ кни'ги.",
+   "base": "read",
+   "a": "чита'ть",
+   "opts": [
+    "чита'ть",
+    "чита'ю",
+    "чита'ет",
+    "чита'ем"
+   ],
+   "en": "I love to read books.",
+   "why": "{{чита'ть}} after люблю'.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🛒 Groceries",
+   "s": "Я хочу' ___ во'ду.",
+   "base": "drink",
+   "a": "пить",
+   "opts": [
+    "пить",
+    "пью",
+    "пьёт",
+    "пьём"
+   ],
+   "en": "I want to drink water.",
+   "why": "{{пить}} is the dictionary form.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What do I want?",
+   "say": "Я хочу' смотре'ть сериа'л.",
+   "a": "смотре'ть сериа'л",
+   "opts": [
+    "смотре'ть сериа'л",
+    "слу'шать му'зыку",
+    "чита'ть кни'ги",
+    "пить во'ду"
+   ],
+   "en": "I want to watch a series.",
+   "why": "You heard {{хочу' смотре'ть}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What can I do?",
+   "say": "Я могу' говори'ть по-ру'сски.",
+   "a": "говори'ть по-ру'сски",
+   "opts": [
+    "говори'ть по-ру'сски",
+    "чита'ть кни'ги",
+    "пить во'ду",
+    "смотре'ть сериа'л"
+   ],
+   "en": "I can speak Russian.",
+   "why": "You heard {{могу' говори'ть}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "Я ___ слу'шать му'зыку.",
+   "base": "want",
+   "a": "хочу'",
+   "en": "I want to listen to music.",
+   "why": "{{хочу'}} means I want.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Я ___ игра'ть.",
+   "base": "love",
+   "a": "люблю'",
+   "en": "I love to play.",
+   "why": "{{люблю'}} means I love.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "👵 Family",
+   "s": "Я ___ говори'ть по-ру'сски.",
+   "base": "can",
+   "a": "могу'",
+   "en": "I can speak Russian.",
+   "why": "{{могу'}} means I can.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🛒 Groceries",
+   "s": "Я хочу' ___ во'ду.",
+   "base": "drink",
+   "a": "пить",
+   "en": "I want to drink water.",
+   "why": "{{пить}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "📚 Reading",
+   "s": "Я люблю' ___ кни'ги.",
+   "base": "read",
+   "a": "чита'ть",
+   "en": "I love to read books.",
+   "why": "{{чита'ть}}.",
+   "voice": "ruslan"
+  }
+ ]
+}

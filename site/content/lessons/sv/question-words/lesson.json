@@ -1,0 +1,302 @@
+{
+ "id": "question-words",
+ "language": "sv",
+ "title": "Vad? Var? Vem?: asking questions",
+ "pattern": "Question word first, then the verb",
+ "blurb": "Ask a friend things: Vad gillar du? Var bor du? Plus simple yes or no questions.",
+ "tags": [
+  "Friends",
+  "Doctor Who",
+  "Candy"
+ ],
+ "hintLabel": "Hint",
+ "learn": [
+  "<div class='card'><h2>Question word first, verb second</h2>\n<p>Start with the question word. The verb comes right after it, then the person.</p>\n<p class='big'>{{Vad gillar du?|p}}</p><p class='muted'>What do you like?</p></div>",
+  "<div class='card'><h2>The question words</h2>\n<ul class='tight'>\n<li>{{vad}} what: {{Vad äter du?|p}}</li><li>{{var}} where: {{Var bor du?|p}}</li>\n<li>{{vem}} who: {{Vem är Doktorn?|p}}</li><li>{{när}} when: {{När äter vi fika?|p}}</li>\n<li>{{hur}} how: {{Hur mår du?|p}}</li><li>{{varför}} why: {{Varför gillar du lakrits?|p}}</li></ul></div>",
+  "<div class='card'><h2>Yes or no questions</h2>\n<p>With no question word, put the verb first.</p>\n<ul class='tight'>\n<li>{{Gillar du godis?|p}} <span class='muted'>Do you like candy?</span></li>\n<li>{{Har du en katt?|p}} <span class='muted'>Do you have a cat?</span></li>\n<li>{{Bor du i Sverige?|p}} <span class='muted'>Do you live in Sweden?</span></li></ul></div>"
+ ],
+ "wordsTitle": "Six words and some questions",
+ "wordsSub": "Tap ▶ for each one.",
+ "wordCols": [
+  "Word",
+  "In a question"
+ ],
+ "words": [
+  [
+   "vad",
+   "Vad gillar du?",
+   "What do you like?"
+  ],
+  [
+   "var",
+   "Var bor du?",
+   "Where do you live?"
+  ],
+  [
+   "vem",
+   "Vem är det?",
+   "Who is it?"
+  ],
+  [
+   "när",
+   "När äter vi?",
+   "When do we eat?"
+  ],
+  [
+   "hur",
+   "Hur mår du?",
+   "How are you?"
+  ],
+  [
+   "varför",
+   "Varför gillar du lakrits?",
+   "Why do you like licorice?"
+  ],
+  [
+   "din vän",
+   "Var bor din vän?",
+   "your friend: Where does your friend live?"
+  ],
+  [
+   "gillar du",
+   "Gillar du godis?",
+   "Do you like candy?"
+  ],
+  [
+   "har du",
+   "Har du en katt?",
+   "Do you have a cat?"
+  ],
+  [
+   "bor du",
+   "Bor du i Sverige?",
+   "Do you live in Sweden?"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "___ gillar du?",
+   "a": "Vad",
+   "opts": [
+    "Vad",
+    "Var",
+    "Vem",
+    "När"
+   ],
+   "en": "What do you like?",
+   "why": "{{Vad}} = what.",
+   "base": "What",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🏠 Basics",
+   "s": "___ bor du?",
+   "a": "Var",
+   "opts": [
+    "Vad",
+    "Var",
+    "Vem",
+    "Hur"
+   ],
+   "en": "Where do you live?",
+   "why": "{{Var}} = where.",
+   "base": "Where",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🌌 Doctor Who",
+   "s": "___ är Doktorn?",
+   "a": "Vem",
+   "opts": [
+    "Vem",
+    "Vad",
+    "Var",
+    "När"
+   ],
+   "en": "Who is the Doctor?",
+   "why": "{{Vem}} = who.",
+   "base": "Who",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "👋 Basics",
+   "s": "___ mår du?",
+   "a": "Hur",
+   "opts": [
+    "Hur",
+    "Vad",
+    "Var",
+    "Vem"
+   ],
+   "en": "How are you?",
+   "why": "{{Hur mår du?}} is the usual greeting question.",
+   "base": "How",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "☕ Fika",
+   "s": "___ äter vi fika?",
+   "a": "När",
+   "opts": [
+    "När",
+    "Vad",
+    "Var",
+    "Hur"
+   ],
+   "en": "When do we have fika?",
+   "why": "{{När}} = when.",
+   "base": "When",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "___ gillar du lakrits?",
+   "a": "Varför",
+   "opts": [
+    "Varför",
+    "Vad",
+    "Vem",
+    "Var"
+   ],
+   "en": "Why do you like licorice?",
+   "why": "{{Varför}} = why.",
+   "base": "Why",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "Vad ___ du?",
+   "a": "gillar",
+   "opts": [
+    "gillar",
+    "du gillar",
+    "gilla"
+   ],
+   "en": "What do you like?",
+   "why": "The verb comes right after the question word.",
+   "base": "like",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "___ du godis?",
+   "a": "Gillar",
+   "opts": [
+    "Gillar",
+    "Gilla",
+    "Gillas"
+   ],
+   "en": "Do you like candy?",
+   "why": "With no question word the verb goes first.",
+   "base": "Do you like",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is asked?",
+   "say": "Var bor din vän?",
+   "a": "Where does your friend live?",
+   "opts": [
+    "Where does your friend live?",
+    "Who is your friend?",
+    "When does your friend eat?",
+    "How is your friend?"
+   ],
+   "en": "Where does your friend live?",
+   "why": "You heard {{Var bor}}.",
+   "voice": "nst"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is asked?",
+   "say": "Hur mår du?",
+   "a": "How are you?",
+   "opts": [
+    "How are you?",
+    "Who are you?",
+    "Where are you?",
+    "What are you?"
+   ],
+   "en": "How are you?",
+   "why": "{{Hur mår du?}}.",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Which question word did you hear?",
+   "say": "Varför gillar du lakrits?",
+   "a": "Varför",
+   "opts": [
+    "Varför",
+    "Vad",
+    "Vem",
+    "Var"
+   ],
+   "en": "Why do you like licorice?",
+   "why": "{{Varför}} = why.",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🌌 Doctor Who",
+   "s": "___ är Doktorn?",
+   "a": "Vem",
+   "en": "Who is the Doctor?",
+   "why": "{{Vem}} = who.",
+   "base": "Who",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🏠 Basics",
+   "s": "___ bor du?",
+   "a": "Var",
+   "en": "Where do you live?",
+   "why": "{{Var}} = where.",
+   "base": "Where",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🍬 Candy",
+   "s": "Vad ___ du?",
+   "a": "äter",
+   "en": "What do you eat?",
+   "why": "The verb comes second.",
+   "base": "eat",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🐱 Basics",
+   "s": "___ du en katt?",
+   "a": "Har",
+   "en": "Do you have a cat?",
+   "why": "Verb first for yes or no questions.",
+   "base": "Do you have",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🇸🇪 Culture",
+   "s": "___ du i Sverige?",
+   "a": "Bor",
+   "en": "Do you live in Sweden?",
+   "why": "{{Bor du}}.",
+   "base": "Do you live",
+   "voice": "lisa"
+  }
+ ]
+}

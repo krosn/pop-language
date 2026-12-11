@@ -1,0 +1,41 @@
+{
+ "id": "brian-sv",
+ "name": "Brian",
+ "flag": "🇸🇪",
+ "language": "sv",
+ "dialect": "Standard Swedish",
+ "level": "Beginner. About where Kevin is in Duolingo Russian.",
+ "useCases": [
+  "Talking with a Swedish friend",
+  "Candy (godis) and fika",
+  "Swedish culture"
+ ],
+ "interests": [
+  "Vacuum cleaners",
+  "Electric cars",
+  "Scooby-Doo",
+  "Apple computers",
+  "Soviet technology and utopian aspirations",
+  "Stromae",
+  "Yelle",
+  "French culture",
+  "Doctor Who",
+  "Asimov's Foundation",
+  "The Expanse",
+  "RuPaul's Drag Race",
+  "Chernobyl"
+ ],
+ "intro": "Starter lessons for chatting with a Swedish friend about candy, fika and culture.",
+ "weeks": [
+  {
+   "label": "Starter set",
+   "lessons": [
+    "sv/en-ett",
+    "sv/present-verbs",
+    "sv/fika-ordering",
+    "sv/question-words",
+    "sv/lordagsgodis-word-order"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "ru": {
+  "name": "Russian",
+  "tts": "ru-RU",
+  "defaultVoice": "irina",
+  "stress": true,
+  "voices": {
+   "irina": "Irina",
+   "denis": "Denis",
+   "dmitri": "Dmitri",
+   "ruslan": "Ruslan"
+  },
+  "questionVoices": [
+   "denis",
+   "dmitri",
+   "ruslan",
+   "irina"
+  ],
+  "typeHint": "Type with or without stress marks. е and ё both work.",
+  "piper": {
+   "irina": "ru_RU-irina-medium",
+   "denis": "ru_RU-denis-medium",
+   "dmitri": "ru_RU-dmitri-medium",
+   "ruslan": "ru_RU-ruslan-medium"
+  }
+ },
+ "sv": {
+  "name": "Swedish",
+  "tts": "sv-SE",
+  "defaultVoice": "lisa",
+  "stress": false,
+  "voices": {
+   "lisa": "Lisa",
+   "nst": "Nst"
+  },
+  "questionVoices": [
+   "nst",
+   "lisa"
+  ],
+  "typeHint": "Type å, ä and ö as you see them in the lesson. Capital letters do not matter.",
+  "piper": {
+   "lisa": "sv_SE-lisa-medium",
+   "nst": "sv_SE-nst-medium"
+  }
+ }
+}

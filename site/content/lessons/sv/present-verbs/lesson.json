@@ -1,0 +1,297 @@
+{
+ "id": "present-verbs",
+ "language": "sv",
+ "title": "Jag tittar, vi tittar: verbs never change",
+ "pattern": "Present tense: one form for everyone",
+ "blurb": "The best news in Swedish: the verb is the same for I, you, he, we and they.",
+ "tags": [
+  "Doctor Who",
+  "Candy",
+  "Music",
+  "Games"
+ ],
+ "hintLabel": "Verb",
+ "learn": [
+  "<div class='card'><h2>One verb form for everyone</h2>\n<p>In Swedish the present tense does not change with the person. Only the little word in front changes.</p>\n<ul class='tight'>\n<li>{{Jag tittar på Doctor Who.|p}} <span class='muted'>I watch Doctor Who.</span></li>\n<li>{{Hon tittar på Doctor Who.|p}} <span class='muted'>She watches Doctor Who.</span></li>\n<li>{{Vi tittar på Doctor Who.|p}} <span class='muted'>We watch Doctor Who.</span></li></ul></div>",
+  "<div class='card'><h2>Making the present</h2>\n<table><tr><th>Infinitive</th><th></th><th>Present</th></tr>\n<tr><td>{{titta}}</td><td class='arrow'>→</td><td>{{titta}}<span class='end'>r</span> → {{tittar}} [[tittar]]</td></tr>\n<tr><td>{{lyssna}}</td><td class='arrow'>→</td><td>{{lyssna}}<span class='end'>r</span> → {{lyssnar}} [[lyssnar]]</td></tr>\n<tr><td>{{äta}}</td><td class='arrow'>→</td><td>{{ät}}<span class='end'>er</span> → {{äter}} [[äter]]</td></tr>\n<tr><td>{{köpa}}</td><td class='arrow'>→</td><td>{{köp}}<span class='end'>er</span> → {{köper}} [[köper]]</td></tr></table>\n<div class='note'>Two common patterns: the infinitive ends in -a. Either add <b>-r</b> (titta → tittar) or replace -a with <b>-er</b> (äta → äter). You learn which group a verb is in as you meet it.</div></div>",
+  "<div class='card'><h2>Little words</h2>\n<p>Useful ones to pair with these verbs: {{på}} (at/on) in {{titta på}} (watch), and {{till}}. In this lesson we only use <b>titta på</b> and <b>lyssna på</b>.</p>\n<ul class='tight'><li>{{Du lyssnar på musik.|p}} <span class='muted'>You listen to music.</span></li></ul></div>"
+ ],
+ "wordsTitle": "Ten verbs",
+ "wordsSub": "Tap ▶ for the verb, then the present form.",
+ "wordCols": [
+  "Infinitive",
+  "Present"
+ ],
+ "words": [
+  [
+   "titta",
+   "tittar",
+   "watch"
+  ],
+  [
+   "lyssna",
+   "lyssnar",
+   "listen"
+  ],
+  [
+   "gilla",
+   "gillar",
+   "like"
+  ],
+  [
+   "älska",
+   "älskar",
+   "love"
+  ],
+  [
+   "spela",
+   "spelar",
+   "play"
+  ],
+  [
+   "laga",
+   "lagar",
+   "cook, fix"
+  ],
+  [
+   "äta",
+   "äter",
+   "eat"
+  ],
+  [
+   "köpa",
+   "köper",
+   "buy"
+  ],
+  [
+   "dricka",
+   "dricker",
+   "drink"
+  ],
+  [
+   "läsa",
+   "läser",
+   "read"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🌌 Doctor Who",
+   "s": "Jag ___ på Doctor Who.",
+   "a": "tittar",
+   "opts": [
+    "tittar",
+    "titta",
+    "tittat"
+   ],
+   "en": "I watch Doctor Who.",
+   "why": "{{titta → tittar}}.",
+   "base": "titta",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🎶 Music",
+   "s": "Hon ___ på musik.",
+   "a": "lyssnar",
+   "opts": [
+    "lyssnar",
+    "lyssna",
+    "lyssnat"
+   ],
+   "en": "She listens to music.",
+   "why": "{{lyssna → lyssnar}}.",
+   "base": "lyssna",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "Vi ___ godis.",
+   "a": "äter",
+   "opts": [
+    "äter",
+    "äta",
+    "ätar"
+   ],
+   "en": "We eat candy.",
+   "why": "{{äta → äter}}.",
+   "base": "äta",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "⚡ Electric cars",
+   "s": "De ___ en elbil.",
+   "a": "köper",
+   "opts": [
+    "köper",
+    "köpa",
+    "köpar"
+   ],
+   "en": "They buy an electric car.",
+   "why": "{{köpa → köper}}.",
+   "base": "köpa",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Foundation",
+   "s": "Han ___ Foundation.",
+   "a": "läser",
+   "opts": [
+    "läser",
+    "läsa",
+    "läsar"
+   ],
+   "en": "He reads Foundation.",
+   "why": "{{läsa → läser}}.",
+   "base": "läsa",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "Jag ___ lakrits.",
+   "a": "älskar",
+   "opts": [
+    "älskar",
+    "älska",
+    "älsker"
+   ],
+   "en": "I love licorice.",
+   "why": "{{älska → älskar}}.",
+   "base": "älska",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "☕ Fika",
+   "s": "Ni ___ kaffe.",
+   "a": "dricker",
+   "opts": [
+    "dricker",
+    "dricka",
+    "drickar"
+   ],
+   "en": "You (plural) drink coffee.",
+   "why": "{{dricka → dricker}}.",
+   "base": "dricka",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Games",
+   "s": "Vi ___ datorspel.",
+   "a": "spelar",
+   "opts": [
+    "spelar",
+    "spela",
+    "speler"
+   ],
+   "en": "We play computer games.",
+   "why": "{{spela → spelar}}.",
+   "base": "spela",
+   "voice": "nst"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who watches Doctor Who?",
+   "say": "Hon tittar på Doctor Who.",
+   "a": "She does",
+   "opts": [
+    "She does",
+    "I do",
+    "You do",
+    "We do"
+   ],
+   "en": "She watches Doctor Who.",
+   "why": "The verb {{tittar}} is the same for everyone, so the little word {{hon}} tells you who.",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What do we eat?",
+   "say": "Vi äter godis på lördag.",
+   "a": "Candy",
+   "opts": [
+    "Candy",
+    "Bread",
+    "An apple",
+    "Ice cream"
+   ],
+   "en": "We eat candy on Saturday.",
+   "why": "{{äter godis}}.",
+   "voice": "nst"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What do I do?",
+   "say": "Jag lyssnar på musik.",
+   "a": "Listen to music",
+   "opts": [
+    "Listen to music",
+    "Watch TV",
+    "Buy a car",
+    "Read a book"
+   ],
+   "en": "I listen to music.",
+   "why": "{{lyssnar på musik}}.",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🍬 Candy",
+   "s": "Jag ___ godis.",
+   "a": "äter",
+   "en": "I eat candy.",
+   "why": "{{äta → äter}}.",
+   "base": "äta",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "⚡ Electric cars",
+   "s": "Han ___ en bil.",
+   "a": "köper",
+   "en": "He buys a car.",
+   "why": "{{köpa → köper}}.",
+   "base": "köpa",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🌌 Doctor Who",
+   "s": "Du ___ på Doctor Who.",
+   "a": "tittar",
+   "en": "You watch Doctor Who.",
+   "why": "{{titta → tittar}}.",
+   "base": "titta",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🎶 Music",
+   "s": "Vi ___ på musik.",
+   "a": "lyssnar",
+   "en": "We listen to music.",
+   "why": "{{lyssna → lyssnar}}.",
+   "base": "lyssna",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "☕ Fika",
+   "s": "De ___ kaffe.",
+   "a": "dricker",
+   "en": "They drink coffee.",
+   "why": "{{dricka → dricker}}.",
+   "base": "dricka",
+   "voice": "nst"
+  }
+ ]
+}

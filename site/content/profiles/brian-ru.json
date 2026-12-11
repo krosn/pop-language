@@ -1,0 +1,44 @@
+{
+ "id": "brian-ru",
+ "name": "Brian",
+ "flag": "🇷🇺",
+ "language": "ru",
+ "dialect": "Moscow standard",
+ "level": "Early intermediate. Roughly three times as far as Kevin in Duolingo.",
+ "useCases": [
+  "Enjoying Russian food",
+  "Russian music",
+  "Soviet history, technology and culture"
+ ],
+ "interests": [
+  "Vacuum cleaners",
+  "Electric cars",
+  "Scooby-Doo",
+  "Apple computers",
+  "Soviet technology and utopian aspirations",
+  "Stromae",
+  "Yelle",
+  "French culture",
+  "Doctor Who",
+  "Asimov's Foundation",
+  "The Expanse",
+  "RuPaul's Drag Race",
+  "Chernobyl",
+  "Niletto",
+  "Klava Koka and similar artists",
+  "Atomic Heart"
+ ],
+ "intro": "Starter lessons that lean on food, music and Soviet-era curiosity.",
+ "weeks": [
+  {
+   "label": "Starter set",
+   "lessons": [
+    "ru/mne-nravitsya",
+    "ru/net-genitive",
+    "ru/s-with-instrumental",
+    "ru/mozhno-ordering",
+    "ru/budu-future"
+   ]
+  }
+ ]
+}

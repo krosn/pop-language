@@ -1,0 +1,305 @@
+{
+ "id": "budu-future",
+ "language": "ru",
+ "title": "Я бу'ду смотре'ть: I will",
+ "pattern": "Future: бу'ду + infinitive",
+ "blurb": "Talk about plans: За'втра я бу'ду смотре'ть «До'ктор Кто». One helper word plus the verb you already know.",
+ "tags": [
+  "Doctor Who",
+  "Foundation",
+  "Chernobyl",
+  "Cooking"
+ ],
+ "hintLabel": "Hint",
+ "learn": [
+  "<div class='card'><h2>Future = “will be” + verb</h2>\n<p>To say what you <i>will</i> do, use a form of {{бу'ду}} (“will be”) and then the dictionary form of the verb.</p>\n<p class='big'>{{Я бу'ду смотре'ть сериа'л.|p}}</p><p class='muted'>I will watch the series.</p></div>",
+  "<div class='card'><h2>The six forms</h2>\n<table><tr><th>Who</th><th>will</th></tr>\n<tr><td>{{я}}</td><td>{{бу'ду|p}}</td></tr><tr><td>{{ты}}</td><td>{{бу'дешь|p}}</td></tr>\n<tr><td>{{он / она'}}</td><td>{{бу'дет|p}}</td></tr><tr><td>{{мы}}</td><td>{{бу'дем|p}}</td></tr>\n<tr><td>{{вы}}</td><td>{{бу'дете|p}}</td></tr><tr><td>{{они'}}</td><td>{{бу'дут|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Say when</h2>\n<ul class='tight'>\n<li>{{За'втра я бу'ду чита'ть «Осно'вание».|p}} <span class='muted'>Tomorrow I will read Foundation.</span></li>\n<li>{{Мы бу'дем гото'вить борщ.|p}} <span class='muted'>We will cook borscht.</span></li></ul>\n<div class='note'>Time words like {{за'втра}} (tomorrow) can go first. The verb after бу'ду stays in its dictionary form.</div></div>"
+ ],
+ "wordsTitle": "The forms and some verbs",
+ "wordsSub": "Tap ▶ for each one.",
+ "wordCols": [
+  "Word",
+  "Future"
+ ],
+ "words": [
+  [
+   "я",
+   "я бу'ду",
+   "I will"
+  ],
+  [
+   "ты",
+   "ты бу'дешь",
+   "you will"
+  ],
+  [
+   "он",
+   "он бу'дет",
+   "he will"
+  ],
+  [
+   "мы",
+   "мы бу'дем",
+   "we will"
+  ],
+  [
+   "вы",
+   "вы бу'дете",
+   "you (plural) will"
+  ],
+  [
+   "они'",
+   "они' бу'дут",
+   "they will"
+  ],
+  [
+   "смотре'ть",
+   "бу'ду смотре'ть",
+   "I will watch"
+  ],
+  [
+   "слу'шать",
+   "бу'ду слу'шать",
+   "I will listen"
+  ],
+  [
+   "чита'ть",
+   "бу'ду чита'ть",
+   "I will read"
+  ],
+  [
+   "гото'вить",
+   "бу'ду гото'вить",
+   "I will cook"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🌌 Doctor Who",
+   "s": "Я ___ смотре'ть «До'ктор Кто» за'втра.",
+   "a": "бу'ду",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дет",
+    "бу'дем"
+   ],
+   "en": "I will watch Doctor Who tomorrow.",
+   "why": "{{я бу'ду}}.",
+   "base": "I will",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎤 Stromae",
+   "s": "Ты ___ слу'шать му'зыку?",
+   "a": "бу'дешь",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дет",
+    "бу'дем"
+   ],
+   "en": "Will you listen to music?",
+   "why": "{{ты бу'дешь}}.",
+   "base": "you will",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Foundation",
+   "s": "Мы ___ чита'ть «Осно'вание».",
+   "a": "бу'дем",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дет",
+    "бу'дем"
+   ],
+   "en": "We will read Foundation.",
+   "why": "{{мы бу'дем}}.",
+   "base": "we will",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Atomic Heart",
+   "s": "Он ___ игра'ть в «Ато'мное се'рдце».",
+   "a": "бу'дет",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дет",
+    "бу'дут"
+   ],
+   "en": "He will play Atomic Heart.",
+   "why": "{{он бу'дет}}.",
+   "base": "he will",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Chernobyl",
+   "s": "Они' ___ смотре'ть «Черно'быль».",
+   "a": "бу'дут",
+   "opts": [
+    "бу'дем",
+    "бу'дете",
+    "бу'дет",
+    "бу'дут"
+   ],
+   "en": "They will watch Chernobyl.",
+   "why": "{{они' бу'дут}}.",
+   "base": "they will",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🍲 Food",
+   "s": "Вы ___ гото'вить борщ?",
+   "a": "бу'дете",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дем",
+    "бу'дете"
+   ],
+   "en": "Will you (plural) cook borscht?",
+   "why": "{{вы бу'дете}}.",
+   "base": "you (plural) will",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🍵 Food",
+   "s": "Я ___ пить чай.",
+   "a": "бу'ду",
+   "opts": [
+    "бу'ду",
+    "бу'дешь",
+    "бу'дет",
+    "бу'дем"
+   ],
+   "en": "I will drink tea.",
+   "why": "{{я бу'ду}}.",
+   "base": "I will",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌌 Doctor Who",
+   "s": "За'втра я бу'ду смотре'ть сериа'л.",
+   "a": "Tomorrow I will watch a series.",
+   "opts": [
+    "Tomorrow I will watch a series.",
+    "Yesterday I watched a series.",
+    "I want to watch a series.",
+    "I am watching a series now."
+   ],
+   "en": "Tomorrow I will watch a series.",
+   "why": "{{за'втра}} = tomorrow and {{бу'ду}} = I will.",
+   "base": "Pick the English meaning",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What will I do?",
+   "say": "Я бу'ду смотре'ть сериа'л.",
+   "a": "Watch a series",
+   "opts": [
+    "Watch a series",
+    "Read a book",
+    "Cook borscht",
+    "Listen to music"
+   ],
+   "en": "I will watch a series.",
+   "why": "You heard {{бу'ду смотре'ть}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who will cook?",
+   "say": "Мы бу'дем гото'вить борщ.",
+   "a": "We will",
+   "opts": [
+    "We will",
+    "I will",
+    "You will",
+    "They will"
+   ],
+   "en": "We will cook borscht.",
+   "why": "{{мы бу'дем}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. When will they play?",
+   "say": "За'втра они' бу'дут игра'ть.",
+   "a": "Tomorrow",
+   "opts": [
+    "Tomorrow",
+    "Today",
+    "Yesterday",
+    "At night"
+   ],
+   "en": "Tomorrow they will play.",
+   "why": "{{за'втра}} = tomorrow.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "📚 Foundation",
+   "s": "Я ___ чита'ть.",
+   "a": "бу'ду",
+   "en": "I will read.",
+   "why": "{{я бу'ду}}.",
+   "base": "I will",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎤 Yelle",
+   "s": "Ты ___ слу'шать пе'сню?",
+   "a": "бу'дешь",
+   "en": "Will you listen to the song?",
+   "why": "{{ты бу'дешь}}.",
+   "base": "you will",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🌌 Doctor Who",
+   "s": "Мы ___ смотре'ть фильм.",
+   "a": "бу'дем",
+   "en": "We will watch a film.",
+   "why": "{{мы бу'дем}}.",
+   "base": "we will",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🍲 Food",
+   "s": "Они' ___ гото'вить обе'д.",
+   "a": "бу'дут",
+   "en": "They will cook lunch.",
+   "why": "{{они' бу'дут}}.",
+   "base": "they will",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Он ___ игра'ть.",
+   "a": "бу'дет",
+   "en": "He will play.",
+   "why": "{{он бу'дет}}.",
+   "base": "he will",
+   "voice": "dmitri"
+  }
+ ]
+}

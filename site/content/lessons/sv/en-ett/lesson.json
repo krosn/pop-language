@@ -1,0 +1,294 @@
+{
+ "id": "en-ett",
+ "language": "sv",
+ "title": "En bil, ett hus: two kinds of nouns",
+ "pattern": "Every noun is en or ett, and the = a tail",
+ "blurb": "Learn en and ett, and how Swedish says the: bilen, huset. Candy, cars and vacuum cleaners.",
+ "tags": [
+  "Candy",
+  "Electric cars",
+  "Vacuum cleaners"
+ ],
+ "hintLabel": "Hint",
+ "learn": [
+  "<div class='card'><h2>Every noun is en or ett</h2>\n<p>Swedish nouns come in two kinds. Most are <b>en</b> words, a smaller group are <b>ett</b> words. You learn the little word together with the noun.</p>\n<p class='big'>{{en dammsugare|p}} &nbsp; {{ett godis|p}}</p>\n<p class='muted'>a vacuum cleaner, a piece of candy</p>\n<div class='note'>When you are not sure, en is the safer guess. About three out of four nouns are en words.</div></div>",
+  "<div class='card'><h2>“The” goes on the end</h2>\n<p>Swedish does not put a word for <i>the</i> in front. It adds a tail to the noun.</p>\n<table><tr><th>A</th><th></th><th>The</th></tr>\n<tr><td>{{en bil}}</td><td class='arrow'>→</td><td>{{bil}}<span class='end'>en</span> [[bilen]]</td></tr>\n<tr><td>{{ett hus}}</td><td class='arrow'>→</td><td>{{hus}}<span class='end'>et</span> [[huset]]</td></tr>\n<tr><td>{{en dammsugare}}</td><td class='arrow'>→</td><td>{{dammsugare}}<span class='end'>n</span> [[dammsugaren]]</td></tr>\n<tr><td>{{ett äpple}}</td><td class='arrow'>→</td><td>{{äpple}}<span class='end'>t</span> [[äpplet]]</td></tr></table>\n<div class='note'>En words add <b>-en</b> (or just <b>-n</b> after a vowel). Ett words add <b>-et</b> (or just <b>-t</b> after a vowel).</div></div>",
+  "<div class='card'><h2>In a sentence</h2>\n<ul class='tight'>\n<li>{{Jag har en elbil.|p}} <span class='muted'>I have an electric car.</span></li>\n<li>{{Elbilen är här.|p}} <span class='muted'>The electric car is here.</span></li>\n<li>{{Jag äter ett godis.|p}} <span class='muted'>I eat a piece of candy.</span></li></ul></div>"
+ ],
+ "wordsTitle": "A and the",
+ "wordsSub": "Tap ▶ for each one.",
+ "wordCols": [
+  "A / an",
+  "The"
+ ],
+ "words": [
+  [
+   "en dammsugare",
+   "dammsugaren",
+   "the vacuum cleaner"
+  ],
+  [
+   "en elbil",
+   "elbilen",
+   "the electric car"
+  ],
+  [
+   "en kanelbulle",
+   "kanelbullen",
+   "the cinnamon bun"
+  ],
+  [
+   "en lakrits",
+   "lakritsen",
+   "the licorice"
+  ],
+  [
+   "en glass",
+   "glassen",
+   "the ice cream"
+  ],
+  [
+   "en vän",
+   "vännen",
+   "the friend"
+  ],
+  [
+   "ett godis",
+   "godiset",
+   "the candy"
+  ],
+  [
+   "ett äpple",
+   "äpplet",
+   "the apple"
+  ],
+  [
+   "ett hus",
+   "huset",
+   "the house"
+  ],
+  [
+   "ett bröd",
+   "brödet",
+   "the bread"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🔌 Vacuum cleaners",
+   "s": "Jag har ___ dammsugare.",
+   "a": "en",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "I have a vacuum cleaner.",
+   "why": "{{en dammsugare}} is an en word.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "⚡ Electric cars",
+   "s": "Jag har ___ elbil.",
+   "a": "en",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "I have an electric car.",
+   "why": "{{en elbil}}.",
+   "base": "an",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "Jag äter ___ godis.",
+   "a": "ett",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "I eat a piece of candy.",
+   "why": "{{ett godis}} is an ett word.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "Hon köper ___ lakrits.",
+   "a": "en",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "She buys a licorice.",
+   "why": "{{en lakrits}}.",
+   "base": "a",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🏠 Basics",
+   "s": "Vi har ___ hus.",
+   "a": "ett",
+   "opts": [
+    "en",
+    "ett"
+   ],
+   "en": "We have a house.",
+   "why": "{{ett hus}}.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🥐 Fika",
+   "s": "Jag gillar ___.",
+   "a": "kanelbullen",
+   "opts": [
+    "kanelbullen",
+    "kanelbullet",
+    "kanelbulle"
+   ],
+   "en": "I like the cinnamon bun.",
+   "why": "En word, so the tail is {{-en}}.",
+   "base": "the cinnamon bun",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "🍬 Candy",
+   "s": "___ är god.",
+   "a": "Lakritsen",
+   "opts": [
+    "Lakritsen",
+    "Lakritset",
+    "Lakrits"
+   ],
+   "en": "The licorice is good.",
+   "why": "{{en lakrits}} becomes {{lakritsen}}.",
+   "base": "the licorice",
+   "voice": "lisa"
+  },
+  {
+   "k": "pick",
+   "tag": "🏠 Basics",
+   "s": "___ är här.",
+   "a": "Huset",
+   "opts": [
+    "Huset",
+    "Husen",
+    "Hus"
+   ],
+   "en": "The house is here.",
+   "why": "{{ett hus}} becomes {{huset}}.",
+   "base": "the house",
+   "voice": "nst"
+  },
+  {
+   "k": "pick",
+   "tag": "⚡ Electric cars",
+   "s": "Där är ___.",
+   "a": "elbilen",
+   "opts": [
+    "elbilen",
+    "elbilet",
+    "elbil"
+   ],
+   "en": "There is the electric car.",
+   "why": "{{en elbil}} becomes {{elbilen}}.",
+   "base": "the electric car",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Is it an en word or an ett word?",
+   "say": "Jag har en dammsugare.",
+   "a": "An en word",
+   "opts": [
+    "An en word",
+    "An ett word"
+   ],
+   "en": "I have a vacuum cleaner.",
+   "why": "You heard {{en dammsugare}}.",
+   "voice": "nst"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is it?",
+   "say": "Det är ett äpple.",
+   "a": "An apple",
+   "opts": [
+    "An apple",
+    "A house",
+    "A car",
+    "A bun"
+   ],
+   "en": "It is an apple.",
+   "why": "{{ett äpple}}.",
+   "voice": "lisa"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is red?",
+   "say": "Bilen är röd.",
+   "a": "The car",
+   "opts": [
+    "The car",
+    "The house",
+    "The bun",
+    "The apple"
+   ],
+   "en": "The car is red.",
+   "why": "{{bilen}} means the car.",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "👯 Friends",
+   "s": "Jag har ___ vän.",
+   "a": "en",
+   "en": "I have a friend.",
+   "why": "{{en vän}}.",
+   "base": "a",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🍞 Basics",
+   "s": "Vi äter ___ bröd.",
+   "a": "ett",
+   "en": "We eat a bread (a loaf).",
+   "why": "{{ett bröd}}.",
+   "base": "a",
+   "voice": "nst"
+  },
+  {
+   "k": "type",
+   "tag": "🚗 Basics",
+   "s": "___ är här.",
+   "a": "Bilen",
+   "en": "The car is here.",
+   "why": "{{en bil}} becomes {{bilen}}.",
+   "base": "the car (en bil)",
+   "voice": "lisa"
+  },
+  {
+   "k": "type",
+   "tag": "🍬 Candy",
+   "s": "Jag gillar ___.",
+   "a": "godiset",
+   "en": "I like the candy.",
+   "why": "{{ett godis}} becomes {{godiset}}.",
+   "base": "the candy (ett godis)",
+   "voice": "nst"
+  }
+ ]
+}

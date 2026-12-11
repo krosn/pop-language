@@ -1,0 +1,264 @@
+{
+ "id": "u-menya-est",
+ "language": "ru",
+ "title": "У меня' есть: I have",
+ "pattern": "Possession chunk: у + person + есть",
+ "blurb": "Say what you have: У меня' есть ко'шка. No case endings to learn, just seven chunks.",
+ "tags": [
+  "Metroid",
+  "King of the Hill",
+  "Taskmaster",
+  "Family"
+ ],
+ "hintLabel": "Who",
+ "learn": [
+  "<div class='card'><h2>“I have” has no verb</h2>\n<p>Russian says <i>I have</i> as “<b>at me there is</b>”. You do not need to know why. Treat {{у меня'|p}} as one chunk meaning “I have”.</p>\n<p class='big'>{{У меня' есть ко'шка.|p}}</p>\n<p class='muted'>I have a cat. (Word for word: at me there is a cat.)</p></div>",
+  "<div class='card'><h2>The thing you have does not change</h2>\n<p>After {{есть}} the thing stays in its dictionary form. Only the little chunk at the front changes with the person.</p>\n<ul class='tight'>\n<li>{{У меня' есть игра'.|p}} <span class='muted'>I have a game.</span></li>\n<li>{{У нас есть игра'.|p}} <span class='muted'>We have a game.</span></li>\n<li>{{У них есть игра'.|p}} <span class='muted'>They have a game.</span></li></ul>\n<div class='note'>Callback to lesson 1: {{У меня' есть ба'бушка в Москве'.|p}} <span class='muted'>I have a grandma in Moscow.</span></div></div>",
+  "<div class='card'><h2>Questions and a trick</h2>\n<p>For a question, keep the same words and raise your voice at the end.</p>\n<ul class='tight'><li>{{У тебя' есть ко'шка?|p}} <span class='muted'>Do you have a cat?</span></li>\n<li>{{Да, у меня' есть ко'шка.|p}} <span class='muted'>Yes, I have a cat.</span></li></ul>\n<div class='note'>Notice {{у него'}} (he) and {{у неё}} (she). The <b>н</b> in {{него'}} is added after у. You will see that again in other phrases.</div></div>"
+ ],
+ "wordsTitle": "The seven chunks",
+ "wordsSub": "Tap ▶ to hear each one. They are worth memorizing as they are.",
+ "wordCols": [
+  "Who",
+  "I/you/he… have"
+ ],
+ "words": [
+  [
+   "я",
+   "у меня' есть",
+   "I have"
+  ],
+  [
+   "ты",
+   "у тебя' есть",
+   "you have (a friend)"
+  ],
+  [
+   "он",
+   "у него' есть",
+   "he has"
+  ],
+  [
+   "она'",
+   "у неё есть",
+   "she has"
+  ],
+  [
+   "мы",
+   "у нас есть",
+   "we have"
+  ],
+  [
+   "вы",
+   "у вас есть",
+   "you have (polite or plural)"
+  ],
+  [
+   "они'",
+   "у них есть",
+   "they have"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🐈 Basics",
+   "s": "___ есть ко'шка.",
+   "base": "я (I)",
+   "a": "У меня'",
+   "opts": [
+    "У меня'",
+    "У тебя'",
+    "У него'",
+    "У нас"
+   ],
+   "en": "I have a cat.",
+   "why": "{{у меня'}} means “I have”.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🛢️ King of the Hill",
+   "s": "___ есть пропа'н.",
+   "base": "он (Hank)",
+   "a": "У него'",
+   "opts": [
+    "У него'",
+    "У неё",
+    "У меня'",
+    "У вас"
+   ],
+   "en": "He has propane.",
+   "why": "He is {{у него'}}. Remember the extra н.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "___ есть костю'м.",
+   "base": "она' (Samus)",
+   "a": "У неё",
+   "opts": [
+    "У неё",
+    "У него'",
+    "У нас",
+    "У них"
+   ],
+   "en": "She has a suit.",
+   "why": "She is {{у неё}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "___ есть биле'ты.",
+   "base": "мы (we)",
+   "a": "У нас",
+   "opts": [
+    "У нас",
+    "У них",
+    "У вас",
+    "У тебя'"
+   ],
+   "en": "We have tickets.",
+   "why": "We is {{у нас}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "👵 Family",
+   "s": "___ есть ба'бушка в Москве'.",
+   "base": "я (I)",
+   "a": "У меня'",
+   "opts": [
+    "У меня'",
+    "У тебя'",
+    "У неё",
+    "У них"
+   ],
+   "en": "I have a grandma in Moscow.",
+   "why": "{{У меня'}} again, with в Москве' from lesson 1.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "💬 Chat",
+   "s": "___ есть ко'шка?",
+   "base": "ты (a friend)",
+   "a": "У тебя'",
+   "opts": [
+    "У тебя'",
+    "У меня'",
+    "У него'",
+    "У нас"
+   ],
+   "en": "Do you have a cat?",
+   "why": "You (informal) is {{у тебя'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "💬 Chat",
+   "s": "___ есть вре'мя?",
+   "base": "вы (polite)",
+   "a": "У вас",
+   "opts": [
+    "У вас",
+    "У нас",
+    "У них",
+    "У неё"
+   ],
+   "en": "Do you have time?",
+   "why": "Polite or plural you is {{у вас}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "___ есть зада'ча.",
+   "base": "они' (the contestants)",
+   "a": "У них",
+   "opts": [
+    "У них",
+    "У нас",
+    "У него'",
+    "У тебя'"
+   ],
+   "en": "They have a task.",
+   "why": "They is {{у них}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who has milk?",
+   "say": "У нас есть молоко'.",
+   "a": "у нас",
+   "opts": [
+    "у меня'",
+    "у нас",
+    "у них",
+    "у тебя'"
+   ],
+   "en": "We have milk.",
+   "why": "You heard {{у нас}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who has a sword?",
+   "say": "У него' есть меч.",
+   "a": "у него'",
+   "opts": [
+    "у него'",
+    "у неё",
+    "у меня'",
+    "у вас"
+   ],
+   "en": "He has a sword. (Alucard)",
+   "why": "You heard {{у него'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "___ есть гита'ра.",
+   "base": "я (I)",
+   "a": "У меня'",
+   "en": "I have a guitar.",
+   "why": "{{У меня'}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "___ есть брат.",
+   "base": "он (Alucard)",
+   "a": "У него'",
+   "en": "He has a brother.",
+   "why": "{{У него'}}, with the extra н.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Outer Worlds",
+   "s": "___ есть игра'.",
+   "base": "она' (she)",
+   "a": "У неё",
+   "en": "She has a game.",
+   "why": "{{У неё}}. Typing е instead of ё is fine.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "📺 Taskmaster",
+   "s": "___ есть вопро'с?",
+   "base": "вы (polite)",
+   "a": "У вас",
+   "en": "Do you have a question?",
+   "why": "{{У вас}}.",
+   "voice": "irina"
+  }
+ ]
+}

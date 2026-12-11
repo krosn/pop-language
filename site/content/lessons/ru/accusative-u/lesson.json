@@ -1,0 +1,296 @@
+{
+ "id": "accusative-u",
+ "language": "ru",
+ "title": "Я люблю' му'зыку: the thing I love",
+ "pattern": "Accusative: -а → -у, -я → -ю",
+ "blurb": "Say what you love, want, buy and see. Only words ending in -а/-я change.",
+ "tags": [
+  "Synthwave",
+  "Fallout",
+  "Disney",
+  "Groceries"
+ ],
+ "hintLabel": "Dictionary form",
+ "learn": [
+  "<div class='card'><h2>What I love, want, buy and see</h2>\n<p>When something is the <i>thing</i> in the sentence, a word ending in <b>-а</b> changes it to <b>-у</b>, and a word ending in <b>-я</b> changes it to <b>-ю</b>.</p>\n<p class='big'>{{Я слу'шаю му'зыку.|p}}</p>\n<p class='muted'>I listen to music. Dictionary form: {{му'зыка}}.</p></div>",
+  "<div class='card'><h2>How the ending changes</h2>\n<table><tr><th>Ending</th><th>Dictionary</th><th></th><th>The thing</th></tr>\n<tr><td>-а</td><td>{{му'зыка}}</td><td class='arrow'>→</td><td>{{му'зык}}<span class='end'>у</span> [[му'зыку]]</td></tr>\n<tr><td>-я</td><td>{{пусты'ня}}</td><td class='arrow'>→</td><td>{{пусты'н}}<span class='end'>ю</span> [[пусты'ню]]</td></tr>\n<tr><td>-а, stress at end</td><td>{{игра'}}</td><td class='arrow'>→</td><td>{{игр}}<span class='end'>у'</span> [[игру']]</td></tr>\n<tr><td>-а, stress jumps</td><td>{{вода'}}</td><td class='arrow'>→</td><td>{{во'д}}<span class='end'>у</span> [[во'ду]]</td></tr></table>\n<div class='note'>Stress can move, as in {{вода' → во'ду}} and {{зима' → зи'му}}. Trust the stress marks.</div></div>",
+  "<div class='card'><h2>What does <u>not</u> change</h2>\n<p>Words that end in a consonant (masculine) or in -о/-е (neuter) stay exactly the same here.</p>\n<ul class='tight'>\n<li>{{Я люблю' сыр.|p}} <span class='muted'>I love cheese.</span></li>\n<li>{{Я смотрю' сериа'л.|p}} <span class='muted'>I watch a series.</span></li>\n<li>{{Я ви'жу молоко'.|p}} <span class='muted'>I see milk.</span></li></ul>\n<div class='note'>People who end in -а change too: {{Я ви'жу ба'бушку.|p}} <span class='muted'>I see grandma.</span></div></div>",
+  "<div class='card'><h2>Six verbs to know</h2>\n<table><tr><th>Verb</th><th>Meaning</th></tr>\n<tr><td>{{люблю'|p}}</td><td>I love</td></tr><tr><td>{{хочу'|p}}</td><td>I want</td></tr>\n<tr><td>{{слу'шаю|p}}</td><td>I listen to</td></tr><tr><td>{{покупа'ю|p}}</td><td>I buy</td></tr>\n<tr><td>{{смотрю'|p}}</td><td>I watch</td></tr><tr><td>{{ви'жу|p}}</td><td>I see</td></tr></table></div>"
+ ],
+ "wordsTitle": "Hear the pattern",
+ "wordsSub": "Tap ▶ next to a word, then the phrase.",
+ "wordCols": [
+  "Word",
+  "With a verb"
+ ],
+ "words": [
+  [
+   "му'зыка",
+   "слу'шаю му'зыку",
+   "music · synthwave"
+  ],
+  [
+   "игра'",
+   "люблю' игру'",
+   "game · Outer Worlds"
+  ],
+  [
+   "вода'",
+   "покупа'ю во'ду",
+   "water · groceries"
+  ],
+  [
+   "колбаса'",
+   "хочу' колбасу'",
+   "sausage · groceries"
+  ],
+  [
+   "пла'нета",
+   "ви'жу пла'нету",
+   "planet · Metroid"
+  ],
+  [
+   "зима'",
+   "люблю' зи'му",
+   "winter · Frozen"
+  ],
+  [
+   "переда'ча",
+   "смотрю' переда'чу",
+   "show · Taskmaster"
+  ],
+  [
+   "ко'шка",
+   "хочу' ко'шку",
+   "cat"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я слу'шаю ___.",
+   "base": "му'зыка",
+   "a": "му'зыку",
+   "opts": [
+    "му'зыка",
+    "му'зыку",
+    "му'зыки",
+    "му'зыке"
+   ],
+   "en": "I listen to music.",
+   "why": "-а becomes <b>-у</b>: {{му'зыка → му'зыку}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Я люблю' ___.",
+   "base": "игра'",
+   "a": "игру'",
+   "opts": [
+    "игра'",
+    "игру'",
+    "игры'",
+    "игре'"
+   ],
+   "en": "I love the game.",
+   "why": "-а becomes <b>-у</b>: {{игра' → игру'}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🛒 Groceries",
+   "s": "Я покупа'ю ___.",
+   "base": "вода'",
+   "a": "во'ду",
+   "opts": [
+    "вода'",
+    "во'ду",
+    "воды'",
+    "воде'"
+   ],
+   "en": "I buy water.",
+   "why": "-а becomes <b>-у</b> and the stress jumps back: {{во'ду}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "Са'мус ви'дит ___.",
+   "base": "пла'нета",
+   "a": "пла'нету",
+   "opts": [
+    "пла'нета",
+    "пла'нету",
+    "пла'неты",
+    "пла'нете"
+   ],
+   "en": "Samus sees the planet.",
+   "why": "{{пла'нета → пла'нету}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "❄️ Disney",
+   "s": "Э'льза лю'бит ___.",
+   "base": "зима'",
+   "a": "зи'му",
+   "opts": [
+    "зима'",
+    "зи'му",
+    "зимы'",
+    "зиме'"
+   ],
+   "en": "Elsa loves winter.",
+   "why": "-а becomes <b>-у</b> and the stress moves: {{зима' → зи'му}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Курье'р ви'дит ___.",
+   "base": "пусты'ня",
+   "a": "пусты'ню",
+   "opts": [
+    "пусты'ня",
+    "пусты'ню",
+    "пусты'ни",
+    "пусты'не"
+   ],
+   "en": "The Courier sees the wasteland (desert).",
+   "why": "-я becomes <b>-ю</b>: {{пусты'ня → пусты'ню}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧀 Groceries",
+   "s": "Я люблю' ___.",
+   "base": "сыр",
+   "a": "сыр",
+   "opts": [
+    "сыр",
+    "сы'ра",
+    "сы'ру",
+    "сы'ре"
+   ],
+   "en": "I love cheese.",
+   "why": "Masculine words that end in a consonant do <b>not</b> change here.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania Nocturne",
+   "s": "Я смотрю' ___.",
+   "base": "сериа'л",
+   "a": "сериа'л",
+   "opts": [
+    "сериа'л",
+    "сериа'ла",
+    "сериа'лу",
+    "сериа'ле"
+   ],
+   "en": "I watch the series.",
+   "why": "No change for a masculine consonant word.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Я ви'жу ___.",
+   "base": "молоко'",
+   "a": "молоко'",
+   "opts": [
+    "молоко'",
+    "молока'",
+    "молоку'",
+    "молоке'"
+   ],
+   "en": "I see milk.",
+   "why": "Neuter words (-о, -е) do not change here either.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What does Elsa love?",
+   "say": "Э'льза лю'бит зи'му.",
+   "a": "зи'му",
+   "opts": [
+    "зи'му",
+    "зима'",
+    "зимы'",
+    "зиме'"
+   ],
+   "en": "Elsa loves winter.",
+   "why": "You heard {{зи'му}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What am I buying?",
+   "say": "Я покупа'ю во'ду.",
+   "a": "во'ду",
+   "opts": [
+    "во'ду",
+    "вода'",
+    "воды'",
+    "воде'"
+   ],
+   "en": "I buy water.",
+   "why": "You heard {{во'ду}}, with stress on the first syllable.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🐈 Basics",
+   "s": "Я хочу' ___.",
+   "base": "ко'шка",
+   "a": "ко'шку",
+   "en": "I want a cat.",
+   "why": "-а becomes <b>-у</b>: {{ко'шку}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "📺 Taskmaster",
+   "s": "Я смотрю' ___.",
+   "base": "переда'ча",
+   "a": "переда'чу",
+   "en": "I watch the show.",
+   "why": "{{переда'ча → переда'чу}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🛒 Groceries",
+   "s": "Я покупа'ю ___.",
+   "base": "колбаса'",
+   "a": "колбасу'",
+   "en": "I buy sausage.",
+   "why": "Stress stays at the end: {{колбасу'}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👵 Family",
+   "s": "Я ви'жу ___.",
+   "base": "ба'бушка",
+   "a": "ба'бушку",
+   "en": "I see grandma.",
+   "why": "People ending in -а change too: {{ба'бушку}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🍗 Groceries",
+   "s": "Я люблю' ___.",
+   "base": "ку'рица",
+   "a": "ку'рицу",
+   "en": "I love chicken.",
+   "why": "{{ку'рица → ку'рицу}}.",
+   "voice": "ruslan"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "kevin-ru",
+ "name": "Kevin",
+ "flag": "🇷🇺",
+ "language": "ru",
+ "dialect": "Moscow standard",
+ "level": "Beginner. Duolingo around section 2, unit 20. Cases feel overwhelming, so one small pattern at a time.",
+ "useCases": [
+  "Talking with relatives in Moscow",
+  "Russian music, games and shows",
+  "Shopping for Russian groceries",
+  "Fun parts of Russian culture"
+ ],
+ "interests": [
+  "Taskmaster",
+  "Castlevania Nocturne",
+  "King of the Hill",
+  "Fallout",
+  "The Outer Worlds",
+  "Castlevania: Symphony of the Night",
+  "Metroid Fusion",
+  "Expedition 33",
+  "Dispatch",
+  "Pop punk (Panic!, Fall Out Boy, Paramore)",
+  "80s pop",
+  "Synthwave",
+  "Grunge",
+  "Disney",
+  "Prog and math metal"
+ ],
+ "intro": "Small, interactive lessons with audio, built around games, shows and music.",
+ "weeks": [
+  {
+   "label": "Week of Dec 7",
+   "lessons": [
+    "ru/prepositional-where",
+    "ru/u-menya-est",
+    "ru/accusative-u",
+    "ru/plural-y-i",
+    "ru/khochu-lyublyu-mogu"
+   ]
+  },
+  {
+   "label": "Week of Dec 14",
+   "lessons": [
+    "ru/possessives",
+    "ru/past-tense",
+    "ru/adjectives",
+    "ru/question-words",
+    "ru/ne-negation"
+   ]
+  }
+ ]
+}
