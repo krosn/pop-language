@@ -81,7 +81,7 @@ Kevin's lessons 1 and 2 (`prepositional-where`, `u-menya-est`) and the Brian les
 Audio comes from the free [Piper](https://github.com/rhasspy/piper) text-to-speech voices. You need Python, `ffmpeg`, and:
 
 ```
-python3 -m venv .venv && .venv/bin/pip install piper-tts numpy
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/build_audio.py                 # every lesson
 .venv/bin/python scripts/build_audio.py sv/en-ett       # one lesson
 ```

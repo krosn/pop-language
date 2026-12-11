@@ -49,7 +49,7 @@ Write five lessons for the new profile, following the "Write a lesson" and "Make
 ## 4. Generate audio and check
 
 ```
-python3 -m venv .venv && .venv/bin/pip install piper-tts numpy     # ffmpeg must be on PATH
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt     # ffmpeg must be on PATH
 .venv/bin/python scripts/build_audio.py <lang>/<slug> ...           # or no args for everything
 python3 scripts/validate.py                                         # must print OK
 python3 -m http.server -d site 8000                                 # open http://localhost:8000

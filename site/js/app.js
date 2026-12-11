@@ -60,6 +60,25 @@ async function loadAudio(ref){
   /* audio.json maps "voice|text" to a path inside content/audio/<lang>/<voice>/ (a store shared by all lessons) */
   const [lang, slug] = ref.split("/");
   try { const m = await getJSON(`content/lessons/${lang}/${slug}/audio.json`); AUDIO = {}; for(const k in m) AUDIO[k] = "content/" + m[k]; } catch(e){ AUDIO = {}; }
+  keepOffline(Object.values(AUDIO));
+}
+
+/* Offline use: once a lesson is open, quietly save its audio so the whole lesson also works without a connection.
+   (The service worker, sw.js, also caches each clip the first time it plays.) */
+const offlineDone = new Set();
+async function keepOffline(urls){
+  if(!("caches" in window) || !navigator.serviceWorker || !navigator.serviceWorker.controller) return;
+  try {
+    const cache = await caches.open("pop-language-audio-v1");
+    const todo = [...new Set(urls)].filter(u => !offlineDone.has(u));
+    for(let i = 0; i < todo.length; i += 4){
+      await Promise.all(todo.slice(i, i + 4).map(async u => {
+        const abs = new URL(u, location.href).href;
+        if(!(await cache.match(abs))) { const r = await fetch(abs); if(r.ok) await cache.put(abs, r); }
+        offlineDone.add(u);
+      }));
+    }
+  } catch(e){ /* offline caching is a bonus, never an error */ }
 }
 async function route(){
   stopAudio();
@@ -197,6 +216,8 @@ function practice(ref, L){
   Pn.innerHTML = `<div class="card"><h2>Practice</h2><p>${L.ex.length} quick questions: choose, listen and type. Each question has a voice badge so you know who you will hear. Any you miss come back at the end.</p><button class="btn" id="go" type="button">Start practice</button></div>`;
   $("#go").onclick = () => start(L.ex.map((_, i) => i));
 }
+
+if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
 (async function(){
   try {

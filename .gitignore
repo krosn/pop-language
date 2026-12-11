@@ -1,5 +1,22 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
+venv/
+env/
 _tmp.wav
+
+# Hosting and secrets
 .vercel
+.netlify
+.env
+.env.*
+!.env.example
+*.pem
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

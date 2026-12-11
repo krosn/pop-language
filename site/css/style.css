@@ -1,8 +1,10 @@
 :root{--bg:#f6f1e9;--card:#fffdf9;--ink:#1f2330;--muted:#6a6f7d;--line:#e4dccd;--accent:#b3262f;--accent-ink:#fff;--soft:#f3e2dd;--ok:#1f7a4d;--ok-bg:#e3f3ea;--bad:#b3262f;--bad-bg:#fbe5e3;--gold:#c8962b}
 @media (prefers-color-scheme:dark){:root{--bg:#15171f;--card:#1e212c;--ink:#ecebe6;--muted:#9ba0af;--line:#32364a;--accent:#e0555d;--accent-ink:#1a0b0d;--soft:#3a2427;--ok:#58c58d;--ok-bg:#1b3328;--bad:#f0777d;--bad-bg:#3a2124;--gold:#e3b657}}
 *{box-sizing:border-box}
+:root{--sl:max(16px,env(safe-area-inset-left));--sr:max(16px,env(safe-area-inset-right))}
+html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "PT Sans",system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 80px}
+main{max-width:720px;margin:0 auto;padding:20px var(--sr) max(80px,calc(env(safe-area-inset-bottom) + 48px)) var(--sl)}
 h1,h2{font-family:"PT Serif",Georgia,serif;line-height:1.2}
 h1{font-size:2rem;margin:.2em 0 .1em}h2{font-size:1.35rem;margin:0 0 .6em}
 .kicker{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
@@ -42,7 +44,7 @@ input.ans:focus{outline:none;border-color:var(--accent)}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
 .toggle{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.92rem;cursor:pointer;user-select:none}
 .note{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:.95rem;margin:12px 0}
-.nav{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin:0 -16px;padding:8px 16px}
+.nav{position:sticky;top:0;background:var(--bg);z-index:5;display:flex;gap:14px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin:0 calc(-1 * var(--sr)) 0 calc(-1 * var(--sl));padding:8px var(--sr) 8px var(--sl);padding-top:max(8px,env(safe-area-inset-top))}
 .nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:700;cursor:pointer}.nav a:hover{color:var(--accent)}
 .score{font-size:3rem;font-family:"PT Serif",serif;color:var(--accent);line-height:1}
 /* landing */

@@ -1,0 +1,4 @@
+# Only needed to generate audio (scripts/build_audio.py). The site itself needs nothing.
+# ffmpeg must also be installed and on your PATH.
+piper-tts==1.9.0
+numpy==2.5.5
