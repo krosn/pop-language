@@ -78,7 +78,9 @@ Then open http://localhost:8000. (Opening `index.html` directly will not work be
 
 ## Write a lesson
 
-A lesson is one `lesson.json` in `site/content/lessons/<language>/<slug>/`. Copy an existing lesson to start. The fields:
+A lesson is one `lesson.json` in `site/content/lessons/<language>/<slug>/`. Copy an existing lesson to start. Use the profile's information (interests, use cases, level) to make fun or interesting phrases, and do not be afraid to branch out into related topics, such as similar bands or shows. Use specifics whenever you can: if someone likes trucks, a Ford F-150 is better than just "truck" for American English, and the equivalent popular model is better in any other culture. See "Make the examples specific" below for more.
+
+The fields:
 
 | Field | What it is |
 | --- | --- |
