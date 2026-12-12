@@ -12,12 +12,12 @@ def said(tag, word, a, opts, en, why, kind="pick"):
 write("ru", "stress-reduction",
  title="Ударе'ние: the loud syllable", pattern="Stress: quiet о sounds like а, quiet е like и",
  blurb="Why молоко' sounds like малако'. Learn to hear the loud syllable, with Бельмо'нт, метро' and Москва'.",
- tags=["Castlevania","Metroid","Scooby-Doo","Pop punk","Outer Worlds"], hintLabel="Word",
+ tags=["Castlevania","Metroid","Fallout","Pop punk","Outer Worlds"], hintLabel="Word",
  learn=[
  card("Every word has one loud syllable", """<p>In Russian, one syllable in each word is <b>loud and long</b>. That is the stress, and it is the only place where the vowel is said fully. Everywhere else the vowels get quiet. Real Russian text has no stress marks, so learn the loud syllable together with the word.</p>
 <ul class='tight'><li>{{молоко'|p}} <span class='muted'>milk, loud on the last syllable</span></li>
 <li>{{Москва'|p}} <span class='muted'>Moscow, loud on the last syllable</span></li>
-<li>{{соба'ка|p}} <span class='muted'>dog, loud on the middle syllable (Scooby-Doo, the famous one)</span></li></ul>"""),
+<li>{{соба'ка|p}} <span class='muted'>dog, loud on the middle syllable (like Dogmeat in Fallout)</span></li></ul>"""),
  card("Quiet о sounds like а", """<p>Spelling stays the same, but a quiet {{о}} is said like {{а}}. Only the loud one is a real {{о}}.</p>
 <table><tr><th>Written</th><th>Said</th></tr>
 <tr><td>{{молоко'|p}}</td><td>{{малако'|p}}</td></tr>
@@ -32,14 +32,14 @@ write("ru", "stress-reduction",
 <p class='muted'>Yes, Richter Belmont from Castlevania has a quiet е.</p>""")],
  wordsTitle="Written and said", wordsSub="Tap ▶ and listen for the loud syllable. The second column is how it really sounds.", wordCols=["Written","Said"],
  words=[["молоко'","малако'","milk"],["хорошо'","харашо'","good, well"],["Москва'","масква'","Moscow"],["голова'","галава'","head"],
-  ["соба'ка","саба'ка","dog · Scooby-Doo"],["спаси'бо","спаси'ба","thank you"],["пожа'луйста","пажа'луста","please"],
+  ["соба'ка","саба'ка","dog · Fallout"],["спаси'бо","спаси'ба","thank you"],["пожа'луйста","пажа'луста","please"],
   ["метро'","митро'","metro · Metroid"],["сестра'","систра'","sister"],["Бельмо'нт","бильмо'нт","Belmont · Castlevania"]],
  ex=[
  pick("🥛 Groceries","Я люблю' ___.","молоко'",["молоко'","мо'локо","моло'ко"],"I like milk.","The loud syllable is the last one: {{молоко'}}. The two earlier о's are quiet, so they sound like а.","Pick the right stress"),
  pick("🚇 Moscow","Э'то ___.","Москва'",["Москва'","Мо'сква","Москова'"],"This is Moscow.","{{Москва'}} is loud on the last syllable. The first о is quiet and sounds like а: масква'.","Pick the right stress"),
  listen("👂 Listening","Listen. What is it?","Э'то метро'.","метро'",["метро'","молоко'","мо'ре","ко'шка"],"This is the metro.","You heard {{метро'}}."),
  said("🥛 Groceries","молоко'","малако'",["малако'","молоко'","мулуко'"],"Milk","A quiet о sounds like а, so it is said {{малако'}}."),
- said("🐶 Scooby-Doo","соба'ка","саба'ка",None,"Dog","The first о is quiet, so it is said {{саба'ка}}. The loud syllable is ба'.","type"),
+ said("☢️ Fallout","соба'ка","саба'ка",None,"Dog","The first о is quiet, so it is said {{саба'ка}}. The loud syllable is ба'.","type"),
  pick("🧛 Castlevania","Ри'хтер ___.","Бельмо'нт",["Бельмо'нт","Бе'льмонт"],"Richter Belmont.","{{Бельмо'нт}} is loud on the о. The first е is quiet.","Pick the right stress"),
  said("🧛 Castlevania","Бельмо'нт","бильмо'нт",None,"Belmont","A quiet е sounds like и, so it is said {{бильмо'нт}}.","type"),
  said("🪐 Metroid","метро'","митро'",["митро'","матро'","метро'"],"Metro","A quiet е sounds like и: {{митро'}}."),

@@ -67,6 +67,8 @@ The scripts in `scripts/authoring/` show a handy way to write lessons in Python 
 
 ## Make the examples specific
 
+**Use only the interests of the profile you are writing for.** A lesson for one profile must not borrow interests from another profile (for example, no Scooby-Doo in Kevin's lessons because Brian likes it). Read the profile's own `interests` list and branch out to *similar* things, never to another profile's list. A lesson shared by several profiles must fit every one of them, or it should be written separately.
+
 Good lessons feel like they were written for the person, not for the topic. When you author for a profile, do not keep repeating the literal interest word. Name specific, culturally fitting things instead:
 
 - **Brands and products**, not "a vacuum cleaner": the Soviet Raketa, Electrolux, Dyson.

@@ -7,13 +7,13 @@
  "tags": [
   "Castlevania",
   "Metroid",
-  "Scooby-Doo",
+  "Fallout",
   "Pop punk",
   "Outer Worlds"
  ],
  "hintLabel": "Word",
  "learn": [
-  "<div class='card'><h2>Every word has one loud syllable</h2>\n<p>In Russian, one syllable in each word is <b>loud and long</b>. That is the stress, and it is the only place where the vowel is said fully. Everywhere else the vowels get quiet. Real Russian text has no stress marks, so learn the loud syllable together with the word.</p>\n<ul class='tight'><li>{{молоко'|p}} <span class='muted'>milk, loud on the last syllable</span></li>\n<li>{{Москва'|p}} <span class='muted'>Moscow, loud on the last syllable</span></li>\n<li>{{соба'ка|p}} <span class='muted'>dog, loud on the middle syllable (Scooby-Doo, the famous one)</span></li></ul></div>",
+  "<div class='card'><h2>Every word has one loud syllable</h2>\n<p>In Russian, one syllable in each word is <b>loud and long</b>. That is the stress, and it is the only place where the vowel is said fully. Everywhere else the vowels get quiet. Real Russian text has no stress marks, so learn the loud syllable together with the word.</p>\n<ul class='tight'><li>{{молоко'|p}} <span class='muted'>milk, loud on the last syllable</span></li>\n<li>{{Москва'|p}} <span class='muted'>Moscow, loud on the last syllable</span></li>\n<li>{{соба'ка|p}} <span class='muted'>dog, loud on the middle syllable (like Dogmeat in Fallout)</span></li></ul></div>",
   "<div class='card'><h2>Quiet о sounds like а</h2>\n<p>Spelling stays the same, but a quiet {{о}} is said like {{а}}. Only the loud one is a real {{о}}.</p>\n<table><tr><th>Written</th><th>Said</th></tr>\n<tr><td>{{молоко'|p}}</td><td>{{малако'|p}}</td></tr>\n<tr><td>{{хорошо'|p}}</td><td>{{харашо'|p}}</td></tr>\n<tr><td>{{соба'ка|p}}</td><td>{{саба'ка|p}}</td></tr></table>\n<div class='note'>This is why Russians can hear that you are reading letters instead of words. Say the loud syllable longer and the rest short.</div></div>",
   "<div class='card'><h2>Quiet е and я sound like и</h2>\n<p>A quiet {{е}} (or {{я}}) before the loud syllable is said like a short {{и}}.</p>\n<table><tr><th>Written</th><th>Said</th></tr>\n<tr><td>{{метро'|p}}</td><td>{{митро'|p}}</td></tr>\n<tr><td>{{сестра'|p}}</td><td>{{систра'|p}}</td></tr>\n<tr><td>{{Бельмо'нт|p}}</td><td>{{бильмо'нт|p}}</td></tr></table>\n<p class='muted'>Yes, Richter Belmont from Castlevania has a quiet е.</p></div>"
  ],
@@ -47,7 +47,7 @@
   [
    "соба'ка",
    "саба'ка",
-   "dog · Scooby-Doo"
+   "dog · Fallout"
   ],
   [
    "спаси'бо",
@@ -140,7 +140,7 @@
   },
   {
    "k": "type",
-   "tag": "🐶 Scooby-Doo",
+   "tag": "☢️ Fallout",
    "s": "соба'ка is said ___.",
    "base": "How it sounds",
    "a": "саба'ка",
