@@ -29,9 +29,9 @@
   "Prog and math metal"
  ],
  "intro": "Small, interactive lessons with audio, built around games, shows and music.",
- "weeks": [
+ "collections": [
   {
-   "label": "Week of Dec 7",
+   "title": "Week of Dec 7",
    "lessons": [
     "ru/prepositional-where",
     "ru/u-menya-est",
@@ -41,13 +41,21 @@
    ]
   },
   {
-   "label": "Week of Dec 14",
+   "title": "Week of Dec 14",
    "lessons": [
     "ru/possessives",
     "ru/past-tense",
     "ru/adjectives",
     "ru/question-words",
     "ru/ne-negation"
+   ]
+  },
+  {
+   "title": "Stress, endings and this",
+   "lessons": [
+    "ru/stress-reduction",
+    "ru/stress-on-endings",
+    "ru/eto-etot"
    ]
   }
  ]

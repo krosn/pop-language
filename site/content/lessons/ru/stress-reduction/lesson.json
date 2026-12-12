@@ -1,0 +1,288 @@
+{
+ "id": "stress-reduction",
+ "language": "ru",
+ "title": "Ударе'ние: the loud syllable",
+ "pattern": "Stress: quiet о sounds like а, quiet е like и",
+ "blurb": "Why молоко' sounds like малако'. Learn to hear the loud syllable, with Бельмо'нт, метро' and Москва'.",
+ "tags": [
+  "Castlevania",
+  "Metroid",
+  "Scooby-Doo",
+  "Pop punk",
+  "Outer Worlds"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>Every word has one loud syllable</h2>\n<p>In Russian, one syllable in each word is <b>loud and long</b>. That is the stress, and it is the only place where the vowel is said fully. Everywhere else the vowels get quiet. Real Russian text has no stress marks, so learn the loud syllable together with the word.</p>\n<ul class='tight'><li>{{молоко'|p}} <span class='muted'>milk, loud on the last syllable</span></li>\n<li>{{Москва'|p}} <span class='muted'>Moscow, loud on the last syllable</span></li>\n<li>{{соба'ка|p}} <span class='muted'>dog, loud on the middle syllable (Scooby-Doo, the famous one)</span></li></ul></div>",
+  "<div class='card'><h2>Quiet о sounds like а</h2>\n<p>Spelling stays the same, but a quiet {{о}} is said like {{а}}. Only the loud one is a real {{о}}.</p>\n<table><tr><th>Written</th><th>Said</th></tr>\n<tr><td>{{молоко'|p}}</td><td>{{малако'|p}}</td></tr>\n<tr><td>{{хорошо'|p}}</td><td>{{харашо'|p}}</td></tr>\n<tr><td>{{соба'ка|p}}</td><td>{{саба'ка|p}}</td></tr></table>\n<div class='note'>This is why Russians can hear that you are reading letters instead of words. Say the loud syllable longer and the rest short.</div></div>",
+  "<div class='card'><h2>Quiet е and я sound like и</h2>\n<p>A quiet {{е}} (or {{я}}) before the loud syllable is said like a short {{и}}.</p>\n<table><tr><th>Written</th><th>Said</th></tr>\n<tr><td>{{метро'|p}}</td><td>{{митро'|p}}</td></tr>\n<tr><td>{{сестра'|p}}</td><td>{{систра'|p}}</td></tr>\n<tr><td>{{Бельмо'нт|p}}</td><td>{{бильмо'нт|p}}</td></tr></table>\n<p class='muted'>Yes, Richter Belmont from Castlevania has a quiet е.</p></div>"
+ ],
+ "wordsTitle": "Written and said",
+ "wordsSub": "Tap ▶ and listen for the loud syllable. The second column is how it really sounds.",
+ "wordCols": [
+  "Written",
+  "Said"
+ ],
+ "words": [
+  [
+   "молоко'",
+   "малако'",
+   "milk"
+  ],
+  [
+   "хорошо'",
+   "харашо'",
+   "good, well"
+  ],
+  [
+   "Москва'",
+   "масква'",
+   "Moscow"
+  ],
+  [
+   "голова'",
+   "галава'",
+   "head"
+  ],
+  [
+   "соба'ка",
+   "саба'ка",
+   "dog · Scooby-Doo"
+  ],
+  [
+   "спаси'бо",
+   "спаси'ба",
+   "thank you"
+  ],
+  [
+   "пожа'луйста",
+   "пажа'луста",
+   "please"
+  ],
+  [
+   "метро'",
+   "митро'",
+   "metro · Metroid"
+  ],
+  [
+   "сестра'",
+   "систра'",
+   "sister"
+  ],
+  [
+   "Бельмо'нт",
+   "бильмо'нт",
+   "Belmont · Castlevania"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Я люблю' ___.",
+   "a": "молоко'",
+   "opts": [
+    "молоко'",
+    "мо'локо",
+    "моло'ко"
+   ],
+   "en": "I like milk.",
+   "why": "The loud syllable is the last one: {{молоко'}}. The two earlier о's are quiet, so they sound like а.",
+   "base": "Pick the right stress",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚇 Moscow",
+   "s": "Э'то ___.",
+   "a": "Москва'",
+   "opts": [
+    "Москва'",
+    "Мо'сква",
+    "Москова'"
+   ],
+   "en": "This is Moscow.",
+   "why": "{{Москва'}} is loud on the last syllable. The first о is quiet and sounds like а: масква'.",
+   "base": "Pick the right stress",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What is it?",
+   "say": "Э'то метро'.",
+   "a": "метро'",
+   "opts": [
+    "метро'",
+    "молоко'",
+    "мо'ре",
+    "ко'шка"
+   ],
+   "en": "This is the metro.",
+   "why": "You heard {{метро'}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "молоко' is said ___.",
+   "base": "How it sounds",
+   "a": "малако'",
+   "en": "Milk",
+   "why": "A quiet о sounds like а, so it is said {{малако'}}.",
+   "say": "молоко'",
+   "opts": [
+    "малако'",
+    "молоко'",
+    "мулуко'"
+   ],
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🐶 Scooby-Doo",
+   "s": "соба'ка is said ___.",
+   "base": "How it sounds",
+   "a": "саба'ка",
+   "en": "Dog",
+   "why": "The first о is quiet, so it is said {{саба'ка}}. The loud syllable is ба'.",
+   "say": "соба'ка",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Ри'хтер ___.",
+   "a": "Бельмо'нт",
+   "opts": [
+    "Бельмо'нт",
+    "Бе'льмонт"
+   ],
+   "en": "Richter Belmont.",
+   "why": "{{Бельмо'нт}} is loud on the о. The first е is quiet.",
+   "base": "Pick the right stress",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Бельмо'нт is said ___.",
+   "base": "How it sounds",
+   "a": "бильмо'нт",
+   "en": "Belmont",
+   "why": "A quiet е sounds like и, so it is said {{бильмо'нт}}.",
+   "say": "Бельмо'нт",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "метро' is said ___.",
+   "base": "How it sounds",
+   "a": "митро'",
+   "en": "Metro",
+   "why": "A quiet е sounds like и: {{митро'}}.",
+   "say": "метро'",
+   "opts": [
+    "митро'",
+    "матро'",
+    "метро'"
+   ],
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🧠 Basics",
+   "s": "голова' is said ___.",
+   "base": "How it sounds",
+   "a": "галава'",
+   "en": "Head",
+   "why": "Both о's are quiet, so both sound like а: {{галава'}}. The loud syllable is the last.",
+   "say": "голова'",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Спаси'бо!",
+   "a": "Спаси'бо",
+   "opts": [
+    "Спаси'бо",
+    "Пожа'луйста",
+    "Хорошо'",
+    "Приве'т"
+   ],
+   "en": "Thank you!",
+   "why": "You heard {{Спаси'бо}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "___ за пе'сню.",
+   "a": "Спаси'бо",
+   "opts": [
+    "Спаси'бо",
+    "Спа'сибо"
+   ],
+   "en": "Thanks for the song.",
+   "why": "{{Спаси'бо}} is loud on the second syllable. The last о is quiet: спаси'ба.",
+   "base": "Pick the right stress",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "пожа'луйста is said ___.",
+   "base": "How it sounds",
+   "a": "пажа'луста",
+   "en": "Please",
+   "why": "The first о is quiet, so it is said {{пажа'луста}}.",
+   "say": "пожа'луйста",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Э'та пе'сня ___ звучи'т.",
+   "a": "хорошо'",
+   "opts": [
+    "хорошо'",
+    "хоро'шо",
+    "хо'рошо"
+   ],
+   "en": "This song sounds good.",
+   "why": "{{хорошо'}} is loud on the last syllable, and both earlier о's are quiet: харашо'.",
+   "base": "Pick the right stress",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "сестра' is said ___.",
+   "base": "How it sounds",
+   "a": "систра'",
+   "en": "Sister",
+   "why": "A quiet е sounds like и: {{систра'}}.",
+   "say": "сестра'",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "🚀 Outer Worlds",
+   "q": "Listen. What did you hear?",
+   "say": "Хорошо', капита'н!",
+   "a": "Хорошо', капита'н!",
+   "opts": [
+    "Хорошо', капита'н!",
+    "Спаси'бо, капита'н!",
+    "Пожа'луйста, капита'н!",
+    "Э'то капита'н!"
+   ],
+   "en": "Okay, captain!",
+   "why": "You heard {{Хорошо', капита'н!}}",
+   "voice": "ruslan"
+  }
+ ]
+}

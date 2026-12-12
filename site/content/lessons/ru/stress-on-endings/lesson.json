@@ -1,0 +1,295 @@
+{
+ "id": "stress-on-endings",
+ "language": "ru",
+ "title": "Карто'шку: stress and endings",
+ "pattern": "Stress usually stays put when the ending changes",
+ "blurb": "Why карто'шка, карто'шку and карто'шке all stay loud in the same place, and the four common words that jump.",
+ "tags": [
+  "Russian food",
+  "Pop punk",
+  "Fallout",
+  "Synthwave",
+  "Disney"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>The loud syllable usually stays put</h2>\n<p>When a noun changes its ending for a case or a plural, the loud syllable almost always stays where it was. The ending is just a quiet tail.</p>\n<table><tr><th>Form</th><th>Example</th></tr>\n<tr><td>this is</td><td>{{карто'шка|p}}</td></tr>\n<tr><td>I like (-у)</td><td>{{Я люблю' карто'шку.|p}}</td></tr>\n<tr><td>about (-е)</td><td>{{Я ду'маю о карто'шке.|p}}</td></tr>\n<tr><td>plural (-и)</td><td>{{ко'шки|p}}</td></tr></table>\n<p class='muted'>Loud on the {{то'}} in карто'шка every time. Same for ко'шка, ко'шку, ко'шке, ко'шки.</p></div>",
+  "<div class='card'><h2>How the quiet endings sound</h2>\n<ul class='tight'>\n<li>{{-у}} stays a clear {{у}}: {{ко'шку|p}}.</li>\n<li>{{-ы}} stays {{ы}}, and {{-и}} stays {{и}}: {{ко'шки|p}}.</li>\n<li>A quiet {{-е}} is said like {{и}}: {{ко'шке|p}} sounds like {{ко'шки|p}}. This is why you cannot hear the difference between the two, and everyone relies on context.</li>\n<li>A quiet {{-а}} is short and weak, like a soft “uh”: {{ко'шка|p}}.</li></ul></div>",
+  "<div class='card'><h2>Four common words that jump</h2>\n<p>A few very common words are loud on the ending in the dictionary form, but jump back to the front in the -у form.</p>\n<ul class='tight'><li>{{вода'|p}} → {{Я пью' во'ду.|p}} <span class='muted'>I drink water.</span></li>\n<li>{{рука'|p}} → {{ру'ку|p}} <span class='muted'>hand, arm</span></li>\n<li>{{нога'|p}} → {{но'гу|p}} <span class='muted'>leg, foot</span></li>\n<li>{{голова'|p}} → {{го'лову|p}} <span class='muted'>head</span></li></ul>\n<div class='note'>Most words do not jump: {{игра'}} → {{игру'}}, {{сестра'}} → {{сестру'}}. Learn these four as pairs.</div></div>"
+ ],
+ "wordsTitle": "Nominative and -у",
+ "wordsSub": "Tap ▶ to hear both. The first six keep the loud syllable. The last four jump.",
+ "wordCols": [
+  "This is",
+  "With -у"
+ ],
+ "words": [
+  [
+   "карто'шка",
+   "карто'шку",
+   "potato"
+  ],
+  [
+   "ко'шка",
+   "ко'шку",
+   "cat"
+  ],
+  [
+   "му'зыка",
+   "му'зыку",
+   "music · Synthwave"
+  ],
+  [
+   "гита'ра",
+   "гита'ру",
+   "guitar · Pop punk"
+  ],
+  [
+   "пи'цца",
+   "пи'ццу",
+   "pizza"
+  ],
+  [
+   "игра'",
+   "игру'",
+   "game · stays"
+  ],
+  [
+   "вода'",
+   "во'ду",
+   "water · jumps"
+  ],
+  [
+   "рука'",
+   "ру'ку",
+   "hand · jumps · Fallout"
+  ],
+  [
+   "нога'",
+   "но'гу",
+   "leg · jumps"
+  ],
+  [
+   "голова'",
+   "го'лову",
+   "head · jumps"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🥔 Russian food",
+   "s": "Я люблю' ___.",
+   "a": "карто'шку",
+   "opts": [
+    "карто'шку",
+    "картошку'",
+    "карто'шка"
+   ],
+   "en": "I like potatoes.",
+   "why": "The loud syllable stays on {{то'}}: {{карто'шку}}. The ending -у is quiet but clear.",
+   "base": "Stress stays put",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Which ending did you hear?",
+   "say": "Я люблю' карто'шку.",
+   "a": "карто'шку",
+   "opts": [
+    "карто'шку",
+    "карто'шка",
+    "карто'шке",
+    "карто'шки"
+   ],
+   "en": "I like potatoes.",
+   "why": "You heard {{карто'шку}}, with the -у ending.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🐱 Disney",
+   "s": "Я ви'жу ___ Мари'.",
+   "a": "ко'шку",
+   "opts": [
+    "ко'шку",
+    "кошку'",
+    "ко'шка"
+   ],
+   "en": "I see Marie the cat.",
+   "why": "{{ко'шка}} becomes {{ко'шку}} and stays loud at the front.",
+   "base": "Stress stays put",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🐱 Disney",
+   "s": "ко'шке is said ___.",
+   "base": "How it sounds",
+   "a": "ко'шки",
+   "en": "(About) the cat",
+   "why": "A quiet -е is said like и, so {{ко'шке}} sounds like {{ко'шки}}.",
+   "say": "ко'шке",
+   "opts": [
+    "ко'шки",
+    "ко'шку",
+    "ко'шка"
+   ],
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🥔 Russian food",
+   "s": "карто'шке is said ___.",
+   "base": "How it sounds",
+   "a": "карто'шки",
+   "en": "(About) the potato",
+   "why": "A quiet -е sounds like и: {{карто'шки}}.",
+   "say": "карто'шке",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Paramore",
+   "s": "Хе'йли игра'ет на ___.",
+   "a": "гита'ре",
+   "opts": [
+    "гита'ре",
+    "ги'таре",
+    "гита'ру"
+   ],
+   "en": "Hayley plays the guitar.",
+   "why": "{{гита'ра}} keeps the loud syllable on та': {{гита'ре}}. It is said like гита'ри.",
+   "base": "Stress stays put",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я слу'шаю ___.",
+   "a": "му'зыку",
+   "opts": [
+    "му'зыку",
+    "музы'ку",
+    "му'зыка"
+   ],
+   "en": "I listen to music.",
+   "why": "{{му'зыка}} → {{му'зыку}}. The loud syllable stays on му'.",
+   "base": "Stress stays put",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "💧 Basics",
+   "s": "Я пью' ___.",
+   "a": "во'ду",
+   "opts": [
+    "во'ду",
+    "воду'",
+    "вода'"
+   ],
+   "en": "I drink water.",
+   "why": "{{вода'}} is a jumper: the loud syllable moves to the front, {{во'ду}}.",
+   "base": "This one jumps",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "💧 Basics",
+   "s": "вода' → я пью' ___.",
+   "a": "во'ду",
+   "en": "I drink water.",
+   "why": "{{вода'}} jumps to {{во'ду}}.",
+   "base": "This one jumps",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Он потеря'л ___.",
+   "a": "ру'ку",
+   "opts": [
+    "ру'ку",
+    "руку'",
+    "рука'"
+   ],
+   "en": "He lost an arm.",
+   "why": "{{рука'}} jumps: {{ру'ку}}. A Fallout fan would know the feeling.",
+   "base": "This one jumps",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Хэнк слома'л ___.",
+   "a": "но'гу",
+   "opts": [
+    "но'гу",
+    "ногу'",
+    "нога'"
+   ],
+   "en": "Hank broke a leg.",
+   "why": "{{нога'}} jumps: {{но'гу}}.",
+   "base": "This one jumps",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Expedition 33",
+   "s": "Я люблю' э'ту ___.",
+   "a": "игру'",
+   "opts": [
+    "игру'",
+    "и'гру",
+    "игра'"
+   ],
+   "en": "I like this game.",
+   "why": "{{игра'}} does not jump: {{игру'}} keeps the loud syllable at the end.",
+   "base": "Stays or jumps?",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did I drink?",
+   "say": "Я пью' во'ду.",
+   "a": "во'ду",
+   "opts": [
+    "во'ду",
+    "воды'",
+    "вода'",
+    "во'ды"
+   ],
+   "en": "I drink water.",
+   "why": "You heard {{во'ду}}, loud at the front.",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Я ви'жу ко'шку.",
+   "a": "ко'шку",
+   "opts": [
+    "ко'шку",
+    "карто'шку",
+    "гита'ру",
+    "во'ду"
+   ],
+   "en": "I see a cat.",
+   "why": "You heard {{ко'шку}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "гита'ра → я люблю' ___.",
+   "a": "гита'ру",
+   "en": "I love the guitar.",
+   "why": "{{гита'ра}} → {{гита'ру}}. The loud syllable stays on та'.",
+   "base": "Stress stays put",
+   "voice": "dmitri"
+  }
+ ]
+}

@@ -94,7 +94,7 @@ async function route(){
   else await showLanding();
   window.scrollTo(0, 0);
 }
-const allRefs = () => P.weeks.flatMap(w => w.lessons);
+const allRefs = () => P.collections.flatMap(c => c.lessons);
 window.addEventListener("hashchange", route);
 $("#home").onclick = e => { e.preventDefault(); location.hash = "#/" + P.id; };
 
@@ -111,8 +111,8 @@ async function showLanding(){
    <div class="card summary"><div><b>${done} of ${refs.length}</b> lessons complete</div><div class="meter"><i style="width:${refs.length ? Math.round(done/refs.length*100) : 0}%"></i></div></div>`;
   if(!refs.length) html += `<div class="card empty">Lessons for this profile are coming soon.</div>`;
   let n = 0;
-  for(const w of P.weeks){
-    html += `<div class="week">${w.label}</div>`;
+  for(const w of P.collections){
+    html += `<div class="collection">${w.title}</div>`;
     for(const ref of w.lessons){
       const L = ls[n++], d = isDone(ref), sc = s.score && s.score[ref];
       html += `<div class="card lcard ${d?"done":""}"><div class="num">${d?"✓":n}</div>

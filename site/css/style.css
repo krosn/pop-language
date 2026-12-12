@@ -54,7 +54,7 @@ input.ans:focus{outline:none;border-color:var(--accent)}
 .lcard.done .num{background:var(--ok);color:#fff}
 .lcard h3{margin:0;font-family:"PT Serif",serif;font-size:1.2rem}
 .status{font-size:.85rem;font-weight:700;color:var(--muted)}.status.done{color:var(--ok)}
-.week{margin:26px 0 -4px;color:var(--muted);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.collection{margin:26px 0 -4px;color:var(--muted);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .lbody{grid-column:2}
 .check{display:inline-flex;gap:6px;align-items:center;color:var(--muted);font-size:.9rem;cursor:pointer;margin-left:auto}
 .summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap}

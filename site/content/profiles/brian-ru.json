@@ -29,9 +29,9 @@
   "Atomic Heart"
  ],
  "intro": "Starter lessons that lean on food, music and Soviet-era curiosity.",
- "weeks": [
+ "collections": [
   {
-   "label": "Starter set",
+   "title": "Starter set",
    "lessons": [
     "ru/mne-nravitsya",
     "ru/net-genitive",

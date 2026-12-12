@@ -26,9 +26,9 @@
   "Chernobyl"
  ],
  "intro": "Starter lessons for chatting with a Swedish friend about candy, fika and culture.",
- "weeks": [
+ "collections": [
   {
-   "label": "Starter set",
+   "title": "Starter set",
    "lessons": [
     "sv/en-ett",
     "sv/present-verbs",

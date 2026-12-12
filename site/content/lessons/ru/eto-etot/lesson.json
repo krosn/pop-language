@@ -1,0 +1,299 @@
+{
+ "id": "eto-etot",
+ "language": "ru",
+ "title": "Э'то or э'тот: this is, this one",
+ "pattern": "Э'то (this is) vs э'тот / э'та / э'то / э'ти (this + noun)",
+ "blurb": "Use э'то to say what something is. Use э'тот, э'та, э'то or э'ти when this sits right in front of a noun.",
+ "tags": [
+  "Castlevania",
+  "King of the Hill",
+  "Taskmaster",
+  "Fallout",
+  "Synthwave"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>Э'то means “this is”</h2>\n<p>To name or identify something, use {{э'то|p}}. It <b>never changes</b>, whatever comes after it.</p>\n<ul class='tight'><li>{{Э'то Дра'кула.|p}} <span class='muted'>This is Dracula.</span></li>\n<li>{{Э'то мой брат.|p}} <span class='muted'>This is my brother.</span></li>\n<li>{{Э'то ко'шки.|p}} <span class='muted'>These are cats.</span></li></ul></div>",
+  "<div class='card'><h2>Э'тот, э'та, э'то, э'ти: this + noun</h2>\n<p>When “this” sits right before a noun and you say something about that noun (<i>this castle is big</i>), it matches the noun, like {{мой / моя' / моё}}.</p>\n<table><tr><th>Noun</th><th>This</th><th>Example</th></tr>\n<tr><td>masculine</td><td>{{э'тот}}</td><td>{{Э'тот за'мок большо'й.|p}}</td></tr>\n<tr><td>feminine</td><td>{{э'та}}</td><td>{{Э'та игра' хоро'шая.|p}}</td></tr>\n<tr><td>neuter</td><td>{{э'то}}</td><td>{{Э'то мо'ре тёплое.|p}}</td></tr>\n<tr><td>plural</td><td>{{э'ти}}</td><td>{{Э'ти пе'сни кру'тые.|p}}</td></tr></table></div>",
+  "<div class='card'><h2>A quick test</h2>\n<p>Try saying “this is” in English. If it works, use {{э'то}}. If you mean “this castle”, “this game”, with something said about it afterward, match the noun.</p>\n<ul class='tight'><li>{{Э'то игра'.|p}} <span class='muted'>This is a game.</span></li>\n<li>{{Э'та игра' хоро'шая.|p}} <span class='muted'>This game is good.</span></li></ul>\n<div class='note'>With a neuter noun the two look the same: {{Э'то мо'ре тёплое}} means “this sea is warm”. The words after the noun tell you which one it is.</div></div>"
+ ],
+ "wordsTitle": "This + noun",
+ "wordsSub": "Tap ▶ to hear the noun, then with this.",
+ "wordCols": [
+  "Word",
+  "This…"
+ ],
+ "words": [
+  [
+   "за'мок",
+   "э'тот за'мок",
+   "castle · Castlevania"
+  ],
+  [
+   "пика'п",
+   "э'тот пика'п",
+   "pickup truck · King of the Hill"
+  ],
+  [
+   "компью'тер",
+   "э'тот компью'тер",
+   "computer · Fallout"
+  ],
+  [
+   "игра'",
+   "э'та игра'",
+   "game"
+  ],
+  [
+   "му'зыка",
+   "э'та му'зыка",
+   "music · Synthwave"
+  ],
+  [
+   "гита'ра",
+   "э'та гита'ра",
+   "guitar"
+  ],
+  [
+   "мо'ре",
+   "э'то мо'ре",
+   "sea · Disney"
+  ],
+  [
+   "зада'ние",
+   "э'то зада'ние",
+   "task · Taskmaster"
+  ],
+  [
+   "молоко'",
+   "э'то молоко'",
+   "milk"
+  ],
+  [
+   "пе'сни",
+   "э'ти пе'сни",
+   "songs · Pop punk"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___ Дра'кула.",
+   "a": "Э'то",
+   "opts": [
+    "Э'то",
+    "Э'тот",
+    "Э'та"
+   ],
+   "en": "This is Dracula.",
+   "why": "You are naming someone, so use {{Э'то}}.",
+   "base": "Who is it?",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___ за'мок большо'й.",
+   "a": "Э'тот",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This castle is big.",
+   "why": "{{за'мок}} is masculine, so {{Э'тот}}.",
+   "base": "this + noun",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "___ игра' хоро'шая.",
+   "a": "Э'та",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This game is good.",
+   "why": "{{игра'}} is feminine, so {{Э'та}}.",
+   "base": "this + noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "___ мо'ре тёплое.",
+   "a": "Э'то",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This sea is warm.",
+   "why": "{{мо'ре}} is neuter, so {{Э'то}}.",
+   "base": "this + noun",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "___ пе'сни кру'тые.",
+   "a": "Э'ти",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "These songs are cool.",
+   "why": "{{пе'сни}} is plural, so {{Э'ти}}.",
+   "base": "this + noun",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "___ мой брат.",
+   "a": "Э'то",
+   "opts": [
+    "Э'то",
+    "Э'тот",
+    "Э'та"
+   ],
+   "en": "This is my brother.",
+   "why": "You are identifying someone, so {{Э'то}} even though {{брат}} is masculine.",
+   "base": "Who is it?",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'та игра' хоро'шая.",
+   "a": "Э'та игра' хоро'шая.",
+   "opts": [
+    "Э'та игра' хоро'шая.",
+    "Э'тот за'мок большо'й.",
+    "Э'то мо'ре тёплое.",
+    "Э'ти пе'сни кру'тые."
+   ],
+   "en": "This game is good.",
+   "why": "You heard {{Э'та игра' хоро'шая.}}",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "☢️ Fallout",
+   "s": "___ компью'тер ста'рый.",
+   "a": "Э'тот",
+   "en": "This computer is old.",
+   "why": "{{компью'тер}} is masculine, so {{Э'тот}}.",
+   "base": "this + noun",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "📺 Taskmaster",
+   "s": "___ зада'ние тру'дное.",
+   "a": "Э'то",
+   "en": "This task is hard.",
+   "why": "{{зада'ние}} is neuter, so {{Э'то}}.",
+   "base": "this + noun",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🛢️ King of the Hill",
+   "s": "___ пика'п но'вый.",
+   "a": "Э'тот",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This pickup is new.",
+   "why": "{{пика'п}} is masculine, so {{Э'тот}}.",
+   "base": "this + noun",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "___ му'зыка кру'тая.",
+   "a": "Э'та",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This music is cool.",
+   "why": "{{му'зыка}} is feminine, so {{Э'та}}.",
+   "base": "this + noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "___ молоко'.",
+   "a": "Э'то",
+   "opts": [
+    "Э'то",
+    "Э'тот",
+    "Э'та"
+   ],
+   "en": "This is milk.",
+   "why": "You are saying what it is, so {{Э'то}}.",
+   "base": "What is it?",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "___ друзья' до'ма.",
+   "a": "Э'ти",
+   "en": "These friends are home.",
+   "why": "{{друзья'}} is plural, so {{Э'ти}}.",
+   "base": "this + noun",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'тот пика'п но'вый.",
+   "a": "Э'тот пика'п но'вый.",
+   "opts": [
+    "Э'тот пика'п но'вый.",
+    "Э'та му'зыка кру'тая.",
+    "Э'то молоко'.",
+    "Э'ти друзья' до'ма."
+   ],
+   "en": "This pickup is new.",
+   "why": "You heard {{Э'тот пика'п но'вый.}}",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "___ молоко' све'жее.",
+   "a": "Э'то",
+   "opts": [
+    "Э'тот",
+    "Э'та",
+    "Э'то",
+    "Э'ти"
+   ],
+   "en": "This milk is fresh.",
+   "why": "{{молоко'}} is neuter, so {{Э'то}}.",
+   "base": "this + noun",
+   "voice": "ruslan"
+  }
+ ]
+}

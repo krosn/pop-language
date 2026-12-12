@@ -61,13 +61,13 @@ Then open http://localhost:8000. (Opening `index.html` directly will not work be
      "useCases": ["Talking with family", "Ordering food", "Watching movies"],
      "interests": ["Studio Ghibli", "Zelda", "Taylor Swift"],
      "intro": "One short sentence shown on the profile card.",
-     "weeks": [
-       { "label": "Starter set", "lessons": ["es/greetings", "es/ordering-tacos"] }
+     "collections": [
+       { "title": "Starter set", "lessons": ["es/greetings", "es/ordering-tacos"] }
      ]
    }
    ```
 
-   Each entry in `lessons` is `<language>/<lesson-folder>`. `weeks` is just a way to group lessons on the page.
+   Each entry in `lessons` is `<language>/<lesson-folder>`. `collections` groups lessons on the page under a title. A collection is not necessarily a week: it can be a weekly batch ("Week of Dec 7") or a themed set ("Stress & endings"). Give every collection a clear title.
 3. Add your id to `site/content/profiles/index.json`. It shows up in the dropdown.
 4. If your language is new, add it to `site/content/languages.json`. Copy an existing entry and set the voices, the `typeHint`, and the Piper model names (see the list of voices at https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models, names look like `vits-piper-sv_SE-nst-medium`).
 5. Write your lessons and generate their audio (see [CONTRIBUTING.md](CONTRIBUTING.md)), or point at lessons that already exist for your language.

@@ -3,7 +3,7 @@
    - Audio clips (content/audio/...): cache first. They are content-addressed (the file name is a hash), so they never change.
    - Fonts: cache first.
    Bump VERSION to drop the old page cache. The audio cache is kept across versions on purpose. */
-const VERSION = "v1";
+const VERSION = "v2";
 const BASE = new URL("./", self.registration.scope).pathname;   // works at the site root or in a sub-folder
 const PAGES = "pop-language-pages-" + VERSION;
 const AUDIO = "pop-language-audio-v1";

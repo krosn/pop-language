@@ -59,6 +59,8 @@ Question kinds in `ex`:
 - `type` type the answer (stress marks, and ё/е are forgiving for Russian).
 - `listen` plays `say`, and the learner picks from `opts` what they heard (`q` is the prompt).
 
+Lessons are grouped on a profile page by **collection**: add the lesson ref to an entry in the profile's `collections` (`{ "title": "...", "lessons": [...] }`). A collection is not always a week. A weekly run names it "Week of <date>", and a themed request gets a themed title such as "Stress, endings and this". Always give the collection a title.
+
 Every question also needs `tag` (the interest label with an emoji), `en` (translation), and `why` (the explanation shown after answering).
 
 The scripts in `scripts/authoring/` show a handy way to write lessons in Python and dump them to JSON, but writing the JSON directly works fine.

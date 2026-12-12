@@ -14,10 +14,10 @@ refs_used = set()
 for pid in ids:
     p = load(f"{ROOT}/profiles/{pid}.json")
     if not p: continue
-    for k in ("id","name","flag","language","dialect","level","useCases","interests","weeks"):
+    for k in ("id","name","flag","language","dialect","level","useCases","interests","collections"):
         if k not in p: bad.append(f"profile {pid}: missing {k}")
     if p.get("language") not in langs: bad.append(f"profile {pid}: language {p.get('language')} not in languages.json")
-    for w in p.get("weeks", []):
+    for w in p.get("collections", []):
         for r in w["lessons"]:
             refs_used.add(r)
             if not os.path.exists(f"{ROOT}/lessons/{r}/lesson.json"): bad.append(f"profile {pid}: lesson {r} not found")
