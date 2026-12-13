@@ -1,0 +1,321 @@
+{
+ "id": "prepositional-where-2",
+ "language": "ru",
+ "title": "Where? Part two: в лесу' и в метро'",
+ "pattern": "Where-form exceptions: -у' words and words that never change",
+ "blurb": "Two exceptions to в/на + -е: в лесу', на мосту', and borrowed words like в метро', в кафе', в кино'.",
+ "tags": [
+  "Castlevania",
+  "Taskmaster",
+  "King of the Hill",
+  "Fallout",
+  "Disney"
+ ],
+ "hintLabel": "Dictionary form",
+ "learn": [
+  "<div class='card'><h2>Exception 1: a loud -у' ending</h2>\n<p>In part one, the where-form ended in <b>-е</b>. A small group of short, common masculine words use a loud <b>-у'</b> instead.</p>\n<p class='big'>{{Бэ'мби в лесу'.|p}}</p>\n<p class='muted'>Bambi is in the forest. The dictionary form is {{лес}}, the where-form is {{лесу'}}, not лесе.</p>\n<ul class='tight'><li>{{лес|p}} → {{в лесу'|p}} <span class='muted'>forest</span></li>\n<li>{{сад|p}} → {{в саду'|p}} <span class='muted'>garden (Peggy Hill's roses)</span></li>\n<li>{{шкаф|p}} → {{в шкафу'|p}} <span class='muted'>cupboard (hiding a Taskmaster prize)</span></li></ul></div>",
+  "<div class='card'><h2>More -у' words to learn as pairs</h2>\n<p>There is no rule for which words do this, so learn them as pairs. These are the ones you will meet most:</p>\n<ul class='tight'><li>{{пол|p}} → {{на полу'|p}} <span class='muted'>floor</span></li>\n<li>{{мост|p}} → {{на мосту'|p}} <span class='muted'>bridge</span></li>\n<li>{{аэропорт|p}} → {{в аэропорту'|p}} <span class='muted'>airport</span></li>\n<li>{{у'гол|p}} → {{в углу'|p}} <span class='muted'>corner</span></li>\n<li>{{год|p}} → {{в э'том году'|p}} <span class='muted'>this year</span></li></ul>\n<div class='note'>The stress sits on the -у', so the word feels like it is shouting its ending. Most other masculine words still use -е: {{в за'мке}}, {{на конце'рте}}, {{в магази'не}}.</div></div>",
+  "<div class='card'><h2>Exception 2: words that never change</h2>\n<p>Some borrowed words end in a vowel and <b>never change</b>. The where-form is just в or на plus the same word.</p>\n<table><tr><th>Word</th><th>Where-form</th></tr>\n<tr><td>{{метро'|p}}</td><td>{{в метро'|p}}</td></tr>\n<tr><td>{{кафе'|p}}</td><td>{{в кафе'|p}}</td></tr>\n<tr><td>{{кино'|p}}</td><td>{{в кино'|p}}</td></tr>\n<tr><td>{{такси'|p}}</td><td>{{в такси'|p}}</td></tr>\n<tr><td>{{казино'|p}}</td><td>{{в казино'|p}}</td></tr></table>\n<div class='note'>Do not add -е to these. Not кафее, not метре. Their ending stays the same in every case, forever.</div></div>",
+  "<div class='card'><h2>Which one do I use?</h2>\n<ol class='tight'><li>Does the word end in -о, -е or -и and come from another language (метро', кафе', такси')? Then <b>it never changes</b>.</li>\n<li>Is it one of the short -у' words (лес, сад, шкаф, пол, мост, аэропорт, у'гол, год)? Then <b>-у'</b>.</li>\n<li>Anything else? Then the part one rule, <b>-е</b>.</li></ol>\n<p class='muted'>Questions in this lesson mix all three, so keep checking the list.</p></div>"
+ ],
+ "wordsTitle": "Hear the exceptions",
+ "wordsSub": "Tap ▶ next to a word to hear it, then the phrase.",
+ "wordCols": [
+  "Word",
+  "In / at"
+ ],
+ "words": [
+  [
+   "лес",
+   "в лесу'",
+   "forest · Disney"
+  ],
+  [
+   "сад",
+   "в саду'",
+   "garden · King of the Hill"
+  ],
+  [
+   "шкаф",
+   "в шкафу'",
+   "cupboard · Taskmaster"
+  ],
+  [
+   "пол",
+   "на полу'",
+   "floor"
+  ],
+  [
+   "мост",
+   "на мосту'",
+   "bridge · Castlevania"
+  ],
+  [
+   "аэропорт",
+   "в аэропорту'",
+   "airport · relatives"
+  ],
+  [
+   "метро'",
+   "в метро'",
+   "metro · never changes"
+  ],
+  [
+   "кафе'",
+   "в кафе'",
+   "café · never changes"
+  ],
+  [
+   "кино'",
+   "в кино'",
+   "cinema · never changes"
+  ],
+  [
+   "такси'",
+   "в такси'",
+   "taxi · never changes"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Ри'хтер на ___.",
+   "a": "мосту'",
+   "opts": [
+    "мосту'",
+    "мосте'",
+    "моста'",
+    "мост"
+   ],
+   "en": "Richter is on the bridge.",
+   "why": "{{мост}} is one of the loud -у' words: {{на мосту'}}.",
+   "base": "Dictionary form: мост",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Мари'я в ___.",
+   "a": "за'мке",
+   "opts": [
+    "за'мке",
+    "замку'",
+    "за'мок",
+    "за'мка"
+   ],
+   "en": "Maria is in the castle.",
+   "why": "{{за'мок}} is a regular word, so it takes -е: {{в за'мке}}. Only the short -у' words are different.",
+   "base": "Dictionary form: за'мок",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Пе'гги в ___.",
+   "a": "саду'",
+   "opts": [
+    "саду'",
+    "саде'",
+    "сада'",
+    "сад"
+   ],
+   "en": "Peggy is in the garden.",
+   "why": "{{сад}} is a loud -у' word: {{в саду'}}.",
+   "base": "Dictionary form: сад",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎭 Taskmaster",
+   "s": "Приз в ___.",
+   "a": "шкафу'",
+   "opts": [
+    "шкафе'",
+    "шкафу'",
+    "шкафа'",
+    "шкаф"
+   ],
+   "en": "The prize is in the cupboard.",
+   "why": "{{шкаф}} takes loud -у': {{в шкафу'}}.",
+   "base": "Dictionary form: шкаф",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Moscow",
+   "q": "Listen. Where are they?",
+   "say": "Мы в метро'.",
+   "a": "Мы в метро'.",
+   "opts": [
+    "Мы в метро'.",
+    "Мы в кино'.",
+    "Мы в кафе'.",
+    "Мы в такси'."
+   ],
+   "en": "We are in the metro.",
+   "why": "You heard {{Мы в метро'.}} The word {{метро'}} never changes.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎭 Taskmaster",
+   "s": "Уча'стник шо'у на ___.",
+   "a": "полу'",
+   "opts": [
+    "полу'",
+    "поле'",
+    "пола'",
+    "пол"
+   ],
+   "en": "The contestant is on the floor.",
+   "why": "{{пол}} is a loud -у' word: {{на полу'}}.",
+   "base": "Dictionary form: пол",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚇 Moscow",
+   "s": "Мы в ___.",
+   "a": "метро'",
+   "opts": [
+    "метре'",
+    "метро'",
+    "метру'"
+   ],
+   "en": "We are in the metro.",
+   "why": "{{метро'}} is borrowed and never changes: {{в метро'}}.",
+   "base": "Dictionary form: метро'",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "Са'мус на ___.",
+   "a": "пла'нете",
+   "opts": [
+    "пла'нете",
+    "планету'",
+    "пла'нет",
+    "пла'неты"
+   ],
+   "en": "Samus is on the planet.",
+   "why": "{{пла'нета}} is a regular -а word, so it takes -е: {{на пла'нете}}.",
+   "base": "Dictionary form: пла'нета",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Курье'р в ___.",
+   "a": "казино'",
+   "opts": [
+    "казине'",
+    "казино'",
+    "казину'"
+   ],
+   "en": "The Courier is in the casino.",
+   "why": "{{казино'}} ends in -о and never changes: {{в казино'}}.",
+   "base": "Dictionary form: казино'",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Мы в ___ по'сле конце'рта.",
+   "a": "кафе'",
+   "opts": [
+    "кафе'",
+    "кафи'",
+    "кафее'"
+   ],
+   "en": "We are in a café after the concert.",
+   "why": "{{кафе'}} never changes. Even though a quiet -е sounds like и, you still write {{в кафе'}}.",
+   "base": "Dictionary form: кафе'",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🐾 Disney",
+   "s": "Бэ'мби в ___.",
+   "a": "лесу'",
+   "opts": [
+    "лесу'",
+    "лесе'",
+    "леса'",
+    "лес"
+   ],
+   "en": "Bambi is in the forest.",
+   "why": "{{лес}} is a loud -у' word: {{в лесу'}}.",
+   "base": "Dictionary form: лес",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "Мы в ___ и слу'шаем синтве'йв.",
+   "a": "такси'",
+   "en": "We are in a taxi and listening to synthwave.",
+   "why": "{{такси'}} never changes: {{в такси'}}.",
+   "base": "Dictionary form: такси'",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Ба'бушка в ___.",
+   "a": "аэропорту'",
+   "en": "Grandma is at the airport.",
+   "why": "{{аэропо'рт}} takes loud -у': {{в аэропорту'}}.",
+   "base": "Dictionary form: аэропорт",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Мы на ___.",
+   "a": "корабле'",
+   "opts": [
+    "корабле'",
+    "кора'бле",
+    "кора'блю",
+    "корабли'"
+   ],
+   "en": "We are on the ship.",
+   "why": "{{кора'бль}} ends in -ь, so it takes -е and the stress moves: {{на корабле'}}.",
+   "base": "Dictionary form: кора'бль",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🐾 Disney",
+   "s": "Мы в ___ на мультфи'льме.",
+   "a": "кино'",
+   "opts": [
+    "кине'",
+    "кино'",
+    "кину'"
+   ],
+   "en": "We are at the movies, at a cartoon.",
+   "why": "{{кино'}} is borrowed and never changes: {{в кино'}}.",
+   "base": "Dictionary form: кино'",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Мы на ___.",
+   "a": "конце'рте",
+   "opts": [
+    "конце'рте",
+    "концерту'",
+    "конце'рт",
+    "конце'рта"
+   ],
+   "en": "We are at the concert.",
+   "why": "{{конце'рт}} is a regular word, so it takes -е: {{на конце'рте}}.",
+   "base": "Dictionary form: конце'рт",
+   "voice": "dmitri"
+  }
+ ]
+}
