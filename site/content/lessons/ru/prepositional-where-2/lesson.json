@@ -94,6 +94,22 @@
    "voice": "ruslan"
   },
   {
+   "k": "listen",
+   "tag": "👂 Moscow",
+   "q": "Listen. Where are they?",
+   "say": "Мы в метро'.",
+   "a": "Мы в метро'.",
+   "opts": [
+    "Мы в метро'.",
+    "Мы в кино'.",
+    "Мы в кафе'.",
+    "Мы в такси'."
+   ],
+   "en": "We are in the metro.",
+   "why": "You heard {{Мы в метро'.}} The word {{метро'}} never changes.",
+   "voice": "ruslan"
+  },
+  {
    "k": "pick",
    "tag": "🧛 Castlevania",
    "s": "Мари'я в ___.",
@@ -124,54 +140,6 @@
    "why": "{{сад}} is a loud -у' word: {{в саду'}}.",
    "base": "Dictionary form: сад",
    "voice": "denis"
-  },
-  {
-   "k": "pick",
-   "tag": "🎭 Taskmaster",
-   "s": "Приз в ___.",
-   "a": "шкафу'",
-   "opts": [
-    "шкафе'",
-    "шкафу'",
-    "шкафа'",
-    "шкаф"
-   ],
-   "en": "The prize is in the cupboard.",
-   "why": "{{шкаф}} takes loud -у': {{в шкафу'}}.",
-   "base": "Dictionary form: шкаф",
-   "voice": "dmitri"
-  },
-  {
-   "k": "listen",
-   "tag": "👂 Moscow",
-   "q": "Listen. Where are they?",
-   "say": "Мы в метро'.",
-   "a": "Мы в метро'.",
-   "opts": [
-    "Мы в метро'.",
-    "Мы в кино'.",
-    "Мы в кафе'.",
-    "Мы в такси'."
-   ],
-   "en": "We are in the metro.",
-   "why": "You heard {{Мы в метро'.}} The word {{метро'}} never changes.",
-   "voice": "ruslan"
-  },
-  {
-   "k": "pick",
-   "tag": "🎭 Taskmaster",
-   "s": "Уча'стник шо'у на ___.",
-   "a": "полу'",
-   "opts": [
-    "полу'",
-    "поле'",
-    "пола'",
-    "пол"
-   ],
-   "en": "The contestant is on the floor.",
-   "why": "{{пол}} is a loud -у' word: {{на полу'}}.",
-   "base": "Dictionary form: пол",
-   "voice": "irina"
   },
   {
    "k": "pick",
@@ -206,6 +174,22 @@
   },
   {
    "k": "pick",
+   "tag": "🎭 Taskmaster",
+   "s": "Приз в ___.",
+   "a": "шкафу'",
+   "opts": [
+    "шкафе'",
+    "шкафу'",
+    "шкафа'",
+    "шкаф"
+   ],
+   "en": "The prize is in the cupboard.",
+   "why": "{{шкаф}} takes loud -у': {{в шкафу'}}.",
+   "base": "Dictionary form: шкаф",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
    "tag": "☢️ Fallout",
    "s": "Курье'р в ___.",
    "a": "казино'",
@@ -218,6 +202,38 @@
    "why": "{{казино'}} ends in -о and never changes: {{в казино'}}.",
    "base": "Dictionary form: казино'",
    "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎭 Taskmaster",
+   "s": "Уча'стник шо'у на ___.",
+   "a": "полу'",
+   "opts": [
+    "полу'",
+    "поле'",
+    "пола'",
+    "пол"
+   ],
+   "en": "The contestant is on the floor.",
+   "why": "{{пол}} is a loud -у' word: {{на полу'}}.",
+   "base": "Dictionary form: пол",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Мы на ___.",
+   "a": "корабле'",
+   "opts": [
+    "корабле'",
+    "кора'бле",
+    "кора'блю",
+    "корабли'"
+   ],
+   "en": "We are on the ship.",
+   "why": "{{кора'бль}} ends in -ь, so it takes -е and the stress moves: {{на корабле'}}.",
+   "base": "Dictionary form: кора'бль",
+   "voice": "irina"
   },
   {
    "k": "pick",
@@ -251,6 +267,22 @@
    "voice": "denis"
   },
   {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Мы на ___.",
+   "a": "конце'рте",
+   "opts": [
+    "конце'рте",
+    "концерту'",
+    "конце'рт",
+    "конце'рта"
+   ],
+   "en": "We are at the concert.",
+   "why": "{{конце'рт}} is a regular word, so it takes -е: {{на конце'рте}}.",
+   "base": "Dictionary form: конце'рт",
+   "voice": "dmitri"
+  },
+  {
    "k": "type",
    "tag": "🌃 Synthwave",
    "s": "Мы в ___ и слу'шаем синтве'йв.",
@@ -272,22 +304,6 @@
   },
   {
    "k": "pick",
-   "tag": "🚀 Outer Worlds",
-   "s": "Мы на ___.",
-   "a": "корабле'",
-   "opts": [
-    "корабле'",
-    "кора'бле",
-    "кора'блю",
-    "корабли'"
-   ],
-   "en": "We are on the ship.",
-   "why": "{{кора'бль}} ends in -ь, so it takes -е and the stress moves: {{на корабле'}}.",
-   "base": "Dictionary form: кора'бль",
-   "voice": "irina"
-  },
-  {
-   "k": "pick",
    "tag": "🐾 Disney",
    "s": "Мы в ___ на мультфи'льме.",
    "a": "кино'",
@@ -300,22 +316,6 @@
    "why": "{{кино'}} is borrowed and never changes: {{в кино'}}.",
    "base": "Dictionary form: кино'",
    "voice": "denis"
-  },
-  {
-   "k": "pick",
-   "tag": "🎸 Pop punk",
-   "s": "Мы на ___.",
-   "a": "конце'рте",
-   "opts": [
-    "конце'рте",
-    "концерту'",
-    "конце'рт",
-    "конце'рта"
-   ],
-   "en": "We are at the concert.",
-   "why": "{{конце'рт}} is a regular word, so it takes -е: {{на конце'рте}}.",
-   "base": "Dictionary form: конце'рт",
-   "voice": "dmitri"
   }
  ]
 }

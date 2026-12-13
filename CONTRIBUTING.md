@@ -61,6 +61,8 @@ Question kinds in `ex`:
 
 Lessons are grouped on a profile page by **collection**: add the lesson ref to an entry in the profile's `collections` (`{ "title": "...", "lessons": [...] }`). A collection is not always a week. A weekly run names it "Week of <date>", and a themed request gets a themed title such as "Stress, endings and this". Always give the collection a title.
 
+**Mix up the question order.** If a lesson teaches several scenarios (for example a case that ends in -ы in one situation and -и in another, or a regular ending plus exceptions), do not group questions with the same scenario back to back. Interleave them so the learner cannot guess from the last answer and has to tell the situations apart. Aim for no two neighbouring questions with the same scenario, and never more than two in a row.
+
 Every question also needs `tag` (the interest label with an emoji), `en` (translation), and `why` (the explanation shown after answering).
 
 The scripts in `scripts/authoring/` show a handy way to write lessons in Python and dump them to JSON, but writing the JSON directly works fine.

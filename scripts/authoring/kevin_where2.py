@@ -2,6 +2,11 @@
 """Kevin's "Where? Part two" lesson. Run: python3 scripts/authoring/kevin_where2.py, then scripts/build_audio.py ru/prepositional-where-2."""
 from common import *
 
+def interleave(qs, order):
+    """Reorder questions so the same scenario (-у', unchanging, -е) never runs back to back."""
+    assert sorted(order) == list(range(len(qs)))
+    return [qs[i] for i in order]
+
 write("ru", "prepositional-where-2",
  title="Where? Part two: в лесу' и в метро'", pattern="Where-form exceptions: -у' words and words that never change",
  blurb="Two exceptions to в/на + -е: в лесу', на мосту', and borrowed words like в метро', в кафе', в кино'.",
@@ -36,7 +41,7 @@ write("ru", "prepositional-where-2",
  words=[["лес","в лесу'","forest · Disney"],["сад","в саду'","garden · King of the Hill"],["шкаф","в шкафу'","cupboard · Taskmaster"],
   ["пол","на полу'","floor"],["мост","на мосту'","bridge · Castlevania"],["аэропорт","в аэропорту'","airport · relatives"],
   ["метро'","в метро'","metro · never changes"],["кафе'","в кафе'","café · never changes"],["кино'","в кино'","cinema · never changes"],["такси'","в такси'","taxi · never changes"]],
- ex=[
+ ex=interleave([
  pick("🧛 Castlevania","Ри'хтер на ___.","мосту'",["мосту'","мосте'","моста'","мост"],"Richter is on the bridge.","{{мост}} is one of the loud -у' words: {{на мосту'}}.","Dictionary form: мост"),
  pick("🧛 Castlevania","Мари'я в ___.","за'мке",["за'мке","замку'","за'мок","за'мка"],"Maria is in the castle.","{{за'мок}} is a regular word, so it takes -е: {{в за'мке}}. Only the short -у' words are different.","Dictionary form: за'мок"),
  pick("📺 King of the Hill","Пе'гги в ___.","саду'",["саду'","саде'","сада'","сад"],"Peggy is in the garden.","{{сад}} is a loud -у' word: {{в саду'}}.","Dictionary form: сад"),
@@ -53,4 +58,4 @@ write("ru", "prepositional-where-2",
  pick("🚀 Outer Worlds","Мы на ___.","корабле'",["корабле'","кора'бле","кора'блю","корабли'"],"We are on the ship.","{{кора'бль}} ends in -ь, so it takes -е and the stress moves: {{на корабле'}}.","Dictionary form: кора'бль"),
  pick("🐾 Disney","Мы в ___ на мультфи'льме.","кино'",["кине'","кино'","кину'"],"We are at the movies, at a cartoon.","{{кино'}} is borrowed and never changes: {{в кино'}}.","Dictionary form: кино'"),
  pick("🎸 Pop punk","Мы на ___.","конце'рте",["конце'рте","концерту'","конце'рт","конце'рта"],"We are at the concert.","{{конце'рт}} is a regular word, so it takes -е: {{на конце'рте}}.","Dictionary form: конце'рт"),
- ])
+ ], [0,4,1,2,6,7,3,8,5,13,9,10,15,11,12,14]))
