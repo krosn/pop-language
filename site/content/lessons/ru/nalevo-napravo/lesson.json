@@ -1,0 +1,293 @@
+{
+ "id": "nalevo-napravo",
+ "language": "ru",
+ "title": "Нале'во, напра'во, пря'мо: directions",
+ "pattern": "Иди' нале'во / напра'во / пря'мо",
+ "blurb": "Left, right, straight, back. Tell Samus where to go and find your way to the nearest Pyaterochka.",
+ "tags": [
+  "Metroid",
+  "Castlevania",
+  "Fallout",
+  "Moscow",
+  "Groceries"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>Three ways to go</h2>\n<p>Directions are single words with no endings to worry about. Put {{Иди'}} (go) in front.</p>\n<ul class='tight'><li>{{Иди' нале'во.|p}} <span class='muted'>Go left.</span></li>\n<li>{{Иди' напра'во.|p}} <span class='muted'>Go right.</span></li>\n<li>{{Иди' пря'мо.|p}} <span class='muted'>Go straight.</span></li></ul></div>",
+  "<div class='card'><h2>Ты or вы</h2>\n<p>With a friend, use {{Иди'}}. With an adult you do not know well, or with more than one person, use {{Иди'те}}.</p>\n<ul class='tight'><li>{{Иди' нале'во, Са'мус!|p}} <span class='muted'>to a friend</span></li>\n<li>{{Иди'те нале'во.|p}} <span class='muted'>polite, or to a group</span></li></ul>\n<div class='note'>You will hear {{Иди'те пря'мо}} when you ask a stranger in Moscow for help.</div></div>",
+  "<div class='card'><h2>Near, far, back, up, down</h2>\n<ul class='tight'><li>{{Магази'н бли'зко.|p}} <span class='muted'>The store is close.</span></li>\n<li>{{Метро' далеко'.|p}} <span class='muted'>The metro is far.</span></li>\n<li>{{Иди' наза'д.|p}} <span class='muted'>Go back.</span></li>\n<li>{{Иди' вверх.|p}} · {{Иди' вниз.|p}} <span class='muted'>Go up, go down.</span></li></ul></div>"
+ ],
+ "wordsTitle": "Direction words",
+ "wordsSub": "Tap ▶ to hear each word and a short sentence.",
+ "wordCols": [
+  "Word",
+  "Example"
+ ],
+ "words": [
+  [
+   "нале'во",
+   "Иди' нале'во.",
+   "left · Metroid"
+  ],
+  [
+   "напра'во",
+   "Иди' напра'во.",
+   "right"
+  ],
+  [
+   "пря'мо",
+   "Иди' пря'мо.",
+   "straight"
+  ],
+  [
+   "наза'д",
+   "Иди' наза'д.",
+   "back"
+  ],
+  [
+   "вверх",
+   "Иди' вверх.",
+   "up · Castlevania"
+  ],
+  [
+   "вниз",
+   "Иди' вниз.",
+   "down"
+  ],
+  [
+   "бли'зко",
+   "Магази'н бли'зко.",
+   "close"
+  ],
+  [
+   "далеко'",
+   "Метро' далеко'.",
+   "far"
+  ],
+  [
+   "здесь",
+   "Я здесь.",
+   "here"
+  ],
+  [
+   "там",
+   "Убе'жище там.",
+   "there · Fallout"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "Са'мус, иди' ___!",
+   "a": "нале'во",
+   "opts": [
+    "нале'во",
+    "напра'во",
+    "пря'мо"
+   ],
+   "en": "Samus, go left!",
+   "why": "{{нале'во}} means to the left.",
+   "base": "Samus, go LEFT",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Иди' ___, и ты в за'мке.",
+   "a": "пря'мо",
+   "opts": [
+    "нале'во",
+    "напра'во",
+    "пря'мо"
+   ],
+   "en": "Go straight and you are in the castle.",
+   "why": "{{пря'мо}} means straight ahead.",
+   "base": "Go STRAIGHT and you are in the castle",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🪐 Metroid",
+   "s": "Иди' ___: там ко'мната сохране'ния.",
+   "a": "напра'во",
+   "opts": [
+    "нале'во",
+    "напра'во",
+    "пря'мо"
+   ],
+   "en": "Go right: the save room is there.",
+   "why": "{{напра'во}} means to the right.",
+   "base": "Go RIGHT: the save room is there",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where do I go?",
+   "say": "Иди' нале'во.",
+   "a": "Иди' нале'во.",
+   "opts": [
+    "Иди' нале'во.",
+    "Иди' напра'во.",
+    "Иди' пря'мо.",
+    "Иди' наза'д."
+   ],
+   "en": "Go left.",
+   "why": "You heard {{нале'во}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Убе'жище ___.",
+   "a": "далеко'",
+   "opts": [
+    "далеко'",
+    "бли'зко",
+    "здесь"
+   ],
+   "en": "The vault is far.",
+   "why": "{{далеко'}} means far.",
+   "base": "The vault is FAR",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Бельмо'нт, ___!",
+   "a": "наза'д",
+   "opts": [
+    "наза'д",
+    "пря'мо",
+    "там"
+   ],
+   "en": "Belmont, back!",
+   "why": "{{наза'д}} means back.",
+   "base": "Belmont, BACK!",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🪐 Metroid",
+   "s": "RIGHT: Иди' ___!",
+   "a": "напра'во",
+   "en": "Go right!",
+   "why": "{{напра'во}} means to the right.",
+   "base": "Type the direction",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥔 Groceries",
+   "s": "«Пятёрочка» о'чень ___.",
+   "a": "бли'зко",
+   "opts": [
+    "бли'зко",
+    "далеко'",
+    "нале'во"
+   ],
+   "en": "The Pyaterochka is very close.",
+   "why": "{{бли'зко}} means close.",
+   "base": "The Pyaterochka is very CLOSE",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where do I go?",
+   "say": "Иди' пря'мо.",
+   "a": "Иди' пря'мо.",
+   "opts": [
+    "Иди' пря'мо.",
+    "Иди' нале'во.",
+    "Иди' напра'во.",
+    "Иди' наза'д."
+   ],
+   "en": "Go straight.",
+   "why": "You heard {{пря'мо}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Капита'н, иди' ___!",
+   "a": "нале'во",
+   "opts": [
+    "нале'во",
+    "напра'во",
+    "пря'мо"
+   ],
+   "en": "Captain, go left!",
+   "why": "{{нале'во}} means to the left.",
+   "base": "Captain, go LEFT",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "STRAIGHT: Иди' ___!",
+   "a": "пря'мо",
+   "en": "Go straight!",
+   "why": "{{пря'мо}} means straight ahead.",
+   "base": "Type the direction",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🚇 Moscow",
+   "s": "FAR: Метро' ___.",
+   "a": "далеко'",
+   "en": "The metro is far.",
+   "why": "{{далеко'}} means far.",
+   "base": "Type the direction",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Иди' ___: там убе'жище.",
+   "a": "напра'во",
+   "opts": [
+    "нале'во",
+    "напра'во",
+    "пря'мо"
+   ],
+   "en": "Go right: the vault is there.",
+   "why": "{{напра'во}} means to the right.",
+   "base": "Go RIGHT: the vault is there",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Иди' ___!",
+   "a": "вверх",
+   "opts": [
+    "вверх",
+    "вниз",
+    "наза'д"
+   ],
+   "en": "Go up!",
+   "why": "{{вверх}} means up.",
+   "base": "Go UP",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Where is the store?",
+   "say": "Магази'н бли'зко.",
+   "a": "Магази'н бли'зко.",
+   "opts": [
+    "Магази'н бли'зко.",
+    "Магази'н далеко'.",
+    "Магази'н там.",
+    "Магази'н здесь."
+   ],
+   "en": "The store is close.",
+   "why": "You heard {{бли'зко}}.",
+   "voice": "denis"
+  }
+ ]
+}

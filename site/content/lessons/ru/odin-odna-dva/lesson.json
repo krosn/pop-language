@@ -1,0 +1,284 @@
+{
+ "id": "odin-odna-dva",
+ "language": "ru",
+ "title": "Оди'н, одна', одно': one and two",
+ "pattern": "Оди'н / одна' / одно' and два / две",
+ "blurb": "Count one and two with Hank Hill's pickup, a Nuka-Cola bottle and a Castlevania castle.",
+ "tags": [
+  "King of the Hill",
+  "Fallout",
+  "Castlevania",
+  "Pop punk",
+  "Disney"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>One has three forms</h2>\n<p>Numbers care about gender, just like {{мой / моя' / моё}}. The word for <b>one</b> matches the noun.</p>\n<table><tr><th>Noun</th><th>One</th><th>Example</th></tr>\n<tr><td>masculine</td><td>{{оди'н}}</td><td>{{оди'н пика'п|p}}</td></tr>\n<tr><td>feminine</td><td>{{одна'}}</td><td>{{одна' гита'ра|p}}</td></tr>\n<tr><td>neuter</td><td>{{одно'}}</td><td>{{одно' мо'ре|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Two has only two forms</h2>\n<p><b>Two</b> splits only two ways: {{два}} for masculine and neuter, {{две}} for feminine.</p>\n<ul class='tight'><li>{{два за'мка|p}} <span class='muted'>two castles (masculine)</span></li>\n<li>{{два мо'ря|p}} <span class='muted'>two seas (neuter)</span></li>\n<li>{{две гита'ры|p}} <span class='muted'>two guitars (feminine)</span></li></ul></div>",
+  "<div class='card'><h2>The noun changes after two</h2>\n<p>Notice that {{за'мок}} became {{за'мка}}, and {{гита'ра}} became {{гита'ры}}. After 2, 3 and 4 the noun looks like it does after {{нет}}. You do not need to build these yet. Just copy what you see in the examples.</p>\n<div class='note'>Today the only job is picking the right word for one or two. Ask yourself: is the noun masculine, feminine or neuter?</div></div>"
+ ],
+ "wordsTitle": "One and two",
+ "wordsSub": "Tap ▶ to hear both. Compare the number words in each row.",
+ "wordCols": [
+  "One",
+  "Two"
+ ],
+ "words": [
+  [
+   "оди'н за'мок",
+   "два за'мка",
+   "castle · Castlevania"
+  ],
+  [
+   "оди'н пика'п",
+   "два пика'па",
+   "pickup · King of the Hill"
+  ],
+  [
+   "оди'н альбо'м",
+   "два альбо'ма",
+   "album · Pop punk"
+  ],
+  [
+   "одна' игра'",
+   "две игры'",
+   "game"
+  ],
+  [
+   "одна' пе'сня",
+   "две пе'сни",
+   "song · Synthwave"
+  ],
+  [
+   "одна' гита'ра",
+   "две гита'ры",
+   "guitar · Paramore"
+  ],
+  [
+   "одна' буты'лка",
+   "две буты'лки",
+   "bottle · Fallout"
+  ],
+  [
+   "одна' ко'шка",
+   "две ко'шки",
+   "cat · Disney"
+  ],
+  [
+   "одно' мо'ре",
+   "два мо'ря",
+   "sea · Disney"
+  ],
+  [
+   "одно' яйцо'",
+   "два яйца'",
+   "egg · Groceries"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "У Хэ'нка ___ пика'п.",
+   "a": "оди'н",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "Hank has one pickup.",
+   "why": "{{пика'п}} is masculine, so {{оди'н}}.",
+   "base": "Pick the form of one",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "На столе' ___ буты'лка «Ну'ка-Ко'ла».",
+   "a": "одна'",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "There is one bottle of Nuka-Cola on the table.",
+   "why": "{{буты'лка}} is feminine, so {{одна'}}.",
+   "base": "Pick the form of one",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥚 Groceries",
+   "s": "На ку'хне ___ яйцо'.",
+   "a": "одно'",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "There is one egg in the kitchen.",
+   "why": "{{яйцо'}} is neuter, so {{одно'}}.",
+   "base": "Pick the form of one",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "На ка'рте ___ за'мка.",
+   "a": "два",
+   "opts": [
+    "два",
+    "две"
+   ],
+   "en": "There are two castles on the map.",
+   "why": "{{за'мок}} is masculine, so {{два}}. The noun becomes {{за'мка}} after two.",
+   "base": "Pick the form of two",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "У Па'трика ___ гита'ры.",
+   "a": "две",
+   "opts": [
+    "два",
+    "две"
+   ],
+   "en": "Patrick has two guitars.",
+   "why": "{{гита'ра}} is feminine, so {{две}}: {{две гита'ры}}.",
+   "base": "Pick the form of two",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "У меня' одна' гита'ра.",
+   "a": "У меня' одна' гита'ра.",
+   "opts": [
+    "У меня' одна' гита'ра.",
+    "У меня' оди'н пика'п.",
+    "У меня' одно' яйцо'.",
+    "У меня' две гита'ры."
+   ],
+   "en": "I have one guitar.",
+   "why": "You heard {{одна'}} with {{гита'ра}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "У меня' ___ альбо'м.",
+   "a": "оди'н",
+   "en": "I have one album.",
+   "why": "{{альбо'м}} is masculine, so {{оди'н}}.",
+   "base": "Type the form of one",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "На ка'рте ___ мо'ре.",
+   "a": "одно'",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "There is one sea on the map.",
+   "why": "{{мо'ре}} is neuter, so {{одно'}}.",
+   "base": "Pick the form of one",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "На ди'ске ___ пе'сни.",
+   "a": "две",
+   "opts": [
+    "два",
+    "две"
+   ],
+   "en": "There are two songs on the disc.",
+   "why": "{{пе'сня}} is feminine, so {{две}}: {{две пе'сни}}.",
+   "base": "Pick the form of two",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "📺 King of the Hill",
+   "s": "У Хэ'нка ___ пика'па.",
+   "a": "два",
+   "en": "Hank has two pickups.",
+   "why": "{{пика'п}} is masculine, so {{два}}: {{два пика'па}}.",
+   "base": "Type the form of two",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "У Мари' ___ ко'шка.",
+   "a": "одна'",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "Marie has one cat.",
+   "why": "{{ко'шка}} is feminine, so {{одна'}}.",
+   "base": "Pick the form of one",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "В игре' ___ за'мок.",
+   "a": "оди'н",
+   "opts": [
+    "оди'н",
+    "одна'",
+    "одно'"
+   ],
+   "en": "There is one castle in the game.",
+   "why": "{{за'мок}} is masculine, so {{оди'н}}.",
+   "base": "Pick the form of one",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "У меня' две пе'сни.",
+   "a": "У меня' две пе'сни.",
+   "opts": [
+    "У меня' две пе'сни.",
+    "У меня' два за'мка.",
+    "У меня' одна' пе'сня.",
+    "У меня' одно' мо'ре."
+   ],
+   "en": "I have two songs.",
+   "why": "You heard {{две}} with {{пе'сни}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "У меня' ___ но'вая игра'.",
+   "a": "одна'",
+   "en": "I have one new game.",
+   "why": "{{игра'}} is feminine, so {{одна'}}.",
+   "base": "Type the form of one",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🥚 Groceries",
+   "s": "В холоди'льнике ___ яйцо'.",
+   "a": "одно'",
+   "en": "There is one egg in the fridge.",
+   "why": "{{яйцо'}} is neuter, so {{одно'}}.",
+   "base": "Type the form of one",
+   "voice": "dmitri"
+  }
+ ]
+}

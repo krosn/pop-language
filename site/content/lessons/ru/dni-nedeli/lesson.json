@@ -1,0 +1,287 @@
+{
+ "id": "dni-nedeli",
+ "language": "ru",
+ "title": "В пя'тницу: on a day",
+ "pattern": "в + day of the week (в пя'тницу, во вто'рник)",
+ "blurb": "Say what you do on Friday, Saturday and the rest. Concerts, game releases and movie nights included.",
+ "tags": [
+  "Taskmaster",
+  "Pop punk",
+  "Synthwave",
+  "Expedition 33",
+  "Family"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>The seven days</h2>\n<p>Days are not capitalized in Russian. Learn the loud syllable of each one.</p>\n<ul class='tight'><li>{{понеде'льник|p}} · {{вто'рник|p}} · {{среда'|p}} · {{четве'рг|p}}</li>\n<li>{{пя'тница|p}} · {{суббо'та|p}} · {{воскресе'нье|p}}</li></ul></div>",
+  "<div class='card'><h2>On a day: в + day</h2>\n<p>To say <b>on</b> a day, put {{в}} before it. Masculine days and {{воскресе'нье}} do not change at all.</p>\n<ul class='tight'><li>{{в понеде'льник|p}} <span class='muted'>on Monday</span></li>\n<li>{{в четве'рг|p}} <span class='muted'>on Thursday</span></li>\n<li>{{в воскресе'нье|p}} <span class='muted'>on Sunday</span></li>\n<li>{{во вто'рник|p}} <span class='muted'>on Tuesday, with {{во}} because {{в вт}} is hard to say</span></li></ul></div>",
+  "<div class='card'><h2>Feminine days: -а becomes -у</h2>\n<p>You already know this from {{Я люблю' му'зыку}}: feminine {{-а}} becomes {{-у}}.</p>\n<ul class='tight'><li>{{в пя'тницу|p}} <span class='muted'>on Friday</span></li>\n<li>{{в суббо'ту|p}} <span class='muted'>on Saturday</span></li>\n<li>{{в сре'ду|p}} <span class='muted'>on Wednesday</span></li></ul>\n<div class='note'>Watch {{среда'}}: the loud syllable jumps to the front, {{в сре'ду}}, like {{вода'}} and {{во'ду}}.</div></div>"
+ ],
+ "wordsTitle": "Days and on a day",
+ "wordsSub": "Tap ▶ to hear the day, then the way to say on that day.",
+ "wordCols": [
+  "Day",
+  "On that day"
+ ],
+ "words": [
+  [
+   "понеде'льник",
+   "в понеде'льник",
+   "Monday"
+  ],
+  [
+   "вто'рник",
+   "во вто'рник",
+   "Tuesday"
+  ],
+  [
+   "среда'",
+   "в сре'ду",
+   "Wednesday · jumps"
+  ],
+  [
+   "четве'рг",
+   "в четве'рг",
+   "Thursday"
+  ],
+  [
+   "пя'тница",
+   "в пя'тницу",
+   "Friday"
+  ],
+  [
+   "суббо'та",
+   "в суббо'ту",
+   "Saturday"
+  ],
+  [
+   "воскресе'нье",
+   "в воскресе'нье",
+   "Sunday"
+  ],
+  [
+   "сего'дня",
+   "сего'дня",
+   "today · no в"
+  ],
+  [
+   "за'втра",
+   "за'втра",
+   "tomorrow · no в"
+  ],
+  [
+   "вчера'",
+   "вчера'",
+   "yesterday · no в"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Мы смо'трим «Таскма'стер» ___.",
+   "a": "в понеде'льник",
+   "opts": [
+    "в понеде'льник",
+    "в понеде'льника",
+    "в понеде'льнике"
+   ],
+   "en": "We watch Taskmaster on Monday.",
+   "why": "Masculine days stay as they are: {{в понеде'льник}}.",
+   "base": "Pick how to say on the day",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "У меня' конце'рт ___.",
+   "a": "в пя'тницу",
+   "opts": [
+    "в пя'тницу",
+    "в пя'тница",
+    "в пя'тнице"
+   ],
+   "en": "I have a concert on Friday.",
+   "why": "{{пя'тница}} is feminine: {{-а}} becomes {{-у}}, so {{в пя'тницу}}.",
+   "base": "Pick how to say on the day",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Я до'ма ___.",
+   "a": "в воскресе'нье",
+   "opts": [
+    "в воскресе'нье",
+    "в воскресе'нью",
+    "в воскресе'нья"
+   ],
+   "en": "I am home on Sunday.",
+   "why": "{{воскресе'нье}} stays the same after {{в}}.",
+   "base": "Pick how to say on the day",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Expedition 33",
+   "s": "Но'вая игра' выхо'дит ___.",
+   "a": "в сре'ду",
+   "opts": [
+    "в сре'ду",
+    "в среда'",
+    "в среду'"
+   ],
+   "en": "The new game comes out on Wednesday.",
+   "why": "{{среда'}} becomes {{сре'ду}}, and the loud syllable jumps to the front.",
+   "base": "Pick how to say on the day",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я слу'шаю му'зыку ___.",
+   "a": "во вто'рник",
+   "opts": [
+    "во вто'рник",
+    "в вто'рник",
+    "во вто'рника"
+   ],
+   "en": "I listen to music on Tuesday.",
+   "why": "Use {{во}} before {{вто'рник}}, because {{в вт}} is hard to say.",
+   "base": "Pick how to say on the day",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "В понеде'льник мы игра'ем.",
+   "a": "В понеде'льник мы игра'ем.",
+   "opts": [
+    "В понеде'льник мы игра'ем.",
+    "В пя'тницу мы игра'ем.",
+    "В сре'ду мы игра'ем.",
+    "В воскресе'нье мы игра'ем."
+   ],
+   "en": "On Monday we play.",
+   "why": "You heard {{В понеде'льник}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎬 Movies",
+   "s": "Мы идём в кино' ___.",
+   "a": "в пя'тницу",
+   "en": "We are going to the movies on Friday.",
+   "why": "{{пя'тница}} becomes {{пя'тницу}}.",
+   "base": "пя'тница",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Но'вый альбо'м выхо'дит ___.",
+   "a": "в четве'рг",
+   "opts": [
+    "в четве'рг",
+    "в четве'рга",
+    "в четве'рге"
+   ],
+   "en": "The new album comes out on Thursday.",
+   "why": "{{четве'рг}} is masculine and does not change.",
+   "base": "Pick how to say on the day",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Во вто'рник мы смо'трим «Таскма'стер».",
+   "a": "Во вто'рник мы смо'трим «Таскма'стер».",
+   "opts": [
+    "Во вто'рник мы смо'трим «Таскма'стер».",
+    "В четве'рг мы смо'трим «Таскма'стер».",
+    "В суббо'ту мы смо'трим «Таскма'стер».",
+    "В сре'ду мы смо'трим «Таскма'стер»."
+   ],
+   "en": "On Tuesday we watch Taskmaster.",
+   "why": "You heard {{Во вто'рник}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Мы до'ма ___.",
+   "a": "в сре'ду",
+   "en": "We are home on Wednesday.",
+   "why": "{{среда'}} becomes {{сре'ду}}. The loud syllable jumps to the front.",
+   "base": "среда'",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Я отдыха'ю ___.",
+   "a": "в воскресе'нье",
+   "en": "I rest on Sunday.",
+   "why": "{{воскресе'нье}} stays the same.",
+   "base": "воскресе'нье",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Мы идём на конце'рт ___.",
+   "a": "в суббо'ту",
+   "opts": [
+    "в суббо'ту",
+    "в суббо'та",
+    "в суббо'те"
+   ],
+   "en": "We are going to a concert on Saturday.",
+   "why": "{{суббо'та}} becomes {{суббо'ту}}.",
+   "base": "Pick how to say on the day",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "У нас репети'ция ___.",
+   "a": "во вто'рник",
+   "opts": [
+    "во вто'рник",
+    "в вто'рник",
+    "во вто'рнику"
+   ],
+   "en": "We have a rehearsal on Tuesday.",
+   "why": "{{во вто'рник}}, with {{во}}.",
+   "base": "Pick how to say on the day",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Мы игра'ем ___.",
+   "a": "в суббо'ту",
+   "en": "We play on Saturday.",
+   "why": "{{суббо'та}} becomes {{суббо'ту}}.",
+   "base": "суббо'та",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Basics",
+   "s": "У меня' экза'мен ___.",
+   "a": "в понеде'льник",
+   "opts": [
+    "в понеде'льник",
+    "в понеде'льника",
+    "в понеде'льнике"
+   ],
+   "en": "I have an exam on Monday.",
+   "why": "Masculine days stay the same.",
+   "base": "Pick how to say on the day",
+   "voice": "irina"
+  }
+ ]
+}

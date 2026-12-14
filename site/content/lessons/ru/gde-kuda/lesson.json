@@ -1,0 +1,302 @@
+{
+ "id": "gde-kuda",
+ "language": "ru",
+ "title": "Москве' или Москву'?: where or where to",
+ "pattern": "Где? в + -е  vs  Куда? в + -у",
+ "blurb": "Be in a place or go to a place. Pyaterochka, Disneyland and Castlevania's castle show the difference.",
+ "tags": [
+  "Castlevania",
+  "Disney",
+  "Groceries",
+  "Synthwave",
+  "Moscow"
+ ],
+ "hintLabel": "Place",
+ "learn": [
+  "<div class='card'><h2>Be there or go there</h2>\n<p>Two questions, two endings. {{Где?|p}} asks where something <b>is</b>. {{Куда'?|p}} asks where you are <b>going</b>.</p>\n<ul class='tight'><li>{{Моя' ба'бушка в Москве'.|p}} <span class='muted'>My grandma is in Moscow.</span></li>\n<li>{{Я е'ду в Москву'.|p}} <span class='muted'>I am going to Moscow.</span></li></ul>\n<p>You know the first one already: {{в}} + {{-е}} from lesson 1.</p></div>",
+  "<div class='card'><h2>Going: feminine -а becomes -у</h2>\n<p>For <b>going</b>, a feminine noun ending in {{-а}} changes to {{-у}}, the same -а → -у as {{Я люблю' му'зыку}}.</p>\n<table><tr><th>Where? (-е)</th><th>Where to? (-у)</th></tr>\n<tr><td>{{в шко'ле|p}}</td><td>{{в шко'лу|p}}</td></tr>\n<tr><td>{{в «Пятёрочке»|p}}</td><td>{{в «Пятёрочку»|p}}</td></tr>\n<tr><td>{{в библиоте'ке|p}}</td><td>{{в библиоте'ку|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Going: everything else stays</h2>\n<p>Masculine and neuter places do not change at all when you go. Only the question tells you which you mean.</p>\n<table><tr><th>Where? (-е)</th><th>Where to? (no change)</th></tr>\n<tr><td>{{в за'мке|p}}</td><td>{{в за'мок|p}}</td></tr>\n<tr><td>{{в Диснейле'нде|p}}</td><td>{{в Диснейле'нд|p}}</td></tr></table>\n<div class='note'>{{кино'}} and {{метро'}} never change, so {{в кино'}} means both.</div></div>"
+ ],
+ "wordsTitle": "Places",
+ "wordsSub": "Tap ▶ to hear where something is, then where you go.",
+ "wordCols": [
+  "Где? (-е)",
+  "Куда'? (-у or same)"
+ ],
+ "words": [
+  [
+   "в Москве'",
+   "в Москву'",
+   "Moscow"
+  ],
+  [
+   "в кварти'ре",
+   "в кварти'ру",
+   "apartment"
+  ],
+  [
+   "в «Пятёрочке»",
+   "в «Пятёрочку»",
+   "grocery chain"
+  ],
+  [
+   "в библиоте'ке",
+   "в библиоте'ку",
+   "library · Disney"
+  ],
+  [
+   "в шко'ле",
+   "в шко'лу",
+   "school"
+  ],
+  [
+   "в «Ма'гните»",
+   "в «Ма'гнит»",
+   "grocery chain · same"
+  ],
+  [
+   "в за'мке",
+   "в за'мок",
+   "castle · Castlevania · same"
+  ],
+  [
+   "в Диснейле'нде",
+   "в Диснейле'нд",
+   "Disneyland · same"
+  ],
+  [
+   "в клу'бе",
+   "в клуб",
+   "club · Synthwave · same"
+  ],
+  [
+   "в кино'",
+   "в кино'",
+   "cinema · same"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🏠 Moscow",
+   "s": "Моя' ба'бушка в ___.",
+   "a": "Москве'",
+   "opts": [
+    "Москве'",
+    "Москву'",
+    "Москва'"
+   ],
+   "en": "My grandma is in Moscow.",
+   "why": "She is there, so {{-е}}: {{в Москве'}}.",
+   "base": "Where? (be there)",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🏠 Moscow",
+   "s": "Мы е'дем в ___.",
+   "a": "Москву'",
+   "opts": [
+    "Москву'",
+    "Москве'",
+    "Москва'"
+   ],
+   "en": "We are going to Moscow.",
+   "why": "Going to a feminine place: {{-а}} becomes {{-у}}.",
+   "base": "Where to? (go there)",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🥔 Groceries",
+   "s": "Я иду' в ___.",
+   "a": "«Ма'гнит»",
+   "opts": [
+    "«Ма'гнит»",
+    "«Ма'гните»",
+    "«Ма'гниту»"
+   ],
+   "en": "I am going to Magnit.",
+   "why": "Masculine places do not change when you go.",
+   "base": "Where to? (go there)",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Дра'кула в ___.",
+   "a": "за'мке",
+   "opts": [
+    "за'мке",
+    "за'мок",
+    "за'мку"
+   ],
+   "en": "Dracula is in the castle.",
+   "why": "He is there, so {{-е}}: {{в за'мке}}.",
+   "base": "Where? (be there)",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Бе'лль идёт в ___.",
+   "a": "библиоте'ку",
+   "opts": [
+    "библиоте'ку",
+    "библиоте'ке",
+    "библиоте'ка"
+   ],
+   "en": "Belle is going to the library.",
+   "why": "She is going, so {{-а}} becomes {{-у}}.",
+   "base": "Where to? (go there)",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Мы е'дем в ___.",
+   "a": "Диснейле'нд",
+   "opts": [
+    "Диснейле'нд",
+    "Диснейле'нде",
+    "Диснейле'нду"
+   ],
+   "en": "We are going to Disneyland.",
+   "why": "Masculine place, going: no change.",
+   "base": "Where to? (go there)",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Ми'кки Маус в ___.",
+   "a": "Диснейле'нде",
+   "opts": [
+    "Диснейле'нде",
+    "Диснейле'нд",
+    "Диснейле'нду"
+   ],
+   "en": "Mickey Mouse is in Disneyland.",
+   "why": "He is there, so {{-е}}.",
+   "base": "Where? (be there)",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Мы идём в «Пятёрочку».",
+   "a": "Мы идём в «Пятёрочку».",
+   "opts": [
+    "Мы идём в «Пятёрочку».",
+    "Ма'ма в «Пятёрочке».",
+    "Мы идём в «Ма'гнит».",
+    "Мы идём в шко'лу."
+   ],
+   "en": "We are going to Pyaterochka.",
+   "why": "You heard {{«Пятёрочку»}}, with -у.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥔 Groceries",
+   "s": "Ма'ма в ___.",
+   "a": "«Пятёрочке»",
+   "opts": [
+    "«Пятёрочке»",
+    "«Пятёрочку»",
+    "«Пятёрочка»"
+   ],
+   "en": "Mom is in Pyaterochka.",
+   "why": "She is there, so {{-е}}.",
+   "base": "Where? (be there)",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Ри'хтер идёт в ___.",
+   "a": "за'мок",
+   "opts": [
+    "за'мок",
+    "за'мке",
+    "за'мку"
+   ],
+   "en": "Richter is going into the castle.",
+   "why": "Going to a masculine place: no change.",
+   "base": "Where to? (go there)",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🏠 Basics",
+   "s": "Мы е'дем в ___.",
+   "a": "кварти'ру",
+   "en": "We are driving to the apartment.",
+   "why": "Going to a feminine place: {{кварти'ра}} becomes {{кварти'ру}}.",
+   "base": "кварти'ра",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Музыка'нт в ___.",
+   "a": "клу'бе",
+   "opts": [
+    "клу'бе",
+    "клуб",
+    "клу'бу"
+   ],
+   "en": "The musician is in the club.",
+   "why": "He is there, so {{-е}}.",
+   "base": "Where? (be there)",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я иду' в ___.",
+   "a": "клуб",
+   "opts": [
+    "клуб",
+    "клу'бе",
+    "клу'бу"
+   ],
+   "en": "I am going to the club.",
+   "why": "Going to a masculine place: no change.",
+   "base": "Where to? (go there)",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Ба'бушка в Москве'.",
+   "a": "Ба'бушка в Москве'.",
+   "opts": [
+    "Ба'бушка в Москве'.",
+    "Ба'бушка е'дет в Москву'.",
+    "Ба'бушка в шко'ле.",
+    "Ба'бушка идёт в шко'лу."
+   ],
+   "en": "Grandma is in Moscow.",
+   "why": "You heard {{в Москве'}}, with -е.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "📚 Basics",
+   "s": "Я иду' в ___.",
+   "a": "шко'лу",
+   "opts": [
+    "шко'лу",
+    "шко'ле",
+    "шко'ла"
+   ],
+   "en": "I am going to school.",
+   "why": "Going to a feminine place: {{-а}} becomes {{-у}}.",
+   "base": "Where to? (go there)",
+   "voice": "irina"
+  }
+ ]
+}

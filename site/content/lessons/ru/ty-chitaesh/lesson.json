@@ -1,0 +1,292 @@
+{
+ "id": "ty-chitaesh",
+ "language": "ru",
+ "title": "Я чита'ю, ты чита'ешь: I, you, he",
+ "pattern": "Present tense -ать verbs: я -ю, ты -ешь, он -ет",
+ "blurb": "Say what you, a friend and Belle do. Reading, playing, listening and thinking with Patrick Stump and Hank Hill.",
+ "tags": [
+  "Pop punk",
+  "King of the Hill",
+  "Disney",
+  "Synthwave",
+  "Basics"
+ ],
+ "hintLabel": "Verb",
+ "learn": [
+  "<div class='card'><h2>Three endings for most verbs</h2>\n<p>Many common verbs end in {{-ать}}. Take off {{-ть}} and add one of three endings.</p>\n<table><tr><th>Who</th><th>Ending</th><th>Example</th></tr>\n<tr><td>я <span class='muted'>I</span></td><td>{{-ю}}</td><td>{{Я чита'ю.|p}}</td></tr>\n<tr><td>ты <span class='muted'>you</span></td><td>{{-ешь}}</td><td>{{Ты чита'ешь.|p}}</td></tr>\n<tr><td>он, она' <span class='muted'>he, she</span></td><td>{{-ет}}</td><td>{{Он чита'ет.|p}}</td></tr></table></div>",
+  "<div class='card'><h2>The loud syllable stays put</h2>\n<p>Good news: the stress does not move. If the verb is loud on {{ду'}}, it stays loud there in all three forms.</p>\n<ul class='tight'><li>{{ду'мать|p}} → {{ду'маю|p}} · {{ду'маешь|p}} · {{ду'мает|p}}</li>\n<li>{{игра'ть|p}} → {{игра'ю|p}} · {{игра'ешь|p}} · {{игра'ет|p}}</li></ul></div>",
+  "<div class='card'><h2>Real sentences</h2>\n<ul class='tight'><li>{{Я слу'шаю му'зыку.|p}} <span class='muted'>I listen to music.</span></li>\n<li>{{Что ты де'лаешь?|p}} <span class='muted'>What are you doing?</span></li>\n<li>{{Бе'лль чита'ет кни'гу.|p}} <span class='muted'>Belle reads a book.</span></li></ul>\n<div class='note'>You will often hear {{Что ты де'лаешь?}} on the phone from relatives. Now you can answer: {{Я чита'ю.}}</div></div>"
+ ],
+ "wordsTitle": "Ten verbs",
+ "wordsSub": "Tap ▶ to hear the verb, then I, you and he.",
+ "wordCols": [
+  "Verb",
+  "я · ты · он"
+ ],
+ "words": [
+  [
+   "игра'ть",
+   "игра'ю · игра'ешь · игра'ет",
+   "to play"
+  ],
+  [
+   "слу'шать",
+   "слу'шаю · слу'шаешь · слу'шает",
+   "to listen"
+  ],
+  [
+   "чита'ть",
+   "чита'ю · чита'ешь · чита'ет",
+   "to read"
+  ],
+  [
+   "зна'ть",
+   "зна'ю · зна'ешь · зна'ет",
+   "to know"
+  ],
+  [
+   "ду'мать",
+   "ду'маю · ду'маешь · ду'мает",
+   "to think"
+  ],
+  [
+   "де'лать",
+   "де'лаю · де'лаешь · де'лает",
+   "to do, make"
+  ],
+  [
+   "гуля'ть",
+   "гуля'ю · гуля'ешь · гуля'ет",
+   "to walk"
+  ],
+  [
+   "отдыха'ть",
+   "отдыха'ю · отдыха'ешь · отдыха'ет",
+   "to rest"
+  ],
+  [
+   "за'втракать",
+   "за'втракаю · за'втракаешь · за'втракает",
+   "to have breakfast"
+  ],
+  [
+   "ужи'нать",
+   "ужи'наю · ужи'наешь · ужи'нает",
+   "to have dinner"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Я ___ му'зыку.",
+   "a": "слу'шаю",
+   "opts": [
+    "слу'шаю",
+    "слу'шаешь",
+    "слу'шает"
+   ],
+   "en": "I listen to music.",
+   "why": "{{Я}} goes with {{-ю}}: {{слу'шаю}}.",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Ты ___ э'ту пе'сню?",
+   "a": "зна'ешь",
+   "opts": [
+    "зна'ю",
+    "зна'ешь",
+    "зна'ет"
+   ],
+   "en": "Do you know this song?",
+   "why": "{{Ты}} goes with {{-ешь}}: {{зна'ешь}}.",
+   "base": "Pick the ending",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Хэнк ___ в гараже'.",
+   "a": "отдыха'ет",
+   "opts": [
+    "отдыха'ю",
+    "отдыха'ешь",
+    "отдыха'ет"
+   ],
+   "en": "Hank rests in the garage.",
+   "why": "{{Хэнк}} is he, so {{-ет}}: {{отдыха'ет}}.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🍽️ Groceries",
+   "s": "Я ___ ме'ню.",
+   "a": "чита'ю",
+   "opts": [
+    "чита'ю",
+    "чита'ешь",
+    "чита'ет"
+   ],
+   "en": "I read the menu.",
+   "why": "{{Я}} goes with {{-ю}}.",
+   "base": "Pick the ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧠 Basics",
+   "s": "Что ты ___?",
+   "a": "ду'маешь",
+   "opts": [
+    "ду'маю",
+    "ду'маешь",
+    "ду'мает"
+   ],
+   "en": "What do you think?",
+   "why": "{{ты}} goes with {{-ешь}}.",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Я зна'ю э'ту пе'сню.",
+   "a": "Я зна'ю э'ту пе'сню.",
+   "opts": [
+    "Я зна'ю э'ту пе'сню.",
+    "Ты зна'ешь э'ту пе'сню.",
+    "Он зна'ет э'ту пе'сню.",
+    "Она' зна'ет э'ту пе'сню."
+   ],
+   "en": "I know this song.",
+   "why": "You heard {{Я зна'ю}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Бе'лль ___ кни'гу.",
+   "a": "чита'ет",
+   "opts": [
+    "чита'ю",
+    "чита'ешь",
+    "чита'ет"
+   ],
+   "en": "Belle reads a book.",
+   "why": "{{Бе'лль}} is she, so {{-ет}}.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "игра'ть: я ___ на гита'ре.",
+   "a": "игра'ю",
+   "en": "I play the guitar.",
+   "why": "{{я}} goes with {{-ю}}: {{игра'ю}}.",
+   "base": "игра'ть",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Fall Out Boy",
+   "s": "Пэ'трик Стамп ___ на гита'ре.",
+   "a": "игра'ет",
+   "opts": [
+    "игра'ю",
+    "игра'ешь",
+    "игра'ет"
+   ],
+   "en": "Patrick Stump plays the guitar.",
+   "why": "{{Пэ'трик}} is he, so {{-ет}}.",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🍳 Groceries",
+   "s": "Где ты ___?",
+   "a": "за'втракаешь",
+   "opts": [
+    "за'втракаю",
+    "за'втракаешь",
+    "за'втракает"
+   ],
+   "en": "Where do you have breakfast?",
+   "why": "{{ты}} goes with {{-ешь}}.",
+   "base": "Pick the ending",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Он игра'ет на гита'ре.",
+   "a": "Он игра'ет на гита'ре.",
+   "opts": [
+    "Он игра'ет на гита'ре.",
+    "Я игра'ю на гита'ре.",
+    "Ты игра'ешь на гита'ре.",
+    "Она' игра'ет на гита'ре."
+   ],
+   "en": "He plays the guitar.",
+   "why": "You heard {{Он игра'ет}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧞 Disney",
+   "s": "чита'ть: ты ___ э'ту кни'гу?",
+   "a": "чита'ешь",
+   "en": "Are you reading this book?",
+   "why": "{{ты}} goes with {{-ешь}}.",
+   "base": "чита'ть",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧠 Basics",
+   "s": "Я не ___.",
+   "a": "зна'ю",
+   "opts": [
+    "зна'ю",
+    "зна'ешь",
+    "зна'ет"
+   ],
+   "en": "I do not know.",
+   "why": "{{я}} goes with {{-ю}}: {{Я не зна'ю.}}",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "ду'мать: он ___ о му'зыке.",
+   "a": "ду'мает",
+   "en": "He thinks about music.",
+   "why": "{{он}} goes with {{-ет}}: {{ду'мает}}.",
+   "base": "ду'мать",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Она' ___ в па'рке.",
+   "a": "гуля'ет",
+   "opts": [
+    "гуля'ю",
+    "гуля'ешь",
+    "гуля'ет"
+   ],
+   "en": "She walks in the park.",
+   "why": "{{она'}} goes with {{-ет}}.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  }
+ ]
+}
