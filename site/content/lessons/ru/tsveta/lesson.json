@@ -1,0 +1,313 @@
+{
+ "id": "tsveta",
+ "language": "ru",
+ "title": "Кра'сная луна': colors that match",
+ "pattern": "Color words match the noun: -ый / -ая / -ое / -ые",
+ "blurb": "Red moons, a blue Nuka-Cola and pink elephants. Make every color agree with its noun, plus the plural and two sneaky colors.",
+ "tags": [
+  "Castlevania",
+  "Fallout",
+  "Metroid",
+  "Disney",
+  "Groceries",
+  "Synthwave"
+ ],
+ "hintLabel": "Color",
+ "learn": [
+  "<div class='card'><h2>Four endings, one for each kind of noun</h2>\n<p>You know that {{ста'рый за'мок}} and {{но'вая игра'}} match. Colors work exactly the same way, and now we add the <b>plural</b>.</p>\n<table><tr><th>Noun</th><th>Ending</th><th>Example</th></tr>\n<tr><td>masculine</td><td>{{-ый}}</td><td>{{кра'сный за'мок|p}}</td></tr>\n<tr><td>feminine</td><td>{{-ая}}</td><td>{{кра'сная луна'|p}}</td></tr>\n<tr><td>neuter</td><td>{{-ое}}</td><td>{{кра'сное вино'|p}}</td></tr>\n<tr><td>plural</td><td>{{-ые}}</td><td>{{кра'сные шо'рты|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Plural: every gender shares one ending</h2>\n<p>When the noun is plural, the color ends in {{-ые}}, whether the noun was masculine, feminine or neuter. You already know how to make plural nouns from the {{-ы}} lesson.</p>\n<ul class='tight'><li>{{ро'зовые слоны'|p}} <span class='muted'>pink elephants (Dumbo)</span></li>\n<li>{{кори'чневые яйца'|p}} <span class='muted'>brown eggs</span></li></ul>\n<div class='note'>To pick the ending, find the noun first. What gender is it, or is it plural? The color just copies it.</div></div>",
+  "<div class='card'><h2>Two sneaky colors</h2>\n<p>Two colors look a little different, but the idea is the same.</p>\n<ul class='tight'><li><b>{{си'ний}}</b> is a soft color: {{си'ний}}, {{си'няя}}, {{си'нее}}, {{си'ние}}. Think {{-ий / -яя / -ее / -ие}}.</li>\n<li><b>{{голубо'й}}</b> (light blue) has the loud syllable on the ending: {{голубо'й}}, {{голуба'я}}, {{голубо'е}}, {{голубы'е}}.</li></ul>\n<p>{{Голуба'я пла'нета|p}} is what Russians call Earth, the blue planet.</p></div>"
+ ],
+ "wordsTitle": "Ten colors",
+ "wordsSub": "Tap ▶ to hear the color, then a phrase. Watch the ending change with the noun.",
+ "wordCols": [
+  "Color",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "кра'сный",
+   "кра'сные шо'рты",
+   "red shorts · Mickey"
+  ],
+  [
+   "ора'нжевый",
+   "ора'нжевый костю'м",
+   "orange suit · Metroid"
+  ],
+  [
+   "жёлтый",
+   "жёлтое пла'тье",
+   "yellow gown · Belle"
+  ],
+  [
+   "зелёный",
+   "зелёный экра'н",
+   "green screen · Pip-Boy"
+  ],
+  [
+   "си'ний",
+   "си'няя «Ну'ка-Ко'ла»",
+   "blue Nuka-Cola · Fallout"
+  ],
+  [
+   "голубо'й",
+   "голубо'й джин",
+   "blue Genie · Disney"
+  ],
+  [
+   "кори'чневый",
+   "кори'чневые яйца'",
+   "brown eggs · Groceries"
+  ],
+  [
+   "чёрный",
+   "чёрный хлеб",
+   "black bread · Groceries"
+  ],
+  [
+   "бе'лый",
+   "бе'лый «Феррари»",
+   "white Ferrari · Synthwave"
+  ],
+  [
+   "ро'зовый",
+   "ро'зовые слоны'",
+   "pink elephants · Dumbo"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Вот ___ шо'рты.",
+   "a": "кра'сные",
+   "opts": [
+    "кра'сный",
+    "кра'сная",
+    "кра'сное",
+    "кра'сные"
+   ],
+   "en": "Here are red shorts.",
+   "why": "{{шо'рты}} is plural, so the color ends in {{-ые}}.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Вот ___ костю'м.",
+   "a": "ора'нжевый",
+   "opts": [
+    "ора'нжевый",
+    "ора'нжевая",
+    "ора'нжевое",
+    "ора'нжевые"
+   ],
+   "en": "Here is an orange suit.",
+   "why": "{{костю'м}} is masculine, so {{-ый}}.",
+   "base": "Pick the ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Вот ___ пла'тье Бе'лль.",
+   "a": "жёлтое",
+   "opts": [
+    "жёлтый",
+    "жёлтая",
+    "жёлтое",
+    "жёлтые"
+   ],
+   "en": "Here is Belles yellow gown.",
+   "why": "{{пла'тье}} is neuter, so {{-ое}}.",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Вот ___ «Ну'ка-Ко'ла».",
+   "a": "си'няя",
+   "opts": [
+    "си'ний",
+    "си'няя",
+    "си'нее",
+    "си'ние"
+   ],
+   "en": "Here is a blue Nuka-Cola.",
+   "why": "{{ко'ла}} is feminine, so the soft color ends in {{-яя}}.",
+   "base": "Pick the ending",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Вот ___ джин.",
+   "a": "голубо'й",
+   "opts": [
+    "голубо'й",
+    "голуба'я",
+    "голубо'е",
+    "голубы'е"
+   ],
+   "en": "Here is the blue Genie.",
+   "why": "{{джин}} is masculine, so {{голубо'й}}. The loud syllable stays on the ending.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Вот ___ луна'.",
+   "a": "кра'сная",
+   "en": "Here is a red moon.",
+   "why": "{{луна'}} is feminine, so {{-ая}}.",
+   "base": "Type the color",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Вот чёрный хлеб.",
+   "a": "Вот чёрный хлеб.",
+   "opts": [
+    "Вот чёрный хлеб.",
+    "Вот бе'лый хлеб.",
+    "Вот чёрные оли'вки.",
+    "Вот чёрная ко'шка."
+   ],
+   "en": "Here is black bread.",
+   "why": "You heard {{чёрный}} with the masculine {{хлеб}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Вот ___ джи'нсы.",
+   "a": "си'ние",
+   "opts": [
+    "си'ний",
+    "си'няя",
+    "си'нее",
+    "си'ние"
+   ],
+   "en": "Here are blue jeans.",
+   "why": "{{джи'нсы}} is plural, so the soft color ends in {{-ие}}.",
+   "base": "Pick the ending",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🍷 Groceries",
+   "s": "Вот ___ вино'.",
+   "a": "бе'лое",
+   "en": "Here is white wine.",
+   "why": "{{вино'}} is neuter, so {{-ое}}.",
+   "base": "Type the color",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Вот ___ пла'нета.",
+   "a": "голуба'я",
+   "opts": [
+    "голубо'й",
+    "голуба'я",
+    "голубо'е",
+    "голубы'е"
+   ],
+   "en": "Here is the blue planet.",
+   "why": "{{пла'нета}} is feminine, so {{голуба'я}}. Russians call Earth {{Голуба'я пла'нета}}.",
+   "base": "Pick the ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Вот ___ «Феррари».",
+   "a": "бе'лый",
+   "opts": [
+    "бе'лый",
+    "бе'лая",
+    "бе'лое",
+    "бе'лые"
+   ],
+   "en": "Here is a white Ferrari.",
+   "why": "{{Феррари}} is masculine here (a car), so {{-ый}}.",
+   "base": "Pick the ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🧞 Disney",
+   "s": "Вот ___ слоны'.",
+   "a": "ро'зовые",
+   "en": "Here are pink elephants.",
+   "why": "{{слоны'}} is plural, so {{-ые}}.",
+   "base": "Type the color",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Вот ___ пла'тье Зо'лушки.",
+   "a": "си'нее",
+   "opts": [
+    "си'ний",
+    "си'няя",
+    "си'нее",
+    "си'ние"
+   ],
+   "en": "Here is Cinderellas blue gown.",
+   "why": "{{пла'тье}} is neuter, so the soft color ends in {{-ее}}.",
+   "base": "Pick the ending",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥚 Groceries",
+   "s": "Вот ___ яйца'.",
+   "a": "кори'чневые",
+   "opts": [
+    "кори'чневый",
+    "кори'чневая",
+    "кори'чневое",
+    "кори'чневые"
+   ],
+   "en": "Here are brown eggs.",
+   "why": "{{яйца'}} is plural, so {{-ые}}.",
+   "base": "Pick the ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Вот зелёный экра'н.",
+   "a": "Вот зелёный экра'н.",
+   "opts": [
+    "Вот зелёный экра'н.",
+    "Вот зелёная ма'шина.",
+    "Вот зелёное мо'ре.",
+    "Вот зелёные я'блоки."
+   ],
+   "en": "Here is a green screen.",
+   "why": "You heard {{зелёный}} with the masculine {{экра'н}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "Вот ___ не'бо.",
+   "a": "голубо'е",
+   "en": "Here is a blue sky.",
+   "why": "{{не'бо}} is neuter, so {{голубо'е}}.",
+   "base": "Type the color",
+   "voice": "irina"
+  }
+ ]
+}
