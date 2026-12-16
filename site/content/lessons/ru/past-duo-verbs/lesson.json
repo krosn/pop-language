@@ -1,0 +1,278 @@
+{
+ "id": "past-duo-verbs",
+ "language": "ru",
+ "title": "Был, была', ел, гото'вил: was, ate, cooked",
+ "pattern": "Past -л / -ла / -ли on Duolingo verbs (быть, есть, пить, гото'вить)",
+ "blurb": "The same past endings, now on verbs you meet in Duolingo. Two of them look different from the dictionary form.",
+ "tags": [
+  "Taskmaster",
+  "King of the Hill",
+  "Fallout",
+  "Metroid",
+  "Castlevania",
+  "Groceries"
+ ],
+ "hintLabel": "Verb",
+ "learn": [
+  "<div class='card'><h2>Same endings, familiar verbs</h2>\n<p>You know the rule: drop {{-ть}}, add {{-л}} for he, {{-ла}} for she, {{-ли}} for they. Duolingo's most common verbs follow it too.</p>\n<table><tr><th>Verb</th><th>he</th><th>she</th><th>they</th></tr>\n<tr><td>{{быть}} <span class='muted'>to be</span></td><td>{{был|p}}</td><td>{{была'|p}}</td><td>{{бы'ли|p}}</td></tr>\n<tr><td>{{гото'вить}} <span class='muted'>to cook</span></td><td>{{гото'вил|p}}</td><td>{{гото'вила|p}}</td><td>{{гото'вили|p}}</td></tr></table>\n<p class='big'>{{Где ты был вчера'?|p}}</p><p class='muted'>Where were you yesterday?</p></div>",
+  "<div class='card'><h2>Spot the odd one: есть</h2>\n<p>{{есть}} (to eat) has no {{-ть}} to drop in the usual way. Drop the whole {{-сть}} and you get the stem {{е-}}.</p>\n<ul class='tight'><li>{{Хэ'нк ел.|p}} <span class='muted'>Hank ate.</span></li>\n<li>{{Она' е'ла.|p}} <span class='muted'>She ate.</span></li>\n<li>{{Мы е'ли борщ.|p}} <span class='muted'>We ate borscht.</span></li></ul>\n<div class='note'>Do not confuse {{ел}} (he ate) with {{ем}} (I eat). Today is only the past.</div></div>",
+  "<div class='card'><h2>Where does the loud syllable go?</h2>\n<p>For some short verbs, the feminine form is the one that is loud on the ending. Listen for it.</p>\n<table><tr><th>he</th><th>she</th><th>they</th></tr>\n<tr><td>{{пил|p}}</td><td>{{пила'|p}}</td><td>{{пи'ли|p}}</td></tr>\n<tr><td>{{спал|p}}</td><td>{{спала'|p}}</td><td>{{спа'ли|p}}</td></tr></table>\n<div class='note'>Only the feminine jumps to the end: {{была'}}, {{пила'}}, {{спала'}}. Longer verbs like {{гото'вить}} keep the loud syllable in place.</div></div>"
+ ],
+ "wordsTitle": "Six Duolingo verbs",
+ "wordsSub": "Tap ▶ to hear he, she and they.",
+ "wordCols": [
+  "Verb",
+  "он · она' · они'"
+ ],
+ "words": [
+  [
+   "быть",
+   "был · была' · бы'ли",
+   "to be"
+  ],
+  [
+   "есть",
+   "ел · е'ла · е'ли",
+   "to eat · stem is е-"
+  ],
+  [
+   "пить",
+   "пил · пила' · пи'ли",
+   "to drink"
+  ],
+  [
+   "гото'вить",
+   "гото'вил · гото'вила · гото'вили",
+   "to cook"
+  ],
+  [
+   "спать",
+   "спал · спала' · спа'ли",
+   "to sleep"
+  ],
+  [
+   "купи'ть",
+   "купи'л · купи'ла · купи'ли",
+   "to buy"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "📺 King of the Hill",
+   "s": "Хэ'нк ___ пи'во.",
+   "a": "пил",
+   "opts": [
+    "пил",
+    "пила'",
+    "пи'ли"
+   ],
+   "en": "Hank drank beer.",
+   "why": "Hank is he, so {{пил}}.",
+   "base": "Pick the past form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Са'мус ___ на пла'нете.",
+   "a": "была'",
+   "opts": [
+    "был",
+    "была'",
+    "бы'ли"
+   ],
+   "en": "Samus was on the planet.",
+   "why": "Samus is she, so {{была'}}. Loud syllable at the end.",
+   "base": "Pick the past form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🍽️ Groceries",
+   "s": "Ба'бушка ___ борщ.",
+   "a": "е'ла",
+   "opts": [
+    "ел",
+    "е'ла",
+    "е'ли"
+   ],
+   "en": "Grandma ate borscht.",
+   "why": "She: {{е'ла}}. The stem is {{е-}}.",
+   "base": "Pick the past form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "📺 Taskmaster",
+   "s": "Грег ___ торт. (гото'вить, он)",
+   "a": "гото'вил",
+   "en": "Greg cooked a cake.",
+   "why": "He: {{гото'вил}}.",
+   "base": "гото'вить",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Алука'рд ___ в за'мке.",
+   "a": "спал",
+   "opts": [
+    "спал",
+    "спала'",
+    "спа'ли"
+   ],
+   "en": "Alucard slept in the castle.",
+   "why": "He: {{спал}}.",
+   "base": "Pick the past form",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who ate?",
+   "say": "Хэ'нк ел.",
+   "a": "Хэ'нк",
+   "opts": [
+    "Хэ'нк",
+    "Бе'лль",
+    "мы",
+    "они'"
+   ],
+   "en": "Hank ate.",
+   "why": "You heard {{ел}}, the he-form.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Мы ___ в у'бежище.",
+   "a": "бы'ли",
+   "opts": [
+    "был",
+    "была'",
+    "бы'ли"
+   ],
+   "en": "We were in the vault.",
+   "why": "We: {{бы'ли}}.",
+   "base": "Pick the past form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🍽️ Groceries",
+   "s": "Я ___ молоко'. (купи'ть, я, a woman)",
+   "a": "купи'ла",
+   "en": "I bought milk.",
+   "why": "A woman says {{купи'ла}}.",
+   "base": "купи'ть",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Ты ___ чай? (пить, ты, a man)",
+   "a": "пил",
+   "opts": [
+    "пил",
+    "пила'",
+    "пи'ли"
+   ],
+   "en": "Did you drink tea?",
+   "why": "A man: {{пил}}.",
+   "base": "Pick the past form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Они' ___ в студии.",
+   "a": "бы'ли",
+   "opts": [
+    "был",
+    "была'",
+    "бы'ли"
+   ],
+   "en": "They were in the studio.",
+   "why": "They: {{бы'ли}}.",
+   "base": "Pick the past form",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. Who cooked?",
+   "say": "Ба'бушка гото'вила обе'д.",
+   "a": "Ба'бушка",
+   "opts": [
+    "Ба'бушка",
+    "Де'душка",
+    "мы",
+    "они'"
+   ],
+   "en": "Grandma cooked dinner.",
+   "why": "You heard {{гото'вила}}, with -ла, so a woman.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Она' ___ пельме'ни. (есть)",
+   "a": "е'ла",
+   "en": "She ate dumplings.",
+   "why": "She: {{е'ла}}.",
+   "base": "есть",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Они' ___ на корабле'.",
+   "a": "спа'ли",
+   "opts": [
+    "спал",
+    "спала'",
+    "спа'ли"
+   ],
+   "en": "They slept on the ship.",
+   "why": "They: {{спа'ли}}.",
+   "base": "Pick the past form",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🍽️ Groceries",
+   "s": "Мы ___ хлеб. (купи'ть)",
+   "a": "купи'ли",
+   "en": "We bought bread.",
+   "why": "We: {{купи'ли}}.",
+   "base": "купи'ть",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Где ты ___ вчера'? (быть, ты, a man)",
+   "a": "был",
+   "en": "Where were you yesterday?",
+   "why": "A man: {{был}}.",
+   "base": "быть",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Мама ___ ужин.",
+   "a": "гото'вила",
+   "opts": [
+    "гото'вил",
+    "гото'вила",
+    "гото'вили"
+   ],
+   "en": "Mom cooked dinner.",
+   "why": "She: {{гото'вила}}.",
+   "base": "Pick the past form",
+   "voice": "ruslan"
+  }
+ ]
+}
