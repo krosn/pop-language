@@ -1,0 +1,287 @@
+{
+ "id": "imperative",
+ "language": "ru",
+ "title": "Пры'гай!: giving commands",
+ "pattern": "Commands: -ай (for -ать verbs) or -и, and add -те for вы",
+ "blurb": "Shout the commands you hear in games: jump, shoot, look, listen. Two endings and a polite -те.",
+ "tags": [
+  "Castlevania",
+  "Fallout",
+  "Taskmaster",
+  "Pop punk",
+  "Groceries"
+ ],
+ "hintLabel": "Verb",
+ "learn": [
+  "<div class='card'><h2>Two ways to build a command</h2>\n<p>To tell a friend to do something, take the verb and use one of two endings.</p>\n<table><tr><th>Verb</th><th>Command</th></tr>\n<tr><td>{{пры'гать}} (-ать)</td><td>{{пры'гай!|p}}</td></tr>\n<tr><td>{{стреля'ть}} (-ать)</td><td>{{стреля'й!|p}}</td></tr>\n<tr><td>{{смотре'ть}} (-еть)</td><td>{{смотри'!|p}}</td></tr>\n<tr><td>{{говори'ть}} (-ить)</td><td>{{говори'!|p}}</td></tr></table>\n<p>Most {{-ать}} verbs get {{-й}}. Verbs that end in {{-ить}} or {{-еть}} get {{-и}}.</p></div>",
+  "<div class='card'><h2>Add -те for вы</h2>\n<p>For a group, or someone you must be polite to, add {{-те}}.</p>\n<ul class='tight'><li>{{пры'гай}} → {{пры'гайте|p}}</li>\n<li>{{смотри'}} → {{смотри'те|p}}</li></ul>\n<div class='note'>Same thing you saw with {{вы}}: the ending on top plus {{-те}}.</div></div>",
+  "<div class='card'><h2>Command words you will hear</h2>\n<ul class='tight'><li>{{Слу'шай!|p}} <span class='muted'>Listen!</span></li>\n<li>{{Ду'май!|p}} <span class='muted'>Think!</span></li>\n<li>{{Повтори', пожа'луйста.|p}} <span class='muted'>Repeat, please.</span></li></ul></div>"
+ ],
+ "wordsTitle": "Commands",
+ "wordsSub": "Tap ▶ to hear the command, then the phrase.",
+ "wordCols": [
+  "Command",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "пры'гай",
+   "Пры'гай на пла'тформу!",
+   "Jump onto the platform! · Castlevania"
+  ],
+  [
+   "стреля'й",
+   "Стреля'й в зо'мби!",
+   "Shoot the zombie! · Fallout"
+  ],
+  [
+   "смотри'",
+   "Смотри', там Дра'кула!",
+   "Look, there is Dracula! · Castlevania"
+  ],
+  [
+   "ду'май",
+   "Ду'май бы'стро!",
+   "Think fast! · Taskmaster"
+  ],
+  [
+   "слу'шай",
+   "Слу'шай Paramore!",
+   "Listen to Paramore! · Pop punk"
+  ],
+  [
+   "купи'",
+   "Купи' хлеб!",
+   "Buy bread! · Groceries"
+  ],
+  [
+   "включи'",
+   "Включи' синтве'йв!",
+   "Turn on synthwave! · Synthwave"
+  ],
+  [
+   "повтори'",
+   "Повтори', пожа'луйста!",
+   "Repeat, please! · Basics"
+  ],
+  [
+   "игра'йте",
+   "Игра'йте в игру'!",
+   "Play the game! (you all) · Basics"
+  ],
+  [
+   "смотри'те",
+   "Смотри'те «Таскма'стер»!",
+   "Watch Taskmaster! (you all) · Taskmaster"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___ на пла'тформу!",
+   "a": "пры'гай",
+   "opts": [
+    "пры'гай",
+    "пры'ги",
+    "пры'гайте"
+   ],
+   "en": "Jump onto the platform!",
+   "why": "{{пры'гать}} ends in {{-ать}}, so the command is {{пры'гай}}.",
+   "base": "Pick the command",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "___, там Дра'кула!",
+   "a": "смотри'",
+   "opts": [
+    "смотри'",
+    "смо'трай",
+    "смотри'те"
+   ],
+   "en": "Look, there is Dracula!",
+   "why": "{{смотре'ть}} ends in {{-еть}}, so {{смотри'}}.",
+   "base": "Pick the command",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "___ в зо'мби!",
+   "a": "стреля'й",
+   "opts": [
+    "стреля'й",
+    "стреля'и",
+    "стреля'йте"
+   ],
+   "en": "Shoot the zombie!",
+   "why": "{{стреля'ть}} ends in {{-ать}}, so {{стреля'й}}.",
+   "base": "Pick the command",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🥖 Groceries",
+   "s": "___ хлеб! (купи'ть)",
+   "a": "купи'",
+   "opts": [
+    "купи'",
+    "купа'й",
+    "купи'те"
+   ],
+   "en": "Buy bread!",
+   "why": "{{купи'ть}} ends in {{-ить}}, so {{купи'}}.",
+   "base": "Pick the command",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Слу'шайте, э'то синтве'йв!",
+   "a": "Слу'шайте, э'то синтве'йв!",
+   "opts": [
+    "Слу'шайте, э'то синтве'йв!",
+    "Слу'шай, э'то синтве'йв!",
+    "Смотри'те, э'то синтве'йв!",
+    "Смотри', э'то синтве'йв!"
+   ],
+   "en": "Listen, this is synthwave!",
+   "why": "You heard {{слу'шайте}}: {{слу'шай}} plus {{-те}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "___ Paramore! (слу'шать)",
+   "a": "слу'шай",
+   "en": "Listen to Paramore!",
+   "why": "{{слу'шать}} ends in {{-ать}}, so {{слу'шай}}.",
+   "base": "Type the command",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "___, пожа'луйста! (повтори'ть)",
+   "a": "повтори'",
+   "opts": [
+    "повтори'",
+    "повторя'й",
+    "повтори'те"
+   ],
+   "en": "Repeat, please!",
+   "why": "{{повтори'ть}} ends in {{-ить}}, so {{повтори'}}.",
+   "base": "Pick the command",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Games",
+   "s": "Друзья', ___ в игру'! (игра'ть)",
+   "a": "игра'йте",
+   "opts": [
+    "игра'й",
+    "игра'йте",
+    "игра'и"
+   ],
+   "en": "Friends, play the game!",
+   "why": "For a group, {{игра'й}} plus {{-те}} gives {{игра'йте}}.",
+   "base": "Pick the command",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "___ синтве'йв! (включи'ть)",
+   "a": "включи'",
+   "opts": [
+    "включи'",
+    "включа'й",
+    "включи'те"
+   ],
+   "en": "Turn on synthwave!",
+   "why": "{{включи'ть}} ends in {{-ить}}, so {{включи'}}.",
+   "base": "Pick the command",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "☢️ Fallout",
+   "s": "___ две'рь! (открыва'ть)",
+   "a": "открыва'й",
+   "en": "Open the door!",
+   "why": "{{открыва'ть}} ends in {{-ать}}, so {{открыва'й}}.",
+   "base": "Type the command",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Друзья', ___ «Таскма'стер»! (смотре'ть)",
+   "a": "смотри'те",
+   "opts": [
+    "смотри'",
+    "смотри'те",
+    "смо'трите"
+   ],
+   "en": "Friends, watch Taskmaster!",
+   "why": "{{смотри'}} plus {{-те}} gives {{смотри'те}}.",
+   "base": "Pick the command",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "___ бы'стро! (ду'мать)",
+   "a": "ду'май",
+   "opts": [
+    "ду'май",
+    "ду'мать",
+    "ду'мает"
+   ],
+   "en": "Think fast!",
+   "why": "{{ду'мать}} ends in {{-ать}}, so {{ду'май}}.",
+   "base": "Pick the command",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Говори' ме'дленно!",
+   "a": "Говори' ме'дленно!",
+   "opts": [
+    "Говори' ме'дленно!",
+    "Говори'те ме'дленно!",
+    "Слу'шай ме'дленно!",
+    "Смотри' ме'дленно!"
+   ],
+   "en": "Speak slowly!",
+   "why": "You heard {{говори'}}: {{говори'ть}} ends in {{-ить}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "📖 Basics",
+   "s": "___ ме'дленно! (чита'ть)",
+   "a": "чита'й",
+   "en": "Read slowly!",
+   "why": "{{чита'ть}} ends in {{-ать}}, so {{чита'й}}.",
+   "base": "Type the command",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "👵 Family",
+   "s": "___ у ба'бушки! (спроси'ть)",
+   "a": "спроси'",
+   "en": "Ask grandma!",
+   "why": "{{спроси'ть}} ends in {{-ить}}, so {{спроси'}}.",
+   "base": "Type the command",
+   "voice": "irina"
+  }
+ ]
+}

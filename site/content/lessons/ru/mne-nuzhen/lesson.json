@@ -1,0 +1,302 @@
+{
+ "id": "mne-nuzhen",
+ "language": "ru",
+ "title": "Мне ну'жен стимпа'к: I need",
+ "pattern": "Мне ну'жен / нужна' / ну'жно / нужны' (matches the thing you need)",
+ "blurb": "Say what you need, from a Stimpak to a bucket. One short word that matches the thing.",
+ "tags": [
+  "Fallout",
+  "Castlevania",
+  "Metroid",
+  "Taskmaster",
+  "Groceries"
+ ],
+ "hintLabel": "Thing",
+ "learn": [
+  "<div class='card'><h2>Мне ну'жен... means I need...</h2>\n<p>To say <b>I need</b>, use {{мне}} (to me) plus a word that matches the thing you need. Just learn {{мне}} as a block for now.</p>\n<table><tr><th>Thing is</th><th>Say</th><th>Example</th></tr>\n<tr><td>masculine</td><td>{{ну'жен}}</td><td>{{Мне ну'жен щит.|p}}</td></tr>\n<tr><td>feminine</td><td>{{нужна'}}</td><td>{{Мне нужна' ка'рта.|p}}</td></tr>\n<tr><td>neuter</td><td>{{ну'жно}}</td><td>{{Мне ну'жно ведро'.|p}}</td></tr>\n<tr><td>plural</td><td>{{нужны'}}</td><td>{{Мне нужны' кры'шки.|p}}</td></tr></table></div>",
+  "<div class='card'><h2>The thing stays as you know it</h2>\n<p>Notice the thing is in its normal dictionary form: {{щит}}, {{ка'рта}}, {{кры'шки}}. No new endings to learn here, only the little word before it changes.</p>\n<div class='note'>Stress moves: {{ну'жен}}, {{ну'жно}} on the first syllable, but {{нужна'}} and {{нужны'}} on the last.</div></div>",
+  "<div class='card'><h2>Try it with a friend</h2>\n<ul class='tight'><li>{{Тебе' ну'жен стимпа'к?|p}} <span class='muted'>Do you need a Stimpak?</span></li>\n<li>{{Мне ну'жно молоко'.|p}} <span class='muted'>I need milk.</span></li></ul>\n<p>{{тебе'}} means to you, for a friend. Same word after it.</p></div>"
+ ],
+ "wordsTitle": "What I need",
+ "wordsSub": "Tap ▶ to hear the form, then the phrase.",
+ "wordCols": [
+  "Form",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "ну'жен",
+   "Мне ну'жен стимпа'к",
+   "I need a Stimpak · Fallout"
+  ],
+  [
+   "ну'жен",
+   "Мне ну'жен щит",
+   "I need a shield · Castlevania"
+  ],
+  [
+   "нужна'",
+   "Мне нужна' ка'рта",
+   "I need a map · Outer Worlds"
+  ],
+  [
+   "нужна'",
+   "Мне нужна' ла'мпа",
+   "I need a lamp · Disney"
+  ],
+  [
+   "ну'жно",
+   "Мне ну'жно молоко'",
+   "I need milk · Groceries"
+  ],
+  [
+   "ну'жно",
+   "Мне ну'жно ведро'",
+   "I need a bucket · Taskmaster"
+  ],
+  [
+   "ну'жно",
+   "Мне ну'жно ору'жие",
+   "I need a weapon · Fallout"
+  ],
+  [
+   "нужны'",
+   "Мне нужны' кры'шки",
+   "I need bottle caps · Fallout"
+  ],
+  [
+   "нужны'",
+   "Мне нужны' ра'кеты",
+   "I need missiles · Metroid"
+  ],
+  [
+   "нужны'",
+   "Мне нужны' джи'нсы",
+   "I need jeans · Grunge"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Мне ___ стимпа'к.",
+   "a": "ну'жен",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a Stimpak.",
+   "why": "{{стимпа'к}} is masculine, so {{ну'жен}}.",
+   "base": "Pick the form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Мне ___ ка'рта.",
+   "a": "нужна'",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a map.",
+   "why": "{{ка'рта}} is feminine, so {{нужна'}}.",
+   "base": "Pick the form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Мне ___ молоко'.",
+   "a": "ну'жно",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need milk.",
+   "why": "{{молоко'}} is neuter, so {{ну'жно}}.",
+   "base": "Pick the form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Мне ___ кры'шки.",
+   "a": "нужны'",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need bottle caps.",
+   "why": "{{кры'шки}} is plural, so {{нужны'}}.",
+   "base": "Pick the form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Мне нужна' ла'мпа.",
+   "a": "Мне нужна' ла'мпа.",
+   "opts": [
+    "Мне нужна' ла'мпа.",
+    "Мне ну'жен ла'мпа.",
+    "Мне нужны' ла'мпы.",
+    "Мне ну'жно ла'мпа."
+   ],
+   "en": "I need a lamp.",
+   "why": "You heard {{нужна'}} with the feminine {{ла'мпа}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Мне ___ щит.",
+   "a": "ну'жен",
+   "en": "I need a shield.",
+   "why": "{{щит}} is masculine, so {{ну'жен}}.",
+   "base": "Type the form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Мне ___ ра'кеты.",
+   "a": "нужны'",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need missiles.",
+   "why": "{{ра'кеты}} is plural, so {{нужны'}}.",
+   "base": "Pick the form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🥤 Fallout",
+   "s": "Мне ___ «Ну'ка-Ко'ла».",
+   "a": "нужна'",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a Nuka-Cola.",
+   "why": "{{ко'ла}} is feminine, so {{нужна'}}.",
+   "base": "Pick the form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Мне ___ ведро'.",
+   "a": "ну'жно",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a bucket.",
+   "why": "{{ведро'}} is neuter, so {{ну'жно}}.",
+   "base": "Pick the form",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🍎 Groceries",
+   "s": "Мне ___ я'блоки.",
+   "a": "нужны'",
+   "en": "I need apples.",
+   "why": "{{я'блоки}} is plural, so {{нужны'}}.",
+   "base": "Type the form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Мне ___ ко'рабль.",
+   "a": "ну'жен",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a ship.",
+   "why": "{{ко'рабль}} is masculine, so {{ну'жен}}.",
+   "base": "Pick the form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Мне ну'жно ведро'.",
+   "a": "Мне ну'жно ведро'.",
+   "opts": [
+    "Мне ну'жно ведро'.",
+    "Мне нужна' ведро'.",
+    "Мне ну'жен ведро'.",
+    "Мне нужны' вёдра."
+   ],
+   "en": "I need a bucket.",
+   "why": "You heard {{ну'жно}} with the neuter {{ведро'}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "Мне ___ гита'ра.",
+   "a": "нужна'",
+   "en": "I need a guitar.",
+   "why": "{{гита'ра}} is feminine, so {{нужна'}}.",
+   "base": "Type the form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Мне ___ ору'жие.",
+   "a": "ну'жно",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need a weapon.",
+   "why": "{{ору'жие}} is neuter, so {{ну'жно}}.",
+   "base": "Pick the form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎤 Grunge",
+   "s": "Мне ___ джи'нсы.",
+   "a": "нужны'",
+   "opts": [
+    "ну'жен",
+    "нужна'",
+    "ну'жно",
+    "нужны'"
+   ],
+   "en": "I need jeans.",
+   "why": "{{джи'нсы}} is plural, so {{нужны'}}.",
+   "base": "Pick the form",
+   "voice": "dmitri"
+  }
+ ]
+}

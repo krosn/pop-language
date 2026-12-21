@@ -1,0 +1,292 @@
+{
+ "id": "vo-skolko",
+ "language": "ru",
+ "title": "Во ско'лько?: at what time",
+ "pattern": "в + hour: в час, в два часа', в пять часо'в",
+ "blurb": "Say when the show, the concert or the store opens. The word for hour changes with the number.",
+ "tags": [
+  "Taskmaster",
+  "Castlevania",
+  "Fallout",
+  "Pop punk",
+  "Groceries"
+ ],
+ "hintLabel": "Time",
+ "learn": [
+  "<div class='card'><h2>Во ско'лько? means at what time?</h2>\n<p>To say <b>at</b> a time, use {{в}} plus the hour. The word {{час}} (hour) changes with the number, and you only need three shapes.</p>\n<table><tr><th>Number</th><th>Word</th><th>Example</th></tr>\n<tr><td>1</td><td>{{час}}</td><td>{{в час|p}}</td></tr>\n<tr><td>2, 3, 4</td><td>{{часа'}}</td><td>{{в три часа'|p}}</td></tr>\n<tr><td>5 and up</td><td>{{часо'в}}</td><td>{{в пять часо'в|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Why three shapes?</h2>\n<p>Russian counts small numbers differently from big ones. After 2, 3 and 4 you get {{-а}}, like the {{два слона'}} you may remember. From 5 up it is {{часо'в}}.</p>\n<p>You do not need the grammar name. Just match the number to the shape.</p></div>",
+  "<div class='card'><h2>Putting it in a sentence</h2>\n<ul class='tight'><li>{{«Таскма'стер» начина'ется в во'семь часо'в.|p}} <span class='muted'>Taskmaster starts at eight.</span></li>\n<li>{{Конце'рт в три часа'.|p}} <span class='muted'>The concert is at three.</span></li>\n<li>{{Встре'ча в час.|p}} <span class='muted'>The meeting is at one.</span></li></ul>\n<div class='note'>11 and 12 are still big numbers: {{в оди'ннадцать часо'в}}, {{в двена'дцать часо'в}}.</div></div>"
+ ],
+ "wordsTitle": "At what time",
+ "wordsSub": "Tap ▶ to hear the hour, then the phrase.",
+ "wordCols": [
+  "Hour",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "час",
+   "Встре'ча в час",
+   "The meeting is at 1:00 · Basics"
+  ],
+  [
+   "два часа'",
+   "Фильм в два часа'",
+   "The film is at 2:00 · Disney"
+  ],
+  [
+   "три часа'",
+   "Игра' в три часа'",
+   "The game is at 3:00 · Castlevania"
+  ],
+  [
+   "четы'ре часа'",
+   "У'жин в четы'ре часа'",
+   "Dinner is at 4:00 · Groceries"
+  ],
+  [
+   "пять часо'в",
+   "Ста'рт в пять часо'в",
+   "The start is at 5:00"
+  ],
+  [
+   "шесть часо'в",
+   "«Fallout» в шесть часо'в",
+   "Fallout is at 6:00 · Fallout"
+  ],
+  [
+   "семь часо'в",
+   "Конце'рт в семь часо'в",
+   "The concert is at 7:00 · Pop punk"
+  ],
+  [
+   "во'семь часо'в",
+   "«Таскма'стер» в во'семь часо'в",
+   "Taskmaster is at 8:00 · Taskmaster"
+  ],
+  [
+   "де'сять часо'в",
+   "Магази'н закрыва'ется в де'сять часо'в",
+   "The store closes at 10:00 · Groceries"
+  ],
+  [
+   "оди'ннадцать часо'в",
+   "Дидже'й игра'ет в оди'ннадцать часо'в",
+   "The DJ plays at 11:00 · Synthwave"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "«Таскма'стер» начина'ется в во'семь ___.",
+   "a": "часо'в",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "Taskmaster starts at eight oclock.",
+   "why": "{{во'семь}} is 5 or more, so {{часо'в}}.",
+   "base": "Pick the word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🥚 Basics",
+   "s": "Встре'ча в ___.",
+   "a": "час",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The meeting is at one oclock.",
+   "why": "One oclock is just {{в час}}. No number needed.",
+   "base": "Pick the word for 1:00",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Игра' начина'ется в три ___.",
+   "a": "часа'",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The game starts at three oclock.",
+   "why": "{{три}} is 2 to 4, so {{часа'}}.",
+   "base": "Pick the word",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Конце'рт в шесть часо'в.",
+   "a": "Конце'рт в шесть часо'в.",
+   "opts": [
+    "Конце'рт в шесть часо'в.",
+    "Конце'рт в три часа'.",
+    "Конце'рт в оди'н час.",
+    "Конце'рт в пять часо'в."
+   ],
+   "en": "The concert is at six oclock.",
+   "why": "You heard {{шесть часо'в}}: 5 or more.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🥘 Groceries",
+   "s": "У'жин в четы'ре ___.",
+   "a": "часа'",
+   "en": "Dinner is at four oclock.",
+   "why": "{{четы'ре}} is 2 to 4, so {{часа'}}.",
+   "base": "Type the word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Сериа'л «Fallout» начина'ется в шесть ___.",
+   "a": "часо'в",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The Fallout series starts at six oclock.",
+   "why": "{{шесть}} is 5 or more, so {{часо'в}}.",
+   "base": "Pick the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Мультфи'льм начина'ется в два ___.",
+   "a": "часа'",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The cartoon starts at two oclock.",
+   "why": "{{два}} is 2 to 4, so {{часа'}}.",
+   "base": "Pick the word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🥋 King of the Hill",
+   "s": "«Коро'ль холма'» начина'ется в ___.",
+   "a": "час",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "King of the Hill starts at one oclock.",
+   "why": "One oclock is {{в час}}.",
+   "base": "Pick the word for 1:00",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Игра' в де'сять ___.",
+   "a": "часо'в",
+   "en": "The game is at ten oclock.",
+   "why": "{{де'сять}} is 5 or more, so {{часо'в}}.",
+   "base": "Type the word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Outer Worlds",
+   "s": "Стрим по «The Outer Worlds» в четы'ре ___.",
+   "a": "часа'",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The Outer Worlds stream is at four oclock.",
+   "why": "{{четы'ре}} is 2 to 4, so {{часа'}}.",
+   "base": "Pick the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Фильм в два часа'.",
+   "a": "Фильм в два часа'.",
+   "opts": [
+    "Фильм в два часа'.",
+    "Фильм в пять часо'в.",
+    "Фильм в час.",
+    "Фильм в четы'ре часа'."
+   ],
+   "en": "The film is at two oclock.",
+   "why": "You heard {{два часа'}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Дидже'й игра'ет в оди'ннадцать ___.",
+   "a": "часо'в",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The DJ plays at eleven oclock.",
+   "why": "{{оди'ннадцать}} is a big number, so {{часо'в}}.",
+   "base": "Pick the word",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "Конце'рт Paramore в три ___.",
+   "a": "часа'",
+   "en": "The Paramore concert is at three oclock.",
+   "why": "{{три}} is 2 to 4, so {{часа'}}.",
+   "base": "Type the word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Магази'н закрыва'ется в де'вять ___.",
+   "a": "часо'в",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The store closes at nine oclock.",
+   "why": "{{де'вять}} is 5 or more, so {{часо'в}}.",
+   "base": "Pick the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚆 Moscow",
+   "s": "Электри'чка в Москву' отхо'дит в ___.",
+   "a": "час",
+   "opts": [
+    "час",
+    "часа'",
+    "часо'в"
+   ],
+   "en": "The commuter train to Moscow leaves at one oclock.",
+   "why": "One oclock is {{в час}}.",
+   "base": "Pick the word for 1:00",
+   "voice": "irina"
+  }
+ ]
+}

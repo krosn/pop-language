@@ -1,0 +1,292 @@
+{
+ "id": "khorosho-adverbs",
+ "language": "ru",
+ "title": "Хорошо': how you do it",
+ "pattern": "Adjective -ый / -ой → adverb -о (хоро'ший → хорошо', бы'стрый → бы'стро)",
+ "blurb": "Say how someone plays, sings or fights. Swap the adjective ending for -о and tell the two apart.",
+ "tags": [
+  "Metroid",
+  "Castlevania",
+  "Pop punk",
+  "Disney",
+  "Synthwave"
+ ],
+ "hintLabel": "Word",
+ "learn": [
+  "<div class='card'><h2>Adjective says what, adverb says how</h2>\n<p>An adjective describes a thing: {{бы'стрый игро'к}} (a fast player). An adverb describes an action: {{бы'стро игра'ет}} (plays fast).</p>\n<p>The adverb is easy: drop the adjective ending and add {{-о}}.</p>\n<table><tr><th>Adjective</th><th>Adverb</th></tr>\n<tr><td>{{бы'стрый}}</td><td>{{бы'стро|p}}</td></tr>\n<tr><td>{{ме'дленный}}</td><td>{{ме'дленно|p}}</td></tr>\n<tr><td>{{краси'вый}}</td><td>{{краси'во|p}}</td></tr>\n<tr><td>{{гро'мкий}}</td><td>{{гро'мко|p}}</td></tr></table></div>",
+  "<div class='card'><h2>Two irregular friends</h2>\n<p>Two very common ones shift their shape a bit:</p>\n<ul class='tight'><li>{{хоро'ший}} → {{хорошо'|p}} <span class='muted'>good, well</span></li>\n<li>{{плохо'й}} → {{пло'хо|p}} <span class='muted'>bad, badly</span></li></ul>\n<div class='note'>The adverb never changes for gender or number. {{хорошо'}} is the same for everyone.</div></div>",
+  "<div class='card'><h2>Which one do I need?</h2>\n<p>Ask yourself: is the word describing a <b>thing</b> or an <b>action</b>?</p>\n<ul class='tight'><li>{{Э'то хоро'шая игра'.|p}} <span class='muted'>This is a good game (thing).</span></li>\n<li>{{Он хорошо' игра'ет.|p}} <span class='muted'>He plays well (action).</span></li></ul></div>"
+ ],
+ "wordsTitle": "How you do it",
+ "wordsSub": "Tap ▶ to hear the adverb, then the phrase.",
+ "wordCols": [
+  "Adverb",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "хорошо'",
+   "Ариэ'ль хорошо' поёт",
+   "Ariel sings well · Disney"
+  ],
+  [
+   "пло'хо",
+   "Он пло'хо игра'ет",
+   "He plays badly · Basics"
+  ],
+  [
+   "бы'стро",
+   "Са'мус бы'стро бе'гает",
+   "Samus runs fast · Metroid"
+  ],
+  [
+   "ме'дленно",
+   "Он ме'дленно говори'т",
+   "He speaks slowly · Basics"
+  ],
+  [
+   "гро'мко",
+   "Панк-рок игра'ют гро'мко",
+   "Punk rock is played loud · Pop punk"
+  ],
+  [
+   "ти'хо",
+   "Дидже' игра'ет ти'хо",
+   "The DJ plays quietly · Synthwave"
+  ],
+  [
+   "краси'во",
+   "Алука'рд краси'во дерётся",
+   "Alucard fights beautifully · Castlevania"
+  ],
+  [
+   "интере'сно",
+   "Э'то интере'сно",
+   "This is interesting · Basics"
+  ],
+  [
+   "ве'село",
+   "В «Таскма'стере» всем ве'село",
+   "Everyone has fun in Taskmaster · Taskmaster"
+  ],
+  [
+   "споко'йно",
+   "Споко'йно, э'то про'сто игра'",
+   "Calm down, it is just a game · Basics"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Са'мус ___ бе'гает.",
+   "a": "бы'стро",
+   "opts": [
+    "бы'стрый",
+    "бы'стро",
+    "бы'страя"
+   ],
+   "en": "Samus runs fast.",
+   "why": "{{бе'гает}} is an action, so the adverb {{бы'стро}}.",
+   "base": "Adjective or adverb?",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "У меня' ___ ра'дио.",
+   "a": "хоро'шее",
+   "opts": [
+    "хорошо'",
+    "хоро'шее",
+    "хоро'ший"
+   ],
+   "en": "I have a good radio.",
+   "why": "{{ра'дио}} is a thing, so the adjective {{хоро'шее}} (neuter).",
+   "base": "Adjective or adverb?",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Панк-рок игра'ют ___.",
+   "a": "гро'мко",
+   "opts": [
+    "гро'мкий",
+    "гро'мкая",
+    "гро'мко"
+   ],
+   "en": "Punk rock is played loud.",
+   "why": "{{игра'ют}} is an action, so the adverb {{гро'мко}}.",
+   "base": "Adjective or adverb?",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ игра'. (интере'сный)",
+   "a": "интере'сная",
+   "en": "This is an interesting game.",
+   "why": "{{игра'}} is a thing and feminine, so {{интере'сная}}.",
+   "base": "Type the adjective",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Он хорошо' игра'ет.",
+   "a": "Он хорошо' игра'ет.",
+   "opts": [
+    "Он хорошо' игра'ет.",
+    "Он хоро'ший игро'к.",
+    "Он пло'хо игра'ет.",
+    "Он бы'стро игра'ет."
+   ],
+   "en": "He plays well.",
+   "why": "You heard the adverb {{хорошо'}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🧞 Disney",
+   "s": "Ариэ'ль ___ поёт. (хоро'ший)",
+   "a": "хорошо'",
+   "en": "Ariel sings well.",
+   "why": "{{поёт}} is an action, so the adverb {{хорошо'}}.",
+   "base": "Type the adverb",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "У Алука'рда ___ меч.",
+   "a": "краси'вый",
+   "opts": [
+    "краси'вый",
+    "краси'во",
+    "краси'вая"
+   ],
+   "en": "Alucard has a beautiful sword.",
+   "why": "{{меч}} is a masculine thing, so the adjective {{краси'вый}}.",
+   "base": "Adjective or adverb?",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Дидже' игра'ет ___.",
+   "a": "ти'хо",
+   "opts": [
+    "ти'хий",
+    "ти'хая",
+    "ти'хо"
+   ],
+   "en": "The DJ plays quietly.",
+   "why": "{{игра'ет}} is an action, so the adverb {{ти'хо}}.",
+   "base": "Adjective or adverb?",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Э'то ___ «Феррари».",
+   "a": "бы'стрый",
+   "opts": [
+    "бы'стро",
+    "бы'стрый",
+    "бы'страя"
+   ],
+   "en": "This is a fast Ferrari.",
+   "why": "{{Феррари}} is a masculine thing, so {{бы'стрый}}.",
+   "base": "Adjective or adverb?",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "🎮 Games",
+   "s": "Она' ___ игра'ет. (плохо'й)",
+   "a": "пло'хо",
+   "en": "She plays badly.",
+   "why": "{{игра'ет}} is an action, so the adverb {{пло'хо}}.",
+   "base": "Type the adverb",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Э'то ___ шоу.",
+   "a": "весёлое",
+   "opts": [
+    "ве'село",
+    "весёлое",
+    "весёлый"
+   ],
+   "en": "This is a fun show.",
+   "why": "{{шоу}} is a thing (neuter), so {{весёлое}}.",
+   "base": "Adjective or adverb?",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Он ___ говори'т по-ру'сски.",
+   "a": "ме'дленно",
+   "opts": [
+    "ме'дленный",
+    "ме'дленно",
+    "ме'дленная"
+   ],
+   "en": "He speaks Russian slowly.",
+   "why": "{{говори'т}} is an action, so the adverb {{ме'дленно}}.",
+   "base": "Adjective or adverb?",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'то краси'вая пе'сня.",
+   "a": "Э'то краси'вая пе'сня.",
+   "opts": [
+    "Э'то краси'вая пе'сня.",
+    "Она' краси'во поёт.",
+    "Э'то краси'вый го'род.",
+    "Э'то краси'вое мо'ре."
+   ],
+   "en": "This is a beautiful song.",
+   "why": "You heard the adjective {{краси'вая}} with the feminine {{пе'сня}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎤 80s pop",
+   "s": "Пе'сня «Take On Me» звучи'т ___.",
+   "a": "хорошо'",
+   "opts": [
+    "хоро'шая",
+    "хорошо'",
+    "хоро'ший"
+   ],
+   "en": "Take On Me sounds good.",
+   "why": "{{звучи'т}} is an action, so the adverb {{хорошо'}}.",
+   "base": "Adjective or adverb?",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Games",
+   "s": "Он ___ игро'к.",
+   "a": "хоро'ший",
+   "opts": [
+    "хорошо'",
+    "хоро'ший",
+    "хоро'шая"
+   ],
+   "en": "He is a good player.",
+   "why": "{{игро'к}} is a masculine thing, so {{хоро'ший}}.",
+   "base": "Adjective or adverb?",
+   "voice": "ruslan"
+  }
+ ]
+}

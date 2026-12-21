@@ -1,0 +1,292 @@
+{
+ "id": "vy-khotite",
+ "language": "ru",
+ "title": "Вы игра'ете: the polite form",
+ "pattern": "вы + -ете / -ите (ты -ешь / -ишь becomes вы -ете / -ите)",
+ "blurb": "Talk to a relative, a shopkeeper or a group. Turn ты forms into вы forms with one new ending.",
+ "tags": [
+  "Metroid",
+  "Taskmaster",
+  "Pop punk",
+  "Synthwave",
+  "Groceries"
+ ],
+ "hintLabel": "Verb",
+ "learn": [
+  "<div class='card'><h2>Ты and вы</h2>\n<p>Russian has two ways to say you. {{ты}} is for one friend or family member you know well. {{вы}} is for a group, and also for one person you should be polite to, like an older relative you have just met or a shopkeeper.</p>\n<p>The ending of the verb changes with it. You already know {{ты -ешь}} and {{ты -ишь}}. For {{вы}}, swap the {{-ь}} part for {{-те}}.</p></div>",
+  "<div class='card'><h2>-ешь becomes -ете, -ишь becomes -ите</h2>\n<table><tr><th>ты</th><th>вы</th></tr>\n<tr><td>{{ты игра'ешь}}</td><td>{{вы игра'ете|p}}</td></tr>\n<tr><td>{{ты слу'шаешь}}</td><td>{{вы слу'шаете|p}}</td></tr>\n<tr><td>{{ты смо'тришь}}</td><td>{{вы смо'трите|p}}</td></tr>\n<tr><td>{{ты лю'бишь}}</td><td>{{вы лю'бите|p}}</td></tr></table>\n<div class='note'>The stress stays on the same syllable as in the ты form.</div></div>",
+  "<div class='card'><h2>A few for a polite chat</h2>\n<ul class='tight'><li>{{Вы говори'те по-ру'сски?|p}} <span class='muted'>Do you speak Russian?</span></li>\n<li>{{Вы зна'ете э'ту пе'сню?|p}} <span class='muted'>Do you know this song?</span></li></ul>\n<p>Your relatives in Moscow may use {{вы}} with someone they just met, and {{ты}} with you.</p></div>"
+ ],
+ "wordsTitle": "Вы forms",
+ "wordsSub": "Tap ▶ to hear the verb, then the phrase.",
+ "wordCols": [
+  "Verb",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "игра'ть",
+   "Вы игра'ете в «Метро'ид»?",
+   "Do you play Metroid? · Metroid"
+  ],
+  [
+   "смотре'ть",
+   "Вы смо'трите «Таскма'стер»?",
+   "Do you watch Taskmaster? · Taskmaster"
+  ],
+  [
+   "слу'шать",
+   "Вы слу'шаете синтве'йв?",
+   "Do you listen to synthwave? · Synthwave"
+  ],
+  [
+   "люби'ть",
+   "Вы лю'бите Fall Out Boy?",
+   "Do you like Fall Out Boy? · Pop punk"
+  ],
+  [
+   "чита'ть",
+   "Вы чита'ете эти'кетку?",
+   "Do you read the label? · Groceries"
+  ],
+  [
+   "де'лать",
+   "Что вы де'лаете?",
+   "What are you doing? · Basics"
+  ],
+  [
+   "говори'ть",
+   "Вы говори'те по-ру'сски?",
+   "Do you speak Russian? · Basics"
+  ],
+  [
+   "знать",
+   "Вы зна'ете «Zombie»?",
+   "Do you know Zombie? · Grunge"
+  ],
+  [
+   "гото'вить",
+   "Вы гото'вите борщ?",
+   "Do you cook borscht? · Groceries"
+  ],
+  [
+   "покупа'ть",
+   "Вы покупа'ете ква'с?",
+   "Do you buy kvass? · Groceries"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Вы ___ в «Метро'ид»?",
+   "a": "игра'ете",
+   "opts": [
+    "игра'ешь",
+    "игра'ете",
+    "игра'ю"
+   ],
+   "en": "Do you play Metroid?",
+   "why": "{{вы}} gets {{-ете}} on this {{-ешь}} verb.",
+   "base": "Pick the вы form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Вы ___ «Таскма'стер»?",
+   "a": "смо'трите",
+   "opts": [
+    "смо'тришь",
+    "смо'трите",
+    "смо'трят"
+   ],
+   "en": "Do you watch Taskmaster?",
+   "why": "{{смо'тришь}} becomes {{смо'трите}}.",
+   "base": "Pick the вы form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Вы ___ синтве'йв?",
+   "a": "слу'шаете",
+   "opts": [
+    "слу'шаешь",
+    "слу'шаете",
+    "слу'шаю"
+   ],
+   "en": "Do you listen to synthwave?",
+   "why": "{{слу'шаешь}} becomes {{слу'шаете}}.",
+   "base": "Pick the вы form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Вы ___ Fall Out Boy?",
+   "a": "лю'бите",
+   "opts": [
+    "лю'бишь",
+    "лю'бите",
+    "люблю'"
+   ],
+   "en": "Do you like Fall Out Boy?",
+   "why": "{{лю'бишь}} becomes {{лю'бите}}.",
+   "base": "Pick the вы form",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Вы чита'ете ко'миксы?",
+   "a": "Вы чита'ете ко'миксы?",
+   "opts": [
+    "Вы чита'ете ко'миксы?",
+    "Ты чита'ешь ко'миксы?",
+    "Вы смо'трите ко'миксы?",
+    "Вы покупа'ете ко'миксы?"
+   ],
+   "en": "Do you read comics?",
+   "why": "You heard {{вы чита'ете}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Taskmaster",
+   "s": "Что вы ___ в «Таскма'стере»?",
+   "a": "де'лаете",
+   "opts": [
+    "де'лаешь",
+    "де'лаете",
+    "де'лают"
+   ],
+   "en": "What do you do in Taskmaster?",
+   "why": "{{де'лаешь}} becomes {{де'лаете}}.",
+   "base": "Pick the вы form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🇷🇺 Basics",
+   "s": "Вы ___ по-ру'сски? (говори'ть)",
+   "a": "говори'те",
+   "en": "Do you speak Russian?",
+   "why": "{{говори'ть}} gives {{ты говори'шь}} and {{вы говори'те}}.",
+   "base": "Type the вы form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🥫 Groceries",
+   "s": "Вы ___ эти'кетку?",
+   "a": "чита'ете",
+   "opts": [
+    "чита'ешь",
+    "чита'ете",
+    "чита'ют"
+   ],
+   "en": "Do you read the label?",
+   "why": "{{чита'ешь}} becomes {{чита'ете}}.",
+   "base": "Pick the вы form",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥘 Groceries",
+   "s": "Вы ___ борщ?",
+   "a": "гото'вите",
+   "opts": [
+    "гото'вишь",
+    "гото'вите",
+    "гото'вят"
+   ],
+   "en": "Do you cook borscht?",
+   "why": "{{гото'вишь}} becomes {{гото'вите}}.",
+   "base": "Pick the вы form",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Grunge",
+   "s": "Вы ___ «Zombie»? (знать)",
+   "a": "зна'ете",
+   "en": "Do you know Zombie?",
+   "why": "{{знать}} gives {{ты зна'ешь}} and {{вы зна'ете}}.",
+   "base": "Type the вы form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Вы ___ Дра'кулу?",
+   "a": "ви'дите",
+   "opts": [
+    "ви'дишь",
+    "ви'дите",
+    "ви'дят"
+   ],
+   "en": "Do you see Dracula?",
+   "why": "{{ви'дишь}} becomes {{ви'дите}}.",
+   "base": "Pick the вы form",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Вы ___ ква'с?",
+   "a": "покупа'ете",
+   "opts": [
+    "покупа'ешь",
+    "покупа'ете",
+    "покупа'ют"
+   ],
+   "en": "Do you buy kvass?",
+   "why": "{{покупа'ешь}} becomes {{покупа'ете}}.",
+   "base": "Pick the вы form",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Вы гото'вите борщ?",
+   "a": "Вы гото'вите борщ?",
+   "opts": [
+    "Вы гото'вите борщ?",
+    "Ты гото'вишь борщ?",
+    "Вы покупа'ете борщ?",
+    "Вы гото'вите суп?"
+   ],
+   "en": "Do you cook borscht?",
+   "why": "You heard {{вы гото'вите}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🌊 Basics",
+   "s": "Вы ___ мо'ре? (люби'ть)",
+   "a": "лю'бите",
+   "en": "Do you love the sea?",
+   "why": "{{люби'ть}} gives {{ты лю'бишь}} and {{вы лю'бите}}.",
+   "base": "Type the вы form",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Вы ___ па'узу?",
+   "a": "де'лаете",
+   "opts": [
+    "де'лаешь",
+    "де'лаете",
+    "де'лают"
+   ],
+   "en": "Do you take a break?",
+   "why": "{{де'лаешь}} becomes {{де'лаете}}.",
+   "base": "Pick the вы form",
+   "voice": "irina"
+  }
+ ]
+}
