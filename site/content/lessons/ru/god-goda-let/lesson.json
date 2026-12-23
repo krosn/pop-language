@@ -1,0 +1,307 @@
+{
+ "id": "god-goda-let",
+ "language": "ru",
+ "title": "Год, го'да, лет: how old",
+ "pattern": "1 год, 2-4 го'да, 5+ лет (and 11-14 лет)",
+ "blurb": "Say how old someone is, or how long ago something came out. Years have three shapes.",
+ "tags": [
+  "Metroid",
+  "Fallout",
+  "Castlevania",
+  "Disney",
+  "Basics"
+ ],
+ "hintLabel": "Years",
+ "learn": [
+  "<div class='card'><h2>Three shapes for years</h2>\n<p>The word for <b>year</b> changes with the last number you say. Only three shapes to learn.</p>\n<table><tr><th>Ends in</th><th>Word</th><th>Example</th></tr>\n<tr><td>1</td><td>{{год}}</td><td>{{оди'н год|p}}</td></tr>\n<tr><td>2, 3, 4</td><td>{{го'да}}</td><td>{{три го'да|p}}</td></tr>\n<tr><td>5 to 0</td><td>{{лет}}</td><td>{{пять лет|p}}</td></tr></table>\n<p>Only the <b>last</b> word counts: {{два'дцать оди'н год}}, {{три'дцать три го'да}}, {{со'рок лет}}.</p></div>",
+  "<div class='card'><h2>The exception: 11 to 14</h2>\n<p>The teens are always {{лет}}, even though they end in 1, 2, 3 or 4.</p>\n<ul class='tight'><li>{{оди'ннадцать лет|p}}</li><li>{{двена'дцать лет|p}}</li><li>{{четы'рнадцать лет|p}}</li></ul>\n<div class='note'>So {{два'дцать два го'да}} (22) but {{двена'дцать лет}} (12).</div></div>",
+  "<div class='card'><h2>Saying your age</h2>\n<p>Age uses {{мне}} (to me) and {{тебе'}} (to you) with no verb. Learn these as blocks.</p>\n<ul class='tight'><li>{{Мне три'дцать оди'н год.|p}} <span class='muted'>I am 31.</span></li>\n<li>{{Ей два'дцать два го'да.|p}} <span class='muted'>She is 22.</span></li>\n<li>{{Ему' со'рок лет.|p}} <span class='muted'>He is 40.</span></li>\n<li>{{Ско'лько тебе' лет?|p}} <span class='muted'>How old are you?</span></li></ul>\n<p>Use {{Ско'лько вам лет?}} to be polite. After {{ско'лько}} and {{мно'го}}, always {{лет}}.</p></div>"
+ ],
+ "wordsTitle": "Years",
+ "wordsSub": "Tap ▶ to hear the number, then the phrase.",
+ "wordCols": [
+  "Number",
+  "In a phrase"
+ ],
+ "words": [
+  [
+   "оди'н год",
+   "Мне два'дцать оди'н год",
+   "I am 21 · Basics"
+  ],
+  [
+   "два го'да",
+   "Сериа'лу «Fallout» два го'да",
+   "The Fallout series is 2 years old · Fallout"
+  ],
+  [
+   "три го'да",
+   "Ма'льчику три го'да",
+   "The boy is 3 · Basics"
+  ],
+  [
+   "четы'ре го'да",
+   "Мое'й игре' четы'ре го'да",
+   "My game is 4 years old · Games"
+  ],
+  [
+   "пять лет",
+   "Пять лет назад",
+   "Five years ago · Basics"
+  ],
+  [
+   "со'рок лет",
+   "Игре' «Метро'ид» со'рок лет",
+   "Metroid is 40 years old · Metroid"
+  ],
+  [
+   "шестна'дцать лет",
+   "Ариэ'ли шестна'дцать лет",
+   "Ariel is 16 · Disney"
+  ],
+  [
+   "пятьсо'т лет",
+   "Вампи'ру пятьсо'т лет",
+   "The vampire is 500 · Castlevania"
+  ],
+  [
+   "мно'го лет",
+   "Он живёт здесь мно'го лет",
+   "He has lived here many years · Basics"
+  ],
+  [
+   "Ско'лько лет?",
+   "Ско'лько тебе' лет?",
+   "How old are you? · Basics"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Вампи'ру пятьсо'т ___.",
+   "a": "лет",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The vampire is five hundred years old.",
+   "why": "{{пятьсо'т}} ends in the big-number group, so {{лет}}.",
+   "base": "Pick the word for years",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Мне два'дцать оди'н ___.",
+   "a": "год",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "I am twenty-one.",
+   "why": "The last word is {{оди'н}}, so {{год}}.",
+   "base": "Pick the word for years",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Ему' три'дцать три ___.",
+   "a": "го'да",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "He is thirty-three.",
+   "why": "The last word is {{три}}, so {{го'да}}.",
+   "base": "Pick the word for years",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧞 Disney",
+   "s": "Ариэ'ли шестна'дцать ___.",
+   "a": "лет",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "Ariel is sixteen.",
+   "why": "Teens are always {{лет}}.",
+   "base": "Pick the word for years",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Мое'й игре' четы'ре го'да.",
+   "a": "Мое'й игре' четы'ре го'да.",
+   "opts": [
+    "Мое'й игре' четы'ре го'да.",
+    "Мое'й игре' пять лет.",
+    "Мое'й игре' оди'н год.",
+    "Мое'й игре' четы'рнадцать лет."
+   ],
+   "en": "My game is four years old.",
+   "why": "You heard {{четы'ре го'да}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🚗 Basics",
+   "s": "Мое'й ма'шине оди'н ___.",
+   "a": "год",
+   "en": "My car is one year old.",
+   "why": "{{оди'н}} means {{год}}.",
+   "base": "Type the word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚀 Metroid",
+   "s": "Игре' «Метро'ид» со'рок ___.",
+   "a": "лет",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "Metroid is forty years old.",
+   "why": "{{со'рок}} is a big number, so {{лет}}.",
+   "base": "Pick the word for years",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Сериа'лу «Fallout» два ___.",
+   "a": "го'да",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The Fallout series is two years old.",
+   "why": "{{два}} means {{го'да}}.",
+   "base": "Pick the word for years",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Ребёнку четы'рнадцать ___.",
+   "a": "лет",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The kid is fourteen.",
+   "why": "14 is a teen, so {{лет}}, not {{го'да}}.",
+   "base": "Pick the word for years",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🇷🇺 Basics",
+   "s": "Подру'ге два'дцать четы'ре ___.",
+   "a": "го'да",
+   "en": "My friend is twenty-four.",
+   "why": "The last word is {{четы'ре}}, so {{го'да}}.",
+   "base": "Type the word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🐱 Basics",
+   "s": "Коту' оди'н ___.",
+   "a": "год",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The cat is one.",
+   "why": "{{оди'н}} means {{год}}.",
+   "base": "Pick the word for years",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Он живёт здесь мно'го ___.",
+   "a": "лет",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "He has lived here for many years.",
+   "why": "After {{мно'го}} it is always {{лет}}.",
+   "base": "Pick the word for years",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Ма'льчику три ___.",
+   "a": "го'да",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The boy is three.",
+   "why": "{{три}} means {{го'да}}.",
+   "base": "Pick the word for years",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Ему' пятьдеся'т лет.",
+   "a": "Ему' пятьдеся'т лет.",
+   "opts": [
+    "Ему' пятьдеся'т лет.",
+    "Ему' пятьдеся'т оди'н год.",
+    "Ему' пятьдеся'т два го'да.",
+    "Ему' пятна'дцать лет."
+   ],
+   "en": "He is fifty.",
+   "why": "You heard {{пятьдеся'т лет}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌃 Synthwave",
+   "s": "Дидже'ю три'дцать оди'н ___.",
+   "a": "год",
+   "opts": [
+    "год",
+    "го'да",
+    "лет"
+   ],
+   "en": "The DJ is thirty-one.",
+   "why": "The last word is {{оди'н}}, so {{год}}.",
+   "base": "Pick the word for years",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🇷🇺 Basics",
+   "s": "Ско'лько тебе' ___?",
+   "a": "лет",
+   "en": "How old are you?",
+   "why": "After {{ско'лько}} it is always {{лет}}.",
+   "base": "Type the word",
+   "voice": "ruslan"
+  }
+ ]
+}
