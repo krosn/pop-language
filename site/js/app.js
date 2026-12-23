@@ -161,6 +161,7 @@ function practice(ref, L){
   const hintLabel = L.hintLabel || "Dictionary form";
   function start(ix){ queue = ix.slice(); total = ix.length; pos = 0; results = {}; retries = {}; renderQ(); }
   function renderQ(){
+    stopAudio();
     if(pos >= queue.length) return renderDone();
     const i = queue[pos], q = L.ex[i], v = q.voice || LANG.defaultVoice;
     const full = q.say ? st(q.say) : st(q.s).replace("___", st(q.a));
