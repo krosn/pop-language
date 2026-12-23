@@ -1,0 +1,312 @@
+{
+ "id": "dva-stola",
+ "language": "ru",
+ "title": "Два стола', две кни'ги: nouns after 2, 3, 4",
+ "pattern": "2, 3, 4 + noun is not the plural (стол, два стола', столы')",
+ "blurb": "After two, three and four the noun takes a special form. Count Hank Hill's pickups, Nuka-Cola bottles and Castlevania castles.",
+ "tags": [
+  "King of the Hill",
+  "Fallout",
+  "Castlevania",
+  "Pop punk",
+  "Basics"
+ ],
+ "hintLabel": "Noun",
+ "learn": [
+  "<div class='card'><h2>It is not the plural</h2>\n<p>After {{два}}, {{две}}, {{три}} and {{четы'ре}} the noun is <b>not</b> the plural you know. It takes the same form you saw after {{нет}}.</p>\n<table><tr><th>One</th><th>2, 3, 4</th><th>Plain plural</th></tr>\n<tr><td>{{стол}}</td><td>{{два стола'|p}}</td><td>{{столы'|p}}</td></tr>\n<tr><td>{{кот}}</td><td>{{три кота'|p}}</td><td>{{коты'|p}}</td></tr></table>\n<div class='note'>Use the plural for plain \"tables\" and \"cats\". Use the 2, 3, 4 form only right after the number.</div></div>",
+  "<div class='card'><h2>Three simple changes</h2>\n<p>Look at the ending of the one-thing word.</p>\n<table><tr><th>Gender</th><th>One</th><th>2, 3, 4</th></tr>\n<tr><td>masculine: add {{-а}}</td><td>{{пика'п}}</td><td>{{два пика'па|p}}</td></tr>\n<tr><td>feminine: {{-а}} becomes {{-ы}}</td><td>{{гита'ра}}</td><td>{{две гита'ры|p}}</td></tr>\n<tr><td>neuter: {{-о}} becomes {{-а}}</td><td>{{окно'}}</td><td>{{три окна'|p}}</td></tr></table>\n<p>Remember {{два}} and {{оди'н}} from before: {{два}} for masculine and neuter, {{две}} for feminine.</p></div>",
+  "<div class='card'><h2>Small tweaks</h2>\n<ul class='tight'><li>After {{к, г, х, ш, ж, ч, щ}} write {{-и}}, not {{-ы}}: {{две кни'ги|p}}, {{две буты'лки|p}}.</li>\n<li>{{-я}} becomes {{-и}}: {{две пе'сни|p}}, {{две неде'ли|p}}. And neuter {{-е}} becomes {{-я}}: {{два мо'ря|p}}.</li></ul>\n<div class='note'>That is why feminine words like {{кни'ги}} look plural after {{две}}. They are the same shape by coincidence. Masculine words like {{стола'}} show the difference.</div></div>"
+ ],
+ "wordsTitle": "Two, three, four",
+ "wordsSub": "Tap ▶ to hear the one-thing word and the 2 to 4 form.",
+ "wordCols": [
+  "One",
+  "2, 3, 4"
+ ],
+ "words": [
+  [
+   "за'мок",
+   "два за'мка",
+   "castle · Castlevania"
+  ],
+  [
+   "пика'п",
+   "два пика'па",
+   "pickup · King of the Hill"
+  ],
+  [
+   "альбо'м",
+   "три альбо'ма",
+   "album · Pop punk"
+  ],
+  [
+   "кот",
+   "три кота'",
+   "cat"
+  ],
+  [
+   "гита'ра",
+   "две гита'ры",
+   "guitar · Paramore"
+  ],
+  [
+   "буты'лка",
+   "три буты'лки",
+   "bottle · Fallout"
+  ],
+  [
+   "кассе'та",
+   "три кассе'ты",
+   "cassette · 80s pop"
+  ],
+  [
+   "пе'сня",
+   "две пе'сни",
+   "song · Synthwave"
+  ],
+  [
+   "окно'",
+   "два окна'",
+   "window"
+  ],
+  [
+   "мо'ре",
+   "четы'ре мо'ря",
+   "sea · Disney"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "В за'мке два ___.",
+   "a": "вампи'ра",
+   "opts": [
+    "вампи'ра",
+    "вампи'ры",
+    "вампи'р"
+   ],
+   "en": "There are two vampires in the castle.",
+   "why": "Masculine after {{два}}: add {{-а}}.",
+   "base": "Pick the right noun",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "У меня' две ___.",
+   "a": "гита'ры",
+   "opts": [
+    "гита'ры",
+    "гита'ра",
+    "гита'р"
+   ],
+   "en": "I have two guitars.",
+   "why": "Feminine after {{две}}: {{-а}} becomes {{-ы}}.",
+   "base": "Pick the right noun",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🍎 Groceries",
+   "s": "Мне ну'жно два ___.",
+   "a": "я'блока",
+   "opts": [
+    "я'блока",
+    "я'блоки",
+    "я'блоко"
+   ],
+   "en": "I need two apples.",
+   "why": "Neuter {{-о}} becomes {{-а}} after {{два}}.",
+   "base": "Pick the right noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "У Хэ'нка два ___.",
+   "a": "пика'па",
+   "opts": [
+    "пика'па",
+    "пика'пы",
+    "пика'п"
+   ],
+   "en": "Hank has two pickups.",
+   "why": "Masculine: add {{-а}}.",
+   "base": "Pick the right noun",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "У меня' три ___ «Nuka-Cola».",
+   "a": "буты'лки",
+   "opts": [
+    "буты'лки",
+    "буты'лка",
+    "буты'лок"
+   ],
+   "en": "I have three bottles of Nuka-Cola.",
+   "why": "{{-ка}} becomes {{-ки}}, with {{-и}} after {{к}}.",
+   "base": "Pick the right noun",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Мне ну'жно два хле'ба.",
+   "a": "Мне ну'жно два хле'ба.",
+   "opts": [
+    "Мне ну'жно два хле'ба.",
+    "Мне ну'жно оди'н хлеб.",
+    "Мне ну'жно две бу'лки.",
+    "Мне ну'жно два сыра'."
+   ],
+   "en": "I need two loaves of bread.",
+   "why": "You heard {{два хле'ба}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🌃 Synthwave",
+   "s": "В плейли'сте две ___.",
+   "a": "пе'сни",
+   "en": "There are two songs in the playlist.",
+   "why": "{{-я}} becomes {{-и}}: {{пе'сни}}.",
+   "base": "Type the noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Тут два ___.",
+   "a": "стола'",
+   "opts": [
+    "стола'",
+    "столы'",
+    "стол"
+   ],
+   "en": "There are two tables here.",
+   "why": "Right after {{два}} use {{стола'}}, not the plain plural {{столы'}}.",
+   "base": "Pick the right noun",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🐱 Basics",
+   "s": "У нас три ___.",
+   "a": "кота'",
+   "opts": [
+    "кота'",
+    "коты'",
+    "кот"
+   ],
+   "en": "We have three cats.",
+   "why": "After {{три}}: {{кота'}}, not {{коты'}}.",
+   "base": "Pick the right noun",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🌊 Disney",
+   "s": "Я ви'жу два ___.",
+   "a": "мо'ря",
+   "opts": [
+    "мо'ря",
+    "мо'ре",
+    "моря'"
+   ],
+   "en": "I see two seas.",
+   "why": "Neuter {{-е}} becomes {{-я}}: {{мо'ря}}.",
+   "base": "Pick the right noun",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "📖 Basics",
+   "s": "На по'лке две ___.",
+   "a": "кни'ги",
+   "opts": [
+    "кни'ги",
+    "кни'га",
+    "книг"
+   ],
+   "en": "There are two books on the shelf.",
+   "why": "{{-а}} becomes {{-и}} after {{г}}.",
+   "base": "Pick the right noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎤 Pop punk",
+   "s": "У меня' три ___.",
+   "a": "альбо'ма",
+   "en": "I have three albums.",
+   "why": "Masculine: {{альбо'м}} becomes {{альбо'ма}}.",
+   "base": "Type the noun",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎧 80s pop",
+   "s": "У па'пы три ___.",
+   "a": "кассе'ты",
+   "opts": [
+    "кассе'ты",
+    "кассе'та",
+    "кассе'т"
+   ],
+   "en": "Dad has three cassettes.",
+   "why": "Feminine: {{-а}} becomes {{-ы}}.",
+   "base": "Pick the right noun",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "У нас два кота'.",
+   "a": "У нас два кота'.",
+   "opts": [
+    "У нас два кота'.",
+    "У нас два коты'.",
+    "У нас две ко'шки.",
+    "У нас оди'н кот."
+   ],
+   "en": "We have two cats.",
+   "why": "You heard {{два кота'}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🧀 Groceries",
+   "s": "Два ___, пожа'луйста.",
+   "a": "сы'ра",
+   "opts": [
+    "сы'ра",
+    "сыры'",
+    "сыр"
+   ],
+   "en": "Two cheeses, please.",
+   "why": "After {{два}}: {{сы'ра}}, not the plural {{сыры'}}.",
+   "base": "Pick the right noun",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Я здесь уже' две ___.",
+   "a": "неде'ли",
+   "opts": [
+    "неде'ли",
+    "неде'ля",
+    "неде'ль"
+   ],
+   "en": "I have been here two weeks already.",
+   "why": "{{-я}} becomes {{-и}}: {{две неде'ли}}.",
+   "base": "Pick the right noun",
+   "voice": "irina"
+  }
+ ]
+}
