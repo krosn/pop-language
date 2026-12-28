@@ -1,0 +1,311 @@
+{
+ "id": "svoy",
+ "language": "ru",
+ "title": "Свой: his own, her own, my own",
+ "pattern": "свой = the subject own (свою', своего'), and моего' / мое'й after the thing",
+ "blurb": "When do you say свою' ма'му instead of её ма'му? Own versus someone else, plus how to say brother of my dad.",
+ "tags": [
+  "Disney",
+  "King of the Hill",
+  "Castlevania",
+  "Taskmaster",
+  "Family"
+ ],
+ "hintLabel": "Own",
+ "learn": [
+  "<div class='card'><h2>Свой means one own</h2>\n<p>{{Свой}} points back to the person doing the action. Compare:</p>\n<ul class='tight'><li>{{Грег лю'бит своего' помо'щника.|p}} <span class='muted'>Greg loves his own assistant.</span></li>\n<li>{{Грег лю'бит его' помо'щника.|p}} <span class='muted'>Greg loves his assistant, that is, the assistant of somebody else.</span></li></ul>\n<p>So for <i>he</i>, <i>she</i> and <i>they</i>: use {{свой}} when the owner is the subject, and {{его'}}, {{её}}, {{их}} when it is somebody else.</p>\n<div class='note'>With я, ты, мы, вы you may say {{мой}} or {{свой}}: {{Я люблю' свою' ма'му}} and {{Я люблю' мою' ма'му}} both work. For he, she and they, {{свой}} is the one that carries the meaning.</div></div>",
+  "<div class='card'><h2>The forms of свой</h2>\n<p>{{Свой}} has the endings of {{мой}}. When it is the thing in the sentence, it changes like the words you know.</p>\n<table><tr><th>Thing</th><th>Form</th><th>Example</th></tr>\n<tr><td>feminine -а → -у</td><td>{{свою'}}</td><td>{{Дра'кула лю'бит свою' жену'.|p}}</td></tr>\n<tr><td>masculine, a thing</td><td>{{свой}}</td><td>{{Он смо'трит свой сериа'л.|p}}</td></tr>\n<tr><td>masculine, a person or animal</td><td>{{своего'}}</td><td>{{Хэнк лю'бит своего' сы'на.|p}}</td></tr>\n<tr><td>neuter</td><td>{{своё}}</td><td>{{Она' лю'бит своё мо'ре.|p}}</td></tr></table>\n<div class='note'>A masculine person or animal takes {{-ого}}: {{своего'}}, {{моего'}}. This is true even for {{па'па}} and {{дя'дя}}. They end in -а and -я, but they are men.</div></div>",
+  "<div class='card'><h2>Brother of my dad</h2>\n<p>Put it together. The owner comes after the thing, and {{мой}} agrees with the owner word.</p>\n<table><tr><th>Owner word</th><th>my</th><th>Example</th></tr>\n<tr><td>masculine (па'па, брат)</td><td>{{моего'}}</td><td>{{брат моего' па'пы|p}}</td></tr>\n<tr><td>feminine (ма'ма, сестра')</td><td>{{мое'й}}</td><td>{{сестра' мое'й ма'мы|p}}</td></tr></table>\n<p>{{Твоего'}}, {{твое'й}} and {{своего'}}, {{свое'й}} work the same way. And the short version is {{дя'дя}} (uncle) and {{тётя}} (aunt).</p>\n<p class='big'>{{Си'мба не лю'бит своего' дя'дю.|p}}</p>\n<p class='muted'>Simba does not love his own uncle, Scar.</p></div>"
+ ],
+ "wordsTitle": "The family tree",
+ "wordsSub": "Tap ▶ to hear each relative and how to say it in pieces.",
+ "wordCols": [
+  "Relative",
+  "In pieces"
+ ],
+ "words": [
+  [
+   "дя'дя",
+   "брат па'пы",
+   "uncle: the brother of dad"
+  ],
+  [
+   "дя'дя",
+   "брат ма'мы",
+   "uncle: the brother of mom"
+  ],
+  [
+   "тётя",
+   "сестра' ма'мы",
+   "aunt: the sister of mom"
+  ],
+  [
+   "тётя",
+   "сестра' па'пы",
+   "aunt: the sister of dad"
+  ],
+  [
+   "двою'родный брат",
+   "сын дя'ди",
+   "cousin: the son of uncle"
+  ],
+  [
+   "племя'нница",
+   "дочь бра'та",
+   "niece: the daughter of brother"
+  ],
+  [
+   "племя'нник",
+   "сын сестры'",
+   "nephew: the son of sister"
+  ],
+  [
+   "дед",
+   "оте'ц па'пы",
+   "grandpa: the father of dad"
+  ],
+  [
+   "ба'бушка",
+   "ма'ма ма'мы",
+   "grandma: the mother of mom"
+  ],
+  [
+   "дя'дя",
+   "брат моего' па'пы",
+   "my uncle: the brother of my dad"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Дра'кула лю'бит ___ жену'. (his own)",
+   "a": "свою'",
+   "opts": [
+    "свою'",
+    "своя'",
+    "свой"
+   ],
+   "en": "Dracula loves his own wife.",
+   "why": "{{Жена'}} is feminine and is the thing in the sentence: {{свою'}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "📺 Basics",
+   "s": "Он смо'трит ___ сериа'л. (his own)",
+   "a": "свой",
+   "opts": [
+    "свой",
+    "своего'",
+    "свою'"
+   ],
+   "en": "He watches his own series.",
+   "why": "A masculine thing does not change.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "Хэнк лю'бит ___ сы'на. (his own)",
+   "a": "своего'",
+   "opts": [
+    "своего'",
+    "его'",
+    "свой"
+   ],
+   "en": "Hank loves his own son.",
+   "why": "{{Сын}} is a masculine person: {{своего'}}.",
+   "base": "Pick the right word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Taskmaster",
+   "s": "Greg loves the assistant of somebody else.",
+   "a": "Грег лю'бит его' помо'щника.",
+   "opts": [
+    "Грег лю'бит его' помо'щника.",
+    "Грег лю'бит своего' помо'щника."
+   ],
+   "en": "Greg loves the assistant of somebody else.",
+   "why": "Someone else owner: {{его'}}.",
+   "base": "Pick the correct sentence",
+   "say": "Грег лю'бит его' помо'щника.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то брат ___ па'пы. (my)",
+   "a": "моего'",
+   "opts": [
+    "моего'",
+    "моя'",
+    "мое'й"
+   ],
+   "en": "This is my dad brother.",
+   "why": "{{Па'па}} is a man, so {{моего'}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Он лю'бит ___ сестру'. (his own)",
+   "a": "свою'",
+   "opts": [
+    "свою'",
+    "своя'",
+    "свой"
+   ],
+   "en": "He loves his own sister.",
+   "why": "{{Сестра'}} is feminine, the thing: {{свою'}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Хэнк лю'бит свою' жену'.",
+   "a": "Хэнк лю'бит свою' жену'.",
+   "opts": [
+    "Хэнк лю'бит свою' жену'.",
+    "Хэнк лю'бит своего' сы'на.",
+    "Хэнк лю'бит его' жену'.",
+    "Хэнк лю'бит свой пика'п."
+   ],
+   "en": "Hank loves his own wife.",
+   "why": "You heard {{свою'}}.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то сестра' ___ ма'мы. (my)",
+   "a": "мое'й",
+   "opts": [
+    "мое'й",
+    "моего'",
+    "моя'"
+   ],
+   "en": "This is my mom sister.",
+   "why": "{{Ма'ма}} is a woman, so {{мое'й}}.",
+   "base": "Pick the right word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🦁 Disney",
+   "s": "Си'мба не лю'бит ___ дя'дю. (his own)",
+   "a": "своего'",
+   "opts": [
+    "своего'",
+    "свою'",
+    "свой"
+   ],
+   "en": "Simba does not love his own uncle.",
+   "why": "{{Дя'дя}} is a man, so {{своего'}}, even though it ends in -я.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Дя'дя — э'то ___.",
+   "a": "брат па'пы",
+   "opts": [
+    "брат па'пы",
+    "сестра' па'пы",
+    "па'па бра'та"
+   ],
+   "en": "An uncle is the brother of dad.",
+   "why": "Thing first: {{брат}}, then the owner: {{па'пы}}.",
+   "base": "Pick the right phrase",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то брат ___ ма'мы. (your, to a friend)",
+   "a": "твое'й",
+   "opts": [
+    "твое'й",
+    "твоего'",
+    "твой"
+   ],
+   "en": "This is the brother of your mom.",
+   "why": "The owner word is {{ма'ма}}, a woman: {{твое'й}}. It follows the owner, not {{брат}}.",
+   "base": "Pick the right word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Taskmaster",
+   "s": "Greg loves his own assistant.",
+   "a": "Грег лю'бит своего' помо'щника.",
+   "opts": [
+    "Грег лю'бит своего' помо'щника.",
+    "Грег лю'бит его' помо'щника."
+   ],
+   "en": "Greg loves his own assistant.",
+   "why": "His own: {{своего'}}.",
+   "base": "Pick the correct sentence",
+   "say": "Грег лю'бит своего' помо'щника.",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🦁 Disney",
+   "s": "Му'фаса лю'бит ___ жену'. (his own)",
+   "a": "свою'",
+   "opts": [
+    "свою'",
+    "своего'",
+    "свой"
+   ],
+   "en": "Mufasa loves his own wife.",
+   "why": "{{Жена'}} is feminine: {{свою'}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Тётя — э'то ___ ма'мы или' па'пы.",
+   "a": "сестра'",
+   "opts": [
+    "сестра'",
+    "брат",
+    "оте'ц"
+   ],
+   "en": "An aunt is the sister of mom or dad.",
+   "why": "Thing first: {{сестра'}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Э'то сестра' ___ па'пы. (my)",
+   "a": "моего'",
+   "en": "This is the sister of my dad.",
+   "why": "{{Па'па}} is a man, so {{моего'}}. It follows the owner, not {{сестра'}}.",
+   "base": "Type the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🚙 King of the Hill",
+   "s": "Пе'гги лю'бит ___ сы'на. (her own)",
+   "a": "своего'",
+   "en": "Peggy loves her own son.",
+   "why": "{{Сын}} is a masculine person: {{своего'}}.",
+   "base": "Type the word",
+   "voice": "irina"
+  }
+ ]
+}

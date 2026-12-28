@@ -1,0 +1,307 @@
+{
+ "id": "brat-papy",
+ "language": "ru",
+ "title": "Брат па'пы: the owner comes after",
+ "pattern": "thing + owner with -а / -ы / -и (брат па'пы = dad brother)",
+ "blurb": "Russian has no apostrophe s. You say the thing first, then the owner with a new ending. Uncles, Simba and Hank Hill.",
+ "tags": [
+  "Disney",
+  "King of the Hill",
+  "Castlevania",
+  "Taskmaster",
+  "Family"
+ ],
+ "hintLabel": "Owner",
+ "learn": [
+  "<div class='card'><h2>Thing first, owner second</h2>\n<p>English says <i>dad brother</i> with an apostrophe s. Russian says <i>brother of dad</i>: the thing first, then the owner with a changed ending.</p>\n<p class='big'>{{брат па'пы|p}}</p>\n<p class='muted'>The brother of dad. The owner {{па'па}} became {{па'пы}}.</p>\n<ul class='tight'><li>{{Му'фаса — оте'ц Си'мбы.|p}} <span class='muted'>Mufasa is the father of Simba.</span></li>\n<li>{{Шрам — брат Муфа'сы.|p}} <span class='muted'>Scar is the brother of Mufasa.</span></li></ul></div>",
+  "<div class='card'><h2>How the owner changes</h2>\n<table><tr><th>Owner ends in</th><th>Owner</th><th></th><th>After the thing</th></tr>\n<tr><td>a consonant</td><td>{{Хэнк}}</td><td class='arrow'>→</td><td>{{пика'п Хэ'нк}}<span class='end'>а</span> [[пика'п Хэ'нка]]</td></tr>\n<tr><td>-а</td><td>{{ма'ма}}</td><td class='arrow'>→</td><td>{{сестра' ма'м}}<span class='end'>ы</span> [[сестра' ма'мы]]</td></tr>\n<tr><td>-а, stress at end</td><td>{{сестра'}}</td><td class='arrow'>→</td><td>{{кни'га сестр}}<span class='end'>ы'</span> [[кни'га сестры']]</td></tr>\n<tr><td>-ка (к, г, х, ж, ч, ш, щ)</td><td>{{ба'бушка}}</td><td class='arrow'>→</td><td>{{борщ ба'бушк}}<span class='end'>и</span> [[борщ ба'бушки]]</td></tr></table>\n<div class='note'>You met these endings after {{нет}}. The owner is the only word that changes. The thing stays in its dictionary form.</div></div>",
+  "<div class='card'><h2>Whose is it? And an easy exception</h2>\n<p>To ask <i>whose</i>, use {{чей}} (masculine), {{чья}} (feminine), {{чьё}} (neuter). It follows the <b>thing</b>, like {{мой}}.</p>\n<ul class='tight'><li>{{Чей э'то пика'п?|p}} <span class='muted'>Whose pickup is this?</span></li>\n<li>{{Пика'п Хэ'нка.|p}} <span class='muted'>The pickup of Hank.</span></li></ul>\n<div class='note'>Names that end in -и, like {{Бо'бби}}, do not change: {{па'па Бо'бби|p}}. You will also hear the informal {{па'пин брат}}. It means the same thing as {{брат па'пы}}.</div></div>"
+ ],
+ "wordsTitle": "Thing and owner",
+ "wordsSub": "Tap ▶ to hear the whole phrase.",
+ "wordCols": [
+  "Owner",
+  "Thing + owner"
+ ],
+ "words": [
+  [
+   "па'па",
+   "брат па'пы",
+   "brother of dad (uncle)"
+  ],
+  [
+   "ма'ма",
+   "сестра' ма'мы",
+   "sister of mom (aunt)"
+  ],
+  [
+   "Хэнк",
+   "пика'п Хэ'нка",
+   "pickup of Hank · King of the Hill"
+  ],
+  [
+   "Си'мба",
+   "оте'ц Си'мбы",
+   "father of Simba · Disney"
+  ],
+  [
+   "Муфа'са",
+   "брат Муфа'сы",
+   "brother of Mufasa · Disney"
+  ],
+  [
+   "Дра'кула",
+   "замо'к Дра'кулы",
+   "castle of Dracula · Castlevania"
+  ],
+  [
+   "Грег",
+   "помо'щник Гре'га",
+   "assistant of Greg · Taskmaster"
+  ],
+  [
+   "ба'бушка",
+   "борщ ба'бушки",
+   "borscht of grandma"
+  ],
+  [
+   "брат",
+   "друг бра'та",
+   "friend of brother"
+  ],
+  [
+   "сестра'",
+   "кни'га сестры'",
+   "book of sister"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "Э'то пика'п ___. (owner: Hank)",
+   "a": "Хэ'нка",
+   "opts": [
+    "Хэ'нка",
+    "Хэ'нк",
+    "Хэ'нку"
+   ],
+   "en": "This is the pickup of Hank.",
+   "why": "Hank ends in a consonant, so add {{-а}}.",
+   "base": "Pick the right ending",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🦁 Disney",
+   "s": "Му'фаса — оте'ц ___. (owner: Simba)",
+   "a": "Си'мбы",
+   "opts": [
+    "Си'мбы",
+    "Си'мба",
+    "Си'мбе"
+   ],
+   "en": "Mufasa is the father of Simba.",
+   "why": "{{Си'мба}} ends in -а, so {{-ы}}.",
+   "base": "Pick the right ending",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🍲 Groceries",
+   "s": "Э'то борщ ___. (owner: grandma)",
+   "a": "ба'бушки",
+   "opts": [
+    "ба'бушки",
+    "ба'бушка",
+    "ба'бушку"
+   ],
+   "en": "This is the borscht of grandma.",
+   "why": "After {{к}} the ending is {{-и}}.",
+   "base": "Pick the right ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Taskmaster",
+   "s": "Алекс — помо'щник ___. (owner: Greg)",
+   "a": "Гре'га",
+   "opts": [
+    "Гре'га",
+    "Грег",
+    "Гре'гу"
+   ],
+   "en": "Alex is the assistant of Greg.",
+   "why": "Greg ends in a consonant, so add {{-а}}.",
+   "base": "Pick the right ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то замо'к ___. (owner: Dracula)",
+   "a": "Дра'кулы",
+   "opts": [
+    "Дра'кулы",
+    "Дра'кула",
+    "Дра'куле"
+   ],
+   "en": "This is the castle of Dracula.",
+   "why": "{{Дра'кула}} ends in -а, so {{-ы}}.",
+   "base": "Pick the right ending",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'то брат па'пы.",
+   "a": "Э'то брат па'пы.",
+   "opts": [
+    "Э'то брат па'пы.",
+    "Э'то брат ма'мы.",
+    "Э'то сестра' па'пы.",
+    "Э'то па'па бра'та."
+   ],
+   "en": "This is the brother of dad.",
+   "why": "You heard {{брат па'пы}}.",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Э'то друг ___. (owner: brother)",
+   "a": "бра'та",
+   "en": "This is the friend of my brother.",
+   "why": "Add {{-а}} to {{брат}}.",
+   "base": "Type the owner",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🥖 Groceries",
+   "s": "Э'то хлеб ___. (owner: grandpa)",
+   "a": "де'душки",
+   "opts": [
+    "де'душки",
+    "де'душка",
+    "де'душку"
+   ],
+   "en": "This is the bread of grandpa.",
+   "why": "After {{ш}} the ending is {{-и}}.",
+   "base": "Pick the right ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Э'то сестра' ___. (owner: mom)",
+   "a": "ма'мы",
+   "opts": [
+    "ма'мы",
+    "ма'ма",
+    "ма'му"
+   ],
+   "en": "This is the sister of mom.",
+   "why": "{{Ма'ма}} ends in -а, so {{-ы}}.",
+   "base": "Pick the right ending",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "❓ Whose",
+   "s": "___ э'то пика'п?",
+   "a": "Чей",
+   "opts": [
+    "Чей",
+    "Чья",
+    "Чьё"
+   ],
+   "en": "Whose pickup is this?",
+   "why": "{{Пика'п}} is masculine, so {{чей}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "Э'то па'па ___. (owner: Bobby)",
+   "a": "Бо'бби",
+   "opts": [
+    "Бо'бби",
+    "Бо'бба",
+    "Бо'ббе"
+   ],
+   "en": "This is the dad of Bobby.",
+   "why": "Names ending in -и do not change.",
+   "base": "Pick the right ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "❓ Whose",
+   "s": "___ э'то гита'ра?",
+   "a": "Чья",
+   "opts": [
+    "Чья",
+    "Чей",
+    "Чьё"
+   ],
+   "en": "Whose guitar is this?",
+   "why": "{{Гита'ра}} is feminine, so {{чья}}.",
+   "base": "Pick the right word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'то пика'п Хэ'нка.",
+   "a": "Э'то пика'п Хэ'нка.",
+   "opts": [
+    "Э'то пика'п Хэ'нка.",
+    "Э'то пика'п Хэ'нк.",
+    "Э'то гита'ра Хэ'нка.",
+    "Э'то па'па Хэ'нка."
+   ],
+   "en": "This is the pickup of Hank.",
+   "why": "You heard {{Хэ'нка}}.",
+   "voice": "irina"
+  },
+  {
+   "k": "type",
+   "tag": "🦁 Disney",
+   "s": "Шрам — брат ___. (owner: Mufasa)",
+   "a": "Муфа'сы",
+   "en": "Scar is the brother of Mufasa.",
+   "why": "{{Муфа'са}} ends in -а, so {{-ы}}.",
+   "base": "Type the owner",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Taskmaster",
+   "s": "Э'то телефо'н ___. (owner: Alex)",
+   "a": "Але'кса",
+   "opts": [
+    "Але'кса",
+    "Але'кс",
+    "Але'ксу"
+   ],
+   "en": "This is the phone of Alex.",
+   "why": "Alex ends in a consonant, so add {{-а}}.",
+   "base": "Pick the right ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🎸 Pop punk",
+   "s": "Э'то гита'ра ___. (owner: dad)",
+   "a": "па'пы",
+   "en": "This is the guitar of dad.",
+   "why": "{{Па'па}} ends in -а, so {{-ы}}.",
+   "base": "Type the owner",
+   "voice": "ruslan"
+  }
+ ]
+}

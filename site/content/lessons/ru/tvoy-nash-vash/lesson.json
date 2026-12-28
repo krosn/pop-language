@@ -1,0 +1,306 @@
+{
+ "id": "tvoy-nash-vash",
+ "language": "ru",
+ "title": "Твой, наш, ваш, его': whose is it?",
+ "pattern": "твой / наш / ваш agree with the thing; его', её, их never change",
+ "blurb": "Your, our, their. The word follows the thing you own, not the owner. Hank Hill, Dracula and a pop punk album will help.",
+ "tags": [
+  "King of the Hill",
+  "Castlevania",
+  "Pop punk",
+  "Family"
+ ],
+ "hintLabel": "Whose",
+ "learn": [
+  "<div class='card'><h2>Твой works just like мой</h2>\n<p>You already know {{мой}}, {{моя'}}, {{моё}}. {{Твой}} (your, to a friend) follows the same pattern, and so does the plural.</p>\n<table><tr><th></th><th>my</th><th>your</th></tr>\n<tr><td>masculine</td><td>{{мой брат|p}}</td><td>{{твой брат|p}}</td></tr>\n<tr><td>feminine</td><td>{{моя' игра'|p}}</td><td>{{твоя' игра'|p}}</td></tr>\n<tr><td>neuter</td><td>{{моё мо'ре|p}}</td><td>{{твоё мо'ре|p}}</td></tr>\n<tr><td>plural</td><td>{{мои' друзья'|p}}</td><td>{{твои' друзья'|p}}</td></tr></table>\n<div class='note'>Use {{твой}} for one friend or family member. For one person you respect, or for several people, use {{ваш}}.</div></div>",
+  "<div class='card'><h2>Наш and ваш</h2>\n<p>{{Наш}} (our) and {{ваш}} (your, polite or plural) take the same endings. The stress sits on the first syllable.</p>\n<table><tr><th></th><th>our</th><th>your (polite or plural)</th></tr>\n<tr><td>masculine</td><td>{{наш за'мок|p}}</td><td>{{ваш за'мок|p}}</td></tr>\n<tr><td>feminine</td><td>{{на'ша ма'ма|p}}</td><td>{{ва'ша ма'ма|p}}</td></tr>\n<tr><td>neuter</td><td>{{на'ше мо'ре|p}}</td><td>{{ва'ше мо'ре|p}}</td></tr>\n<tr><td>plural</td><td>{{на'ши друзья'|p}}</td><td>{{ва'ши друзья'|p}}</td></tr></table></div>",
+  "<div class='card'><h2>The word follows the thing, not the owner</h2>\n<p>In English, he says <i>his</i> and she says <i>her</i>. In Russian the word depends on the <b>thing owned</b>. Gender of the owner does not matter.</p>\n<p>Peggy Hill talks about her son, and she still says {{мой}}, because {{сын}} is masculine.</p>\n<p class='big'>{{Э'то мой сын.|p}}</p>\n<p class='muted'>This is my son. Same words if Hank says it.</p></div>",
+  "<div class='card'><h2>Его', её, их never change</h2>\n<p>For <i>his</i>, <i>her</i> and <i>their</i> there are only three words, and they <b>never</b> change their endings.</p>\n<ul class='tight'><li>{{Э'то его' гита'ра.|p}} <span class='muted'>This is his guitar.</span></li>\n<li>{{Э'то её гита'ра.|p}} <span class='muted'>This is her guitar.</span></li>\n<li>{{Э'то их гита'ра.|p}} <span class='muted'>This is their guitar.</span></li></ul>\n<div class='note'>{{Его'}} sounds like \"yeh-VO\". The г is pronounced like a в.</div></div>"
+ ],
+ "wordsTitle": "Whose is it?",
+ "wordsSub": "Tap ▶ to hear the word with its owner.",
+ "wordCols": [
+  "Thing",
+  "With an owner"
+ ],
+ "words": [
+  [
+   "брат",
+   "твой брат",
+   "your brother"
+  ],
+  [
+   "сестра'",
+   "твоя' сестра'",
+   "your sister"
+  ],
+  [
+   "па'па",
+   "наш па'па",
+   "our dad"
+  ],
+  [
+   "ма'ма",
+   "на'ша ма'ма",
+   "our mom"
+  ],
+  [
+   "ба'бушка",
+   "ва'ша ба'бушка",
+   "your grandma (polite)"
+  ],
+  [
+   "за'мок",
+   "наш за'мок",
+   "our castle · Castlevania"
+  ],
+  [
+   "пика'п",
+   "его' пика'п",
+   "his pickup · King of the Hill"
+  ],
+  [
+   "гита'ра",
+   "её гита'ра",
+   "her guitar · Pop punk"
+  ],
+  [
+   "альбо'м",
+   "их альбо'м",
+   "their album · Pop punk"
+  ],
+  [
+   "мо'ре",
+   "на'ше мо'ре",
+   "our sea · Disney"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Э'то ___ за'мок. (our)",
+   "a": "наш",
+   "opts": [
+    "наш",
+    "на'ша",
+    "на'ше"
+   ],
+   "en": "This is our castle.",
+   "why": "{{За'мок}} is masculine, so {{наш}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🎮 Basics",
+   "s": "Где ___ игра'? (your, to a friend)",
+   "a": "твоя'",
+   "opts": [
+    "твоя'",
+    "твой",
+    "твоё"
+   ],
+   "en": "Where is your game?",
+   "why": "{{Игра'}} is feminine, so {{твоя'}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🦁 Disney",
+   "s": "Му'фаса — оте'ц Си'мбы. Э'то ___ оте'ц. (his)",
+   "a": "его'",
+   "opts": [
+    "его'",
+    "её",
+    "их"
+   ],
+   "en": "This is his father.",
+   "why": "His is always {{его'}}, whatever follows.",
+   "base": "Pick the right word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Basics",
+   "s": "Э'то ___ гита'ра. (your, polite or plural)",
+   "a": "ва'ша",
+   "opts": [
+    "ва'ша",
+    "ваш",
+    "ва'ше"
+   ],
+   "en": "This is your guitar.",
+   "why": "{{Гита'ра}} is feminine, so {{ва'ша}}.",
+   "base": "Pick the right word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🌊 Disney",
+   "s": "Э'то ___ мо'ре. (our)",
+   "a": "на'ше",
+   "opts": [
+    "на'ше",
+    "наш",
+    "на'ша"
+   ],
+   "en": "This is our sea.",
+   "why": "{{Мо'ре}} is neuter, so {{на'ше}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "Пе'гги говори'т: «Э'то ___ сын.» (my)",
+   "a": "мой",
+   "opts": [
+    "мой",
+    "моя'",
+    "моё"
+   ],
+   "en": "Peggy says: This is my son.",
+   "why": "{{Сын}} is masculine. A woman still says {{мой}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Э'то твои' друзья'.",
+   "a": "Э'то твои' друзья'.",
+   "opts": [
+    "Э'то твои' друзья'.",
+    "Э'то твой друг.",
+    "Э'то твоя' сестра'.",
+    "Э'то на'ши друзья'."
+   ],
+   "en": "These are your friends.",
+   "why": "You heard {{твои'}}, the plural.",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "🎤 Pop punk",
+   "s": "Э'то ___ альбо'м. (their)",
+   "a": "их",
+   "en": "This is their album.",
+   "why": "Their is always {{их}}.",
+   "base": "Type the word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎸 Pop punk",
+   "s": "Э'то ___ ба'бушка. (her)",
+   "a": "её",
+   "opts": [
+    "её",
+    "его'",
+    "их"
+   ],
+   "en": "This is her grandma.",
+   "why": "Her is always {{её}}.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🥛 Groceries",
+   "s": "Э'то ___ молоко'. (your, to a friend)",
+   "a": "твоё",
+   "opts": [
+    "твоё",
+    "твой",
+    "твоя'"
+   ],
+   "en": "This is your milk.",
+   "why": "{{Молоко'}} is neuter, so {{твоё}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Э'то ___ ма'ма. (our)",
+   "a": "на'ша",
+   "en": "This is our mom.",
+   "why": "{{Ма'ма}} is feminine, so {{на'ша}}.",
+   "base": "Type the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🚙 King of the Hill",
+   "s": "У Хэ'нка есть пика'п и гита'ра. Э'то ___ гита'ра. (his)",
+   "a": "его'",
+   "opts": [
+    "его'",
+    "её",
+    "моя'"
+   ],
+   "en": "This is his guitar.",
+   "why": "Not {{его'а}}. His never changes, even before a feminine word.",
+   "base": "Pick the right word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🎬 Basics",
+   "s": "Э'то ___ студи'я. (their)",
+   "a": "их",
+   "opts": [
+    "их",
+    "его'",
+    "её"
+   ],
+   "en": "This is their studio.",
+   "why": "Their never changes.",
+   "base": "Pick the right word",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Где ___ друзья'? (your, polite or plural)",
+   "a": "ва'ши",
+   "opts": [
+    "ва'ши",
+    "ва'ша",
+    "ваш"
+   ],
+   "en": "Where are your friends?",
+   "why": "{{Друзья'}} is plural, so {{ва'ши}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🏰 Castlevania",
+   "s": "Э'то ___ ба'шня. (our)",
+   "a": "на'ша",
+   "opts": [
+    "на'ша",
+    "наш",
+    "на'ше"
+   ],
+   "en": "This is our tower.",
+   "why": "{{Ба'шня}} is feminine, so {{на'ша}}.",
+   "base": "Pick the right word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Э'то ___ друг. (your, to a friend)",
+   "a": "твой",
+   "en": "This is your friend.",
+   "why": "{{Друг}} is masculine, so {{твой}}.",
+   "base": "Type the word",
+   "voice": "irina"
+  }
+ ]
+}
