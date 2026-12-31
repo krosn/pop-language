@@ -1,0 +1,307 @@
+{
+ "id": "kak-dela-u",
+ "language": "ru",
+ "title": "Как дела' у...?",
+ "pattern": "Как дела' у + person (the person takes the -а / -ы / -и ending)",
+ "blurb": "Ask how your dad, mom or a friend is doing. Why it is not just как дела' ваш оте'ц.",
+ "tags": [
+  "King of the Hill",
+  "Castlevania",
+  "Fallout",
+  "Family",
+  "Basics"
+ ],
+ "hintLabel": "Ending after у",
+ "learn": [
+  "<div class='card'><h2>Дела' means things</h2>\n<p>{{Как дела'?|p}} is not <i>how do you do</i> with a verb. {{дела'}} is a noun: <b>things</b> or <b>affairs</b>. So it is really <i>How are things?</i></p>\n<p>To say whose things, Russian does not put the person next to it. It uses {{у}} (at, with) and the person goes after it.</p>\n<p class='big'>{{Как дела' у ва'шего отца'?|p}}</p>\n<p class='muted'>How are things with your father? Not {{как дела' ваш оте'ц}}: that would be <i>how things your father</i>, with nothing joining the two.</p></div>",
+  "<div class='card'><h2>The person changes after у</h2>\n<p>You already know this from {{у меня' есть}}: {{я}} became {{меня'}} after {{у}}. Every person changes after {{у}}, and the endings are the ones you met in {{брат па'пы}}.</p>\n<table><tr><th>Person</th><th></th><th>After у</th></tr>\n<tr><td>{{Хэнк}}</td><td class='arrow'>→</td><td>{{у Хэ'нк}}<span class='end'>а</span> [[у Хэ'нка]]</td></tr>\n<tr><td>{{ма'ма}}</td><td class='arrow'>→</td><td>{{у ма'м}}<span class='end'>ы</span> [[у ма'мы]]</td></tr>\n<tr><td>{{ба'бушка}}</td><td class='arrow'>→</td><td>{{у ба'бушк}}<span class='end'>и</span> [[у ба'бушки]]</td></tr>\n<tr><td>{{оте'ц}}</td><td class='arrow'>→</td><td>{{у отц}}<span class='end'>а'</span> [[у отца']]</td></tr>\n<tr><td>{{Пе'гги}}</td><td class='arrow'>→</td><td>{{у Пе'гги}} <span class='muted'>(no change)</span> [[у Пе'гги]]</td></tr></table>\n<div class='note'>Words like {{ваш}} change too: {{ваш}} becomes {{ва'шего}}, {{твой}} becomes {{твоего'}}. The г sounds like <i>v</i>: <i>va-she-vo</i>.</div></div>",
+  "<div class='card'><h2>Pronouns and answers</h2>\n<ul class='tight'><li>{{Как у тебя' дела'?|p}} <span class='muted'>How are you doing?</span></li>\n<li>{{Как у вас дела'?|p}} <span class='muted'>How are you doing? (polite)</span></li>\n<li>{{Как у него' дела'?|p}} <span class='muted'>How is he doing?</span></li></ul>\n<p>Answers: {{Отли'чно.|p}} {{Хорошо'.|p}} {{Норма'льно.|p}} {{Непло'хо.|p}} {{Пло'хо.|p}}</p>\n<div class='note'>After {{у}}, he is {{него'}}, not {{его'}}. If you keep the person as the subject, you can also say {{Как ваш оте'ц?}}, which is just <i>How is your father?</i></div></div>"
+ ],
+ "wordsTitle": "How are things",
+ "wordsSub": "Tap ▶ to hear the question and the reply.",
+ "wordCols": [
+  "Question",
+  "Reply"
+ ],
+ "words": [
+  [
+   "Как дела' у Хэ'нка?",
+   "Хорошо', он гото'вит ба'рбекю",
+   "How is Hank? Good, he is grilling · King of the Hill"
+  ],
+  [
+   "Как дела' у Пе'гги?",
+   "Отли'чно, она' игра'ет в ска'брл",
+   "How is Peggy? Great, she is playing Scrabble · King of the Hill"
+  ],
+  [
+   "Как дела' у Бо'бби?",
+   "Норма'льно",
+   "How is Bobby? Fine · King of the Hill"
+  ],
+  [
+   "Как дела' у Алька'рда?",
+   "Непло'хо, он чита'ет",
+   "How is Alucard? Not bad, he is reading · Castlevania"
+  ],
+  [
+   "Как дела' у Лю'си?",
+   "Хорошо', она' иска'ла отца'",
+   "How is Lucy? Good, she was looking for her father · Fallout"
+  ],
+  [
+   "Как дела' у ма'мы?",
+   "Отли'чно, спаси'бо",
+   "How is Mom? Great, thanks · Family"
+  ],
+  [
+   "Как дела' у ба'бушки?",
+   "Норма'льно",
+   "How is Grandma? Fine · Family"
+  ],
+  [
+   "Как дела' у ва'шего отца'?",
+   "Пло'хо, он бо'лен",
+   "How is your father? Badly, he is sick · Family"
+  ],
+  [
+   "Как у тебя' дела'?",
+   "Непло'хо, а у тебя'?",
+   "How are you? Not bad, and you? · Basics"
+  ],
+  [
+   "Как у вас дела'?",
+   "Спаси'бо, хорошо'",
+   "How are you? (polite) Thanks, good · Basics"
+  ]
+ ],
+ "ex": [
+  {
+   "k": "pick",
+   "tag": "🍺 King of the Hill",
+   "s": "Как дела' у ___?",
+   "a": "Хэ'нка",
+   "opts": [
+    "Хэ'нк",
+    "Хэ'нка",
+    "Хэ'нку"
+   ],
+   "en": "How is Hank doing?",
+   "why": "A man ending in a consonant adds {{а}}: {{у Хэ'нка}}.",
+   "base": "Pick the right ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Как у ___ дела'?",
+   "a": "тебя'",
+   "opts": [
+    "ты",
+    "тебе'",
+    "тебя'"
+   ],
+   "en": "How are you doing?",
+   "why": "After {{у}}, {{ты}} becomes {{тебя'}}, like {{у меня'}}.",
+   "base": "Pick the right word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Как дела' у ___?",
+   "a": "ма'мы",
+   "opts": [
+    "ма'ма",
+    "ма'мы",
+    "ма'му"
+   ],
+   "en": "How is Mom doing?",
+   "why": "{{ма'ма}} drops -а and adds {{ы}}.",
+   "base": "Pick the right ending",
+   "voice": "denis"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Как дела' у ба'бушки?",
+   "a": "Как дела' у ба'бушки?",
+   "opts": [
+    "Как дела' у ба'бушки?",
+    "Как дела' у ма'мы?",
+    "Как дела' у Пе'гги?",
+    "Как дела' у отца'?"
+   ],
+   "en": "How is Grandma doing?",
+   "why": "You heard {{ба'бушки}}: -ка becomes {{ки}}.",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "🍺 King of the Hill",
+   "s": "Как дела' у ___?",
+   "a": "Пе'гги",
+   "opts": [
+    "Пе'гги",
+    "Пе'ггу",
+    "Пе'ггы"
+   ],
+   "en": "How is Peggy doing?",
+   "why": "Names ending in {{-и}} never change, so {{у Пе'гги}}.",
+   "base": "Pick the right ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Как дела' у ва'шего ___?",
+   "a": "отца'",
+   "en": "How is your father doing?",
+   "why": "{{оте'ц}} loses its е and adds {{а'}}: {{отца'}}.",
+   "base": "Type the word",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "🧛 Castlevania",
+   "s": "Как дела' у ___?",
+   "a": "Алька'рда",
+   "opts": [
+    "Алька'рд",
+    "Алька'рда",
+    "Алька'рду"
+   ],
+   "en": "How is Alucard doing?",
+   "why": "A name ending in a consonant adds {{а}}.",
+   "base": "Pick the right ending",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "🇷🇺 Basics",
+   "s": "Как у ___ дела'?",
+   "a": "него'",
+   "opts": [
+    "его'",
+    "ему'",
+    "него'"
+   ],
+   "en": "How is he doing?",
+   "why": "After a preposition like {{у}}, {{его'}} gets an {{н}}: {{у него'}}.",
+   "base": "Pick the right word",
+   "voice": "dmitri"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Как дела' у твоего' ___?",
+   "a": "бра'та",
+   "opts": [
+    "брат",
+    "бра'та",
+    "бра'ту"
+   ],
+   "en": "How is your brother doing?",
+   "why": "{{твой}} became {{твоего'}} and the man adds {{а}}.",
+   "base": "Pick the right ending",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "🍺 King of the Hill",
+   "s": "Как дела' у ___?",
+   "a": "Бо'бби",
+   "opts": [
+    "Бо'бби",
+    "Бо'бба",
+    "Бо'ббю"
+   ],
+   "en": "How is Bobby doing?",
+   "why": "Names ending in {{-и}} do not change.",
+   "base": "Pick the right ending",
+   "voice": "irina"
+  },
+  {
+   "k": "listen",
+   "tag": "👂 Listening",
+   "q": "Listen. What did you hear?",
+   "say": "Как у вас дела'?",
+   "a": "Как у вас дела'?",
+   "opts": [
+    "Как у вас дела'?",
+    "Как у тебя' дела'?",
+    "Как у него' дела'?",
+    "Как у нас дела'?"
+   ],
+   "en": "How are you doing? (polite)",
+   "why": "You heard {{вас}}, the polite you.",
+   "voice": "denis"
+  },
+  {
+   "k": "pick",
+   "tag": "👪 Family",
+   "s": "Как дела' у подру'___?",
+   "a": "подру'ги",
+   "opts": [
+    "подру'га",
+    "подру'ги",
+    "подру'гу"
+   ],
+   "en": "How is your friend doing?",
+   "why": "{{подру'га}} ends in -га, so it becomes {{ги}}.",
+   "base": "Pick the right ending",
+   "voice": "dmitri"
+  },
+  {
+   "k": "type",
+   "tag": "🍺 King of the Hill",
+   "s": "Как дела' у Да'___?",
+   "a": "Да'йла",
+   "en": "How is Dale doing?",
+   "why": "A name ending in a consonant adds {{а}}: {{Да'йла}}.",
+   "base": "Type the word",
+   "voice": "ruslan"
+  },
+  {
+   "k": "pick",
+   "tag": "☢️ Fallout",
+   "s": "Как дела' у ___? Хорошо', она' иска'ла отца'.",
+   "a": "Лю'си",
+   "opts": [
+    "Лю'си",
+    "Лю'се",
+    "Лю'ся"
+   ],
+   "en": "How is Lucy doing?",
+   "why": "{{Лю'си}} ends in -и and does not change.",
+   "base": "Pick the right ending",
+   "voice": "irina"
+  },
+  {
+   "k": "pick",
+   "tag": "💬 Reply",
+   "s": "Как дела' у ма'мы? — ___, спаси'бо.",
+   "a": "Отли'чно",
+   "opts": [
+    "Отли'чно",
+    "Отли'чный",
+    "Отли'чная"
+   ],
+   "en": "How is Mom? Great, thanks.",
+   "why": "After a question about things, answer with a short word ending in -о.",
+   "base": "Pick the reply",
+   "voice": "denis"
+  },
+  {
+   "k": "type",
+   "tag": "👪 Family",
+   "s": "Как дела' у ба'бушк_?",
+   "a": "ба'бушки",
+   "en": "How is Grandma doing?",
+   "why": "-ка becomes {{ки}}.",
+   "base": "Type the word",
+   "voice": "dmitri"
+  }
+ ]
+}
